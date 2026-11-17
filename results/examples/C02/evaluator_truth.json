@@ -1,0 +1,319 @@
+{
+  "scene_id": "C02-V03",
+  "family_id": "C02",
+  "family_name": "Duck under an overhead obstruction",
+  "action_group": "crawling_low_posture",
+  "variant": 3,
+  "required_motion": "Probe overhead clearance, crouch or bend without kneeling, walk under the obstruction and return upright after the far edge.",
+  "tactile_decision": "Head/back/shoulder contact regulates clearance and posture; foot support remains recorded independently.",
+  "controller_requirement": "Qualified variable-height walking and upper-body posture control; this task does not permit full crawling as its intended solution.",
+  "start_pose": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "goal": {
+    "kind": "position_region",
+    "center_xy": [
+      2.9883322003435477,
+      0.011735153386686493
+    ],
+    "radius_m": 0.24,
+    "final_posture": "upright"
+  },
+  "checkpoints": [
+    {
+      "name": "duck_under_duct",
+      "kind": "low_passage",
+      "plane_x_m": 1.6433322003435478,
+      "y_interval_m": [
+        -0.23826484661331349,
+        0.6217351533866865
+      ],
+      "maximum_robot_surface_z_m": 0.948,
+      "required_posture": "crouch_no_kneeling"
+    }
+  ],
+  "motion_regions": [
+    {
+      "x_interval_m": [
+        1.26,
+        2.05
+      ],
+      "clearance_m": 0.958,
+      "posture": "crouch_no_kneeling"
+    }
+  ],
+  "topology_hint": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.81,
+      0.0
+    ],
+    [
+      3.0,
+      0.0
+    ]
+  ],
+  "supports_must_be_retained": true,
+  "obstacles": [
+    {
+      "name": "corridor_side_-1",
+      "kind": "box",
+      "pos": [
+        1.3883322003435479,
+        -0.6782648466133135,
+        0.825
+      ],
+      "size": [
+        2.05,
+        0.05,
+        0.825
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "corridor_side_1",
+      "kind": "box",
+      "pos": [
+        1.3883322003435479,
+        0.7017351533866866,
+        0.825
+      ],
+      "size": [
+        2.05,
+        0.05,
+        0.825
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "overhead_duct",
+      "kind": "box",
+      "pos": [
+        1.6433322003435478,
+        0.19173515338668648,
+        1.1079999999999999
+      ],
+      "size": [
+        0.395,
+        0.74,
+        0.15
+      ],
+      "rgba": [
+        0.81,
+        0.4,
+        0.14,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "duct_left_support",
+      "kind": "box",
+      "pos": [
+        1.6433322003435478,
+        0.8567351533866865,
+        0.479
+      ],
+      "size": [
+        0.395,
+        0.045,
+        0.479
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "duct_right_support",
+      "kind": "box",
+      "pos": [
+        1.6433322003435478,
+        -0.47326484661331353,
+        0.479
+      ],
+      "size": [
+        0.395,
+        0.045,
+        0.479
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "shoulder_side_baffle",
+      "kind": "box",
+      "role": "obstacle",
+      "pos": [
+        1.9200000000000002,
+        0.445,
+        0.72
+      ],
+      "size": [
+        0.18,
+        0.13,
+        0.13
+      ],
+      "rgba": [
+        0.68,
+        0.43,
+        0.2,
+        1.0
+      ],
+      "meaning": "Partial shoulder-height wall bracket; opposite side remains open"
+    }
+  ],
+  "varied_feature": "Duct clearance=0.958m; hidden lateral aperture offset and shoulder baffle side",
+  "structural_constraint": "Duct joins side supports and corridor boundaries; its checkpoint must be traversed in crouched walking, not a full crawl or an outside bypass.",
+  "schema": "g1_restarted_tactile_scene_v1",
+  "evaluation_only": true,
+  "actual_map_registration_xy_m": [
+    -0.011667799656452094,
+    0.011735153386686493
+  ],
+  "public_prior_map_file": "C02-V03.prior.json",
+  "geometry_units": "meters; box size entries are half extents; cylinder size is radius,half-height",
+  "initial_pose_contract": "start_pose is nominal only; runner samples actual reset from its separately declared prior distribution. The exact reset is not given to the planner.",
+  "camera_control": "Opaque physical render cap; no RGB/depth/segmentation or global simulator position is delivered to navigation.",
+  "construction_status": "scene_design_only_not_executed",
+  "executed_trials": 0,
+  "collision_mode": "revision02_shells_native_sole_support_foot_shell_obstacle_contacts",
+  "physics_revision": 4,
+  "sole_contact_contract": "Upstream sole spheres contact floor/stair support; foot mesh contacts walls/furniture. Collision masks prevent duplicate support forces. Surface resolution remains a proxy.",
+  "limitations": [
+    "Static construction does not establish controller feasibility or success.",
+    "All contacts, including foot/hand/knee/forearm support, must be logged; task-specific analysis decides their role.",
+    "Vehicle, furniture and bars are parameterized rigid research fixtures, not certified physical-environment CAD."
+  ],
+  "geometry_revision": "whole_body_longitudinal_debris_and_rounded_back_rails_v03",
+  "evaluator_only_lateral_offset_m": 0.18,
+  "public_prior_contract": "Same family-level coarse prior for every variant; no realized rib positions or passable-side hints",
+  "executed_scope": "Feet-supported crouch and upright recovery",
+  "qualified_clearance_design": "0.94..1.021m chosen from empty-floor compact-guard deep-fold envelope (observed maximum0.925m), before measured trials",
+  "physical_additions": "Rounded low debris and partial overhead/body-height intrusions; exact positions and dimensions hidden",
+  "motor_feasibility_required": true,
+  "camera": {
+    "name": "head_camera",
+    "parent_body": "torso_link",
+    "width": 320,
+    "height": 240,
+    "fovy_deg": 70.0,
+    "intrinsics_pixel_center_coordinates": [
+      [
+        171.37776080905377,
+        0,
+        159.5
+      ],
+      [
+        0,
+        171.37776080905377,
+        119.5
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "world_from_mujoco_camera": {
+      "rotation": [
+        [
+          -5.551115123125783e-17,
+          0.17364817770109048,
+          -0.9848077530061847
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9848077530061847,
+          0.17364817770109048
+        ]
+      ],
+      "translation_m": [
+        0.0760365,
+        0.0,
+        1.234
+      ]
+    },
+    "world_from_optical_camera": {
+      "rotation": [
+        [
+          -5.551115123125783e-17,
+          -0.17364817770109048,
+          0.9848077530061847
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9848077530061847,
+          -0.17364817770109048
+        ]
+      ],
+      "translation_m": [
+        0.0760365,
+        0.0,
+        1.234
+      ]
+    },
+    "mujoco_camera_axes": "+X image right, +Y image up, optical viewing direction -Z",
+    "optical_camera_axes": "+X image right, +Y image down, +Z forward",
+    "near_clip_m": 0.0005800689844854991,
+    "far_clip_m": 290.0344995696373,
+    "depth_convention": "linear optical-axis depth in meters, not Euclidean ray range",
+    "time_s": 0.0,
+    "projection_calibration": "exact declared simulation camera",
+    "extrinsics_pose_source": "supplied data state; recompute after any reset or motion",
+    "physical_hardware_calibrated": false,
+    "observer_camera_input_to_planner": false
+  },
+  "cover": {
+    "geom_id": 50,
+    "name": "occlusion__camera_cover",
+    "collision_masks": [
+      0,
+      0
+    ],
+    "adds_mass": false
+  },
+  "obstacle_geom_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

@@ -1,0 +1,618 @@
+{
+  "schema": "height_stratified_contact_memory_v1",
+  "cells": [
+    {
+      "point_xy_m": [
+        1.402560565882988,
+        0.9720881133339856
+      ],
+      "normal_xy": [
+        -0.13858823268692666,
+        -0.9903483187841698
+      ],
+      "normal_base": [
+        -0.15171510143919084,
+        -0.9884224900077969,
+        0.0018732971158227734
+      ],
+      "point_base_height_m": 0.2833411995622332,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 13.260000000001098,
+      "observations": 5,
+      "pose_uncertainty_m": 0.4722523704240009
+    },
+    {
+      "point_xy_m": [
+        2.0559403604493016,
+        0.8822748836124508
+      ],
+      "normal_xy": [
+        -0.14438276871670527,
+        -0.9895216231370689
+      ],
+      "normal_base": [
+        -0.15175054779341315,
+        -0.9884185337206703,
+        0.0007572594521457984
+      ],
+      "point_base_height_m": 0.2755067192001299,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 16.860000000001534,
+      "observations": 3,
+      "pose_uncertainty_m": 0.49215702967281655
+    },
+    {
+      "point_xy_m": [
+        2.056940246772209,
+        0.8763542869478032
+      ],
+      "normal_xy": [
+        -0.14433275497169942,
+        -0.9895291672479237
+      ],
+      "normal_base": [
+        -0.15395693490317355,
+        -0.9880775167907171,
+        -0.0002881109375799966
+      ],
+      "point_base_height_m": 0.2730775213355757,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 16.900000000001512,
+      "observations": 2,
+      "pose_uncertainty_m": 0.4921032020718576
+    },
+    {
+      "point_xy_m": [
+        2.5075583931577827,
+        0.8140745641132564
+      ],
+      "normal_xy": [
+        -0.15437291283446775,
+        -0.9880125262252303
+      ],
+      "normal_base": [
+        -0.15544627301566435,
+        -0.9878442207152396,
+        -0.0005018017962243229
+      ],
+      "point_base_height_m": 0.25209117473803394,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 19.36000000000015,
+      "observations": 3,
+      "pose_uncertainty_m": 0.5089564222388103
+    },
+    {
+      "point_xy_m": [
+        2.5953468874332155,
+        0.8003238730454206
+      ],
+      "normal_xy": [
+        -0.1581076523536643,
+        -0.9874218186717938
+      ],
+      "normal_base": [
+        -0.15533518207125163,
+        -0.987861761043918,
+        0.0003496828597811022
+      ],
+      "point_base_height_m": 0.23768838373163273,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 19.959999999999816,
+      "observations": 3,
+      "pose_uncertainty_m": 0.5136533115296066
+    },
+    {
+      "point_xy_m": [
+        2.7037074510995587,
+        0.7851569499842131
+      ],
+      "normal_xy": [
+        -0.15623643436840545,
+        -0.9877187476809003
+      ],
+      "normal_base": [
+        -0.15810075816821145,
+        -0.9874220466503245,
+        0.001360902466834806
+      ],
+      "point_base_height_m": 0.25909888920116586,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 20.539999999999495,
+      "observations": 3,
+      "pose_uncertainty_m": 0.5183199590073811
+    },
+    {
+      "point_xy_m": [
+        2.8925964357946365,
+        0.75623587929684
+      ],
+      "normal_xy": [
+        -0.15941959261754132,
+        -0.9872087648994188
+      ],
+      "normal_base": [
+        -0.1689019800867011,
+        -0.9856306981457966,
+        0.002061066574277215
+      ],
+      "point_base_height_m": 0.2745207056395889,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 21.679999999998863,
+      "observations": 4,
+      "pose_uncertainty_m": 0.5285323961197499
+    },
+    {
+      "point_xy_m": [
+        3.3316693812466105,
+        0.6791271281258182
+      ],
+      "normal_xy": [
+        -0.17278398843786028,
+        -0.9849596150053449
+      ],
+      "normal_base": [
+        -0.1748781081430235,
+        -0.9845899639668734,
+        0.0005001480085326193
+      ],
+      "point_base_height_m": 0.2534892639142113,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 24.1399999999975,
+      "observations": 3,
+      "pose_uncertainty_m": 0.5497118242828634
+    },
+    {
+      "point_xy_m": [
+        3.560391658145745,
+        0.3662335762987086
+      ],
+      "normal_xy": [
+        -0.9861494125186395,
+        0.16585751109702251
+      ],
+      "normal_base": [
+        -0.9845263838482742,
+        0.17523463500346453,
+        -0.000788797719844755
+      ],
+      "point_base_height_m": -0.3824035613510735,
+      "source_body_part": "shin",
+      "anatomical_region": "shin",
+      "last_seen_s": 24.779999999997145,
+      "observations": 3,
+      "pose_uncertainty_m": 0.540178357346439
+    },
+    {
+      "point_xy_m": [
+        3.482686058853133,
+        0.45917170394088086
+      ],
+      "normal_xy": [
+        -0.987187478416103,
+        0.1595630513435747
+      ],
+      "normal_base": [
+        -0.9880267860816477,
+        0.15428076639939883,
+        -0.0007177077295580508
+      ],
+      "point_base_height_m": 0.23946580180126364,
+      "source_body_part": "torso",
+      "anatomical_region": "chest",
+      "last_seen_s": 24.959999999997045,
+      "observations": 4,
+      "pose_uncertainty_m": 0.5158586279912258
+    },
+    {
+      "point_xy_m": [
+        3.518924899631332,
+        0.4003281063777446
+      ],
+      "normal_xy": [
+        -0.9888446911594649,
+        0.09983253334697226
+      ],
+      "normal_base": [
+        -0.18032221888812913,
+        -0.9773762097186495,
+        0.11054248980038359
+      ],
+      "point_base_height_m": 0.25011623754715795,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 31.87999999999321,
+      "observations": 3,
+      "pose_uncertainty_m": 0.4921570418130898
+    },
+    {
+      "point_xy_m": [
+        3.4309822898294184,
+        0.7520118806115272
+      ],
+      "normal_xy": [
+        -0.15618622758802042,
+        -0.9877268581074269
+      ],
+      "normal_base": [
+        -0.056921704309261655,
+        -0.9983778861200177,
+        0.0012312940565245476
+      ],
+      "point_base_height_m": 0.2152481151807064,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 25.319999999996845,
+      "observations": 5,
+      "pose_uncertainty_m": 0.5122859588775541
+    },
+    {
+      "point_xy_m": [
+        3.618292541783905,
+        0.45750775862516446
+      ],
+      "normal_xy": [
+        -0.9892243302909172,
+        0.1464071162713896
+      ],
+      "normal_base": [
+        -0.9993074917986129,
+        0.03720693711638815,
+        0.00042504774229244275
+      ],
+      "point_base_height_m": -0.37489208990462314,
+      "source_body_part": "shin",
+      "anatomical_region": "shin",
+      "last_seen_s": 25.379999999996812,
+      "observations": 1,
+      "pose_uncertainty_m": 0.5087421707193954
+    },
+    {
+      "point_xy_m": [
+        3.6446688012262074,
+        0.6416565608855872
+      ],
+      "normal_xy": [
+        -0.99108184946516,
+        0.13325363949314256
+      ],
+      "normal_base": [
+        -0.8924953860843895,
+        -0.4510562610091196,
+        -0.0004849974727900124
+      ],
+      "point_base_height_m": -0.3829987962753522,
+      "source_body_part": "shin",
+      "anatomical_region": "shin",
+      "last_seen_s": 27.499999999995637,
+      "observations": 12,
+      "pose_uncertainty_m": 0.4995642198864658
+    },
+    {
+      "point_xy_m": [
+        3.5107629865300587,
+        0.6696128560988832
+      ],
+      "normal_xy": [
+        -0.9908836593693632,
+        0.1321714807051453
+      ],
+      "normal_base": [
+        -0.9726598114326078,
+        -0.2307652875561976,
+        0.026082049056560405
+      ],
+      "point_base_height_m": 0.23850036743769482,
+      "source_body_part": "torso",
+      "anatomical_region": "chest",
+      "last_seen_s": 26.49999999999619,
+      "observations": 2,
+      "pose_uncertainty_m": 0.5031751129405245
+    },
+    {
+      "point_xy_m": [
+        3.5315749588398053,
+        0.7894137879151355
+      ],
+      "normal_xy": [
+        -0.9238636023668638,
+        0.11875352433647597
+      ],
+      "normal_base": [
+        -0.8120921813580266,
+        -0.45621556779418937,
+        0.3638318906849527
+      ],
+      "point_base_height_m": 0.23773712763868754,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 27.719999999995515,
+      "observations": 6,
+      "pose_uncertainty_m": 0.4989591525893268
+    },
+    {
+      "point_xy_m": [
+        3.530988117015298,
+        0.7403562667602717
+      ],
+      "normal_xy": [
+        -0.9493904116568033,
+        0.11844079769653076
+      ],
+      "normal_base": [
+        -0.7433598237387549,
+        -0.6023176477208287,
+        0.2909117111687623
+      ],
+      "point_base_height_m": 0.244639411412077,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 28.35999999999516,
+      "observations": 5,
+      "pose_uncertainty_m": 0.49779683765790567
+    },
+    {
+      "point_xy_m": [
+        3.5371750555705335,
+        0.6545819994263826
+      ],
+      "normal_xy": [
+        -0.9677448384762889,
+        0.09885858018731239
+      ],
+      "normal_base": [
+        -0.42620045976600185,
+        -0.8744462587085603,
+        0.23172593451285073
+      ],
+      "point_base_height_m": 0.24800607960787113,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 30.099999999994196,
+      "observations": 7,
+      "pose_uncertainty_m": 0.49462848702157014
+    },
+    {
+      "point_xy_m": [
+        3.525425572659828,
+        0.6167735956811689
+      ],
+      "normal_xy": [
+        -0.9547265913942217,
+        0.11001557181353037
+      ],
+      "normal_base": [
+        -0.4284360307949729,
+        -0.8602609242975856,
+        0.2763941201315901
+      ],
+      "point_base_height_m": 0.2410429444977259,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 30.03999999999423,
+      "observations": 3,
+      "pose_uncertainty_m": 0.4974725996010439
+    },
+    {
+      "point_xy_m": [
+        3.5353582715541947,
+        0.6382989871176974
+      ],
+      "normal_xy": [
+        -0.9631707947754323,
+        0.10401985152629406
+      ],
+      "normal_base": [
+        -0.4271540881721305,
+        -0.8695156665510554,
+        0.24795542054996786
+      ],
+      "point_base_height_m": 0.23996036616897154,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 30.079999999994207,
+      "observations": 2,
+      "pose_uncertainty_m": 0.4962315157853461
+    },
+    {
+      "point_xy_m": [
+        3.516442235745393,
+        0.3985476969389504
+      ],
+      "normal_xy": [
+        -0.9918818188558042,
+        0.10000714287740863
+      ],
+      "normal_base": [
+        -0.18184970874588977,
+        -0.9801845003019768,
+        0.0785431651819566
+      ],
+      "point_base_height_m": 0.24704600803357454,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 31.919999999993188,
+      "observations": 2,
+      "pose_uncertainty_m": 0.49187097464198015
+    },
+    {
+      "point_xy_m": [
+        3.502455126752933,
+        0.23175518308101983
+      ],
+      "normal_xy": [
+        -0.9952683905058934,
+        0.09682638125446015
+      ],
+      "normal_base": [
+        -0.14479774017381414,
+        -0.9894281841991274,
+        0.008092141433367755
+      ],
+      "point_base_height_m": 0.24830014478194634,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 33.13999999999454,
+      "observations": 3,
+      "pose_uncertainty_m": 0.48846829662578634
+    },
+    {
+      "point_xy_m": [
+        3.505213782331347,
+        0.12504268073968863
+      ],
+      "normal_xy": [
+        -0.996710165137533,
+        0.07396670660862667
+      ],
+      "normal_base": [
+        -0.12559006268853573,
+        -0.9915288009578465,
+        0.033132657982513324
+      ],
+      "point_base_height_m": 0.2427180331458563,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 34.31999999999598,
+      "observations": 3,
+      "pose_uncertainty_m": 0.47690622255475124
+    },
+    {
+      "point_xy_m": [
+        3.502508508319614,
+        0.14884437606024148
+      ],
+      "normal_xy": [
+        -0.997310815361371,
+        0.07328795588260198
+      ],
+      "normal_base": [
+        -0.1245021351816977,
+        -0.9922193332370677,
+        0.0001143931253011847
+      ],
+      "point_base_height_m": 0.20607355190062213,
+      "source_body_part": "upper_arm",
+      "anatomical_region": "upper_arm",
+      "last_seen_s": 34.299999999995954,
+      "observations": 1,
+      "pose_uncertainty_m": 0.47701743120839457
+    },
+    {
+      "point_xy_m": [
+        3.5106090049293655,
+        -0.09254577821956697
+      ],
+      "normal_xy": [
+        -0.9975353470095283,
+        0.058436894173640674
+      ],
+      "normal_base": [
+        -0.09505550884075767,
+        -0.9947140741806693,
+        0.03883762178506352
+      ],
+      "point_base_height_m": 0.24878605400091508,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 36.07999999999813,
+      "observations": 1,
+      "pose_uncertainty_m": 0.4644099929531309
+    },
+    {
+      "point_xy_m": [
+        3.5059859991055102,
+        -0.060390741948128476
+      ],
+      "normal_xy": [
+        -0.9982961688826979,
+        0.05835031322554543
+      ],
+      "normal_base": [
+        -0.0949969455583291,
+        -0.9954775638827724,
+        -1.1857892320440716e-05
+      ],
+      "point_base_height_m": 0.2137564198920918,
+      "source_body_part": "upper_arm",
+      "anatomical_region": "upper_arm",
+      "last_seen_s": 36.07999999999813,
+      "observations": 1,
+      "pose_uncertainty_m": 0.4644099929531309
+    },
+    {
+      "point_xy_m": [
+        3.516181680898016,
+        -0.07021939837945072
+      ],
+      "normal_xy": [
+        -0.9984784567929175,
+        0.05006876847819315
+      ],
+      "normal_base": [
+        -0.09660475409712539,
+        -0.9950545873178631,
+        0.02310605426098037
+      ],
+      "point_base_height_m": 0.24524445678314097,
+      "source_body_part": "shoulder",
+      "anatomical_region": "shoulder",
+      "last_seen_s": 36.11999999999818,
+      "observations": 2,
+      "pose_uncertainty_m": 0.458632219259832
+    },
+    {
+      "point_xy_m": [
+        3.512747939689558,
+        -0.02085608145290071
+      ],
+      "normal_xy": [
+        -0.9987697323216472,
+        0.04958083142194802
+      ],
+      "normal_base": [
+        -0.0965281656551632,
+        -0.9953298700840821,
+        -0.0008734721814188573
+      ],
+      "point_base_height_m": 0.1008057330120624,
+      "source_body_part": "forearm",
+      "anatomical_region": "forearm",
+      "last_seen_s": 36.099999999998154,
+      "observations": 1,
+      "pose_uncertainty_m": 0.4587204012937224
+    },
+    {
+      "point_xy_m": [
+        3.6680559074874886,
+        -1.1381013657111105
+      ],
+      "normal_xy": [
+        0.7544340884608742,
+        0.6563758116871494
+      ],
+      "normal_base": [
+        -0.6493519590607864,
+        0.7604880230902215,
+        4.945751246478949e-07
+      ],
+      "point_base_height_m": -0.39885602223679084,
+      "source_body_part": "shin",
+      "anatomical_region": "shin",
+      "last_seen_s": 43.30000000000695,
+      "observations": 2,
+      "pose_uncertainty_m": 0.4758366091930955
+    }
+  ],
+  "unobserved_space": "unknown",
+  "free_space_from_absence_of_contact": false,
+  "source": "local skin transformed by estimated pose; heights remain relative to sensed body frame",
+  "limitation": "Local uncertain contact sketch, not a complete or calibrated global 3D map"
+}

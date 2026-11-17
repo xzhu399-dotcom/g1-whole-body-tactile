@@ -1,0 +1,13 @@
+# Preserve the exact bytes used by recorded source and asset hashes.
+* -text
+README.md text eol=lf
+*.onnx binary
+*.pt binary
+*.STL binary
+*.stl binary
+*.mp4 binary
+*.pptx binary
+*.pdf binary
+*.npz binary
+*.gz binary
+*.png binary

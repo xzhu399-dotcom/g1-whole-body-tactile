@@ -1,0 +1,423 @@
+{
+  "scene_id": "C03-V04",
+  "family_id": "C03",
+  "family_name": "Change posture through a tight bar passage",
+  "action_group": "crawling_low_posture",
+  "variant": 4,
+  "required_motion": "Probe the first bar, lower posture, crawl through the low section, change lateral alignment around an offset post, and crouch/stand when clearance increases.",
+  "tactile_decision": "Distributed body clearance and support contacts select posture and localization corrections; required checkpoints prevent bypass around the bars.",
+  "controller_requirement": "Qualified crawl/crouch transitions with contact-aware whole-body clearance control and constrained-route planning.",
+  "start_pose": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "goal": {
+    "kind": "position_region",
+    "center_xy": [
+      4.596583751968207,
+      -0.013174339117973628
+    ],
+    "radius_m": 0.22,
+    "final_posture": "upright"
+  },
+  "checkpoints": [
+    {
+      "name": "low_bar_section",
+      "kind": "low_passage",
+      "plane_x_m": 1.8665837519682058,
+      "y_interval_m": [
+        -0.4431743391179736,
+        0.4168256608820264
+      ],
+      "maximum_robot_surface_z_m": 0.596,
+      "required_posture": "supported_crawl"
+    },
+    {
+      "name": "higher_bar_section",
+      "kind": "low_passage",
+      "plane_x_m": 3.681583751968206,
+      "y_interval_m": [
+        -0.4431743391179736,
+        0.4168256608820264
+      ],
+      "maximum_robot_surface_z_m": 0.975,
+      "required_posture": "crouch"
+    }
+  ],
+  "motion_regions": [
+    {
+      "x_interval_m": [
+        1.1,
+        2.5100000000000002
+      ],
+      "clearance_m": 0.606,
+      "posture": "crawl"
+    },
+    {
+      "x_interval_m": [
+        3.45,
+        3.9250000000000003
+      ],
+      "clearance_m": 0.985,
+      "posture": "crouch"
+    }
+  ],
+  "topology_hint": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      1.1,
+      0.0
+    ],
+    [
+      2.35,
+      0.25
+    ],
+    [
+      3.25,
+      0.23
+    ],
+    [
+      4.590000000000001,
+      0.0
+    ]
+  ],
+  "supports_must_be_retained": true,
+  "obstacles": [
+    {
+      "name": "corridor_side_-1",
+      "kind": "box",
+      "pos": [
+        2.066583751968206,
+        -0.7431743391179737,
+        0.9
+      ],
+      "size": [
+        2.7100000000000004,
+        0.05,
+        0.9
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "corridor_side_1",
+      "kind": "box",
+      "pos": [
+        2.066583751968206,
+        0.7168256608820265,
+        0.9
+      ],
+      "size": [
+        2.7100000000000004,
+        0.05,
+        0.9
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "low_crossbar",
+      "kind": "box",
+      "pos": [
+        1.3315837519682057,
+        -0.013174339117973628,
+        0.6659999999999999
+      ],
+      "size": [
+        0.15,
+        0.76,
+        0.06
+      ],
+      "rgba": [
+        0.81,
+        0.4,
+        0.14,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "overhead_slab",
+      "kind": "box",
+      "pos": [
+        2.116583751968206,
+        -0.013174339117973628,
+        0.786
+      ],
+      "size": [
+        0.37,
+        0.76,
+        0.18
+      ],
+      "rgba": [
+        0.81,
+        0.4,
+        0.14,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "offset_vertical_bar",
+      "kind": "cylinder",
+      "pos": [
+        2.856583751968206,
+        -0.2531743391179736,
+        0.73
+      ],
+      "size": [
+        0.09,
+        0.73
+      ],
+      "rgba": [
+        0.81,
+        0.4,
+        0.14,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "higher_crossbar",
+      "kind": "box",
+      "pos": [
+        3.681583751968206,
+        -0.013174339117973628,
+        1.045
+      ],
+      "size": [
+        0.13,
+        0.76,
+        0.06
+      ],
+      "rgba": [
+        0.81,
+        0.4,
+        0.14,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "narrow_side_rail",
+      "kind": "box",
+      "pos": [
+        3.226583751968206,
+        0.5568256608820263,
+        0.48
+      ],
+      "size": [
+        0.43,
+        0.07,
+        0.1
+      ],
+      "rgba": [
+        0.85,
+        0.67,
+        0.2,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "rounded_floor_debris",
+      "kind": "capsule",
+      "role": "obstacle",
+      "pos": [
+        1.7400000000000002,
+        0.16,
+        0.06
+      ],
+      "size": [
+        0.06,
+        0.2,
+        0.0
+      ],
+      "quat": [
+        0.7071067811865476,
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "rgba": [
+        0.42,
+        0.32,
+        0.22,
+        1.0
+      ],
+      "meaning": "Longitudinal rounded floor pipe; a narrower head path and a wider chest/limb path can differ"
+    },
+    {
+      "name": "partial_overhead_protrusion",
+      "kind": "capsule",
+      "role": "obstacle",
+      "pos": [
+        2.37,
+        -0.12000000000000001,
+        0.42
+      ],
+      "size": [
+        0.07,
+        0.1,
+        0.0
+      ],
+      "quat": [
+        0.7071067811865476,
+        0.7071067811865476,
+        0.0,
+        0.0
+      ],
+      "rgba": [
+        0.42,
+        0.49,
+        0.54,
+        1.0
+      ],
+      "meaning": "Rounded partial-width underbody rail, with an alternate lateral lane; no sharp-edged capture pocket"
+    }
+  ],
+  "varied_feature": "Low clearance=0.606m,higher bar=0.985m,post side=-1; bar spacing varies",
+  "structural_constraint": "Side boundaries and full-width overhead bars force passage through both checkpoint sections; a changed lateral alignment around the post and multiple posture modes are required.",
+  "schema": "g1_restarted_tactile_scene_v1",
+  "evaluation_only": true,
+  "actual_map_registration_xy_m": [
+    0.0065837519682058025,
+    -0.013174339117973628
+  ],
+  "public_prior_map_file": "C03-V04.prior.json",
+  "geometry_units": "meters; box size entries are half extents; cylinder size is radius,half-height",
+  "initial_pose_contract": "start_pose is nominal only; runner samples actual reset from its separately declared prior distribution. The exact reset is not given to the planner.",
+  "camera_control": "Opaque physical render cap; no RGB/depth/segmentation or global simulator position is delivered to navigation.",
+  "construction_status": "scene_design_only_not_executed",
+  "executed_trials": 0,
+  "collision_mode": "revision02_shells_native_sole_support_foot_shell_obstacle_contacts",
+  "physics_revision": 4,
+  "sole_contact_contract": "Upstream sole spheres contact floor/stair support; foot mesh contacts walls/furniture. Collision masks prevent duplicate support forces. Surface resolution remains a proxy.",
+  "limitations": [
+    "Static construction does not establish controller feasibility or success.",
+    "All contacts, including foot/hand/knee/forearm support, must be logged; task-specific analysis decides their role.",
+    "Vehicle, furniture and bars are parameterized rigid research fixtures, not certified physical-environment CAD."
+  ],
+  "geometry_revision": "whole_body_longitudinal_debris_and_rounded_back_rails_v03",
+  "evaluator_only_lateral_offset_m": 0.0,
+  "public_prior_contract": "Same family-level coarse prior for every variant; no realized rib positions or passable-side hints",
+  "executed_scope": "Prone entry and exit",
+  "physical_additions": "Rounded low debris and partial overhead/body-height intrusions; exact positions and dimensions hidden",
+  "motor_feasibility_required": true,
+  "camera": {
+    "name": "head_camera",
+    "parent_body": "torso_link",
+    "width": 320,
+    "height": 240,
+    "fovy_deg": 70.0,
+    "intrinsics_pixel_center_coordinates": [
+      [
+        171.37776080905377,
+        0,
+        159.5
+      ],
+      [
+        0,
+        171.37776080905377,
+        119.5
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "world_from_mujoco_camera": {
+      "rotation": [
+        [
+          -5.551115123125783e-17,
+          0.17364817770109048,
+          -0.9848077530061847
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9848077530061847,
+          0.17364817770109048
+        ]
+      ],
+      "translation_m": [
+        0.0760365,
+        0.0,
+        1.234
+      ]
+    },
+    "world_from_optical_camera": {
+      "rotation": [
+        [
+          -5.551115123125783e-17,
+          -0.17364817770109048,
+          0.9848077530061847
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9848077530061847,
+          -0.17364817770109048
+        ]
+      ],
+      "translation_m": [
+        0.0760365,
+        0.0,
+        1.234
+      ]
+    },
+    "mujoco_camera_axes": "+X image right, +Y image up, optical viewing direction -Z",
+    "optical_camera_axes": "+X image right, +Y image down, +Z forward",
+    "near_clip_m": 0.0007171952199575131,
+    "far_clip_m": 358.5976190376944,
+    "depth_convention": "linear optical-axis depth in meters, not Euclidean ray range",
+    "time_s": 0.0,
+    "projection_calibration": "exact declared simulation camera",
+    "extrinsics_pose_source": "supplied data state; recompute after any reset or motion",
+    "physical_hardware_calibrated": false,
+    "observer_camera_input_to_planner": false
+  },
+  "cover": {
+    "geom_id": 53,
+    "name": "occlusion__camera_cover",
+    "collision_masks": [
+      0,
+      0
+    ],
+    "adds_mass": false
+  },
+  "obstacle_geom_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "scene_id": "W04-V01",
+  "family_id": "W04",
+  "family_name": "Navigate between room locations through clutter",
+  "action_group": "walking",
+  "variant": 1,
+  "required_motion": "Learned walking with compact arms, bounded shoulder-side/yaw probes, contact-normal release and route change",
+  "tactile_decision": "Use any observed body-region cue to acquire a local boundary; compare whole skin with distal skin only",
+  "controller_requirement": "Qualified walking/turning/active-arm probing and belief-space obstacle navigation.",
+  "start_pose": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "goal": {
+    "kind": "position_region",
+    "center_xy": [
+      3.8,
+      0.0
+    ],
+    "radius_m": 0.35
+  },
+  "checkpoints": [],
+  "motion_regions": [],
+  "topology_hint": [
+    [
+      0.05,
+      -0.38
+    ],
+    [
+      0.65,
+      -0.65
+    ],
+    [
+      1.9,
+      -0.8
+    ],
+    [
+      2.65,
+      0.25
+    ],
+    [
+      3.5999999999999996,
+      -0.55
+    ]
+  ],
+  "supports_must_be_retained": false,
+  "obstacles": [
+    {
+      "name": "room_rear_wall",
+      "kind": "box",
+      "pos": [
+        -0.7479499916557694,
+        -0.010462974295869697,
+        1.025
+      ],
+      "size": [
+        0.05,
+        1.75,
+        1.025
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "room_side_-1",
+      "kind": "box",
+      "pos": [
+        1.7020500083442305,
+        -1.7104629742958697,
+        1.025
+      ],
+      "size": [
+        2.5,
+        0.05,
+        1.025
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "room_side_1",
+      "kind": "box",
+      "pos": [
+        1.7020500083442305,
+        1.6895370257041302,
+        1.025
+      ],
+      "size": [
+        2.5,
+        0.05,
+        1.025
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "room_far_wall",
+      "kind": "box",
+      "pos": [
+        4.15205000834423,
+        -0.010462974295869697,
+        1.025
+      ],
+      "size": [
+        0.05,
+        1.75,
+        1.025
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "cabinet",
+      "kind": "box",
+      "pos": [
+        1.2020500083442307,
+        0.2895370257041303,
+        0.65
+      ],
+      "size": [
+        0.32,
+        0.38,
+        0.65
+      ],
+      "rgba": [
+        0.81,
+        0.4,
+        0.14,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "round_post",
+      "kind": "cylinder",
+      "pos": [
+        2.352050008344231,
+        -0.49046297429586966,
+        0.7
+      ],
+      "size": [
+        0.17,
+        0.7
+      ],
+      "rgba": [
+        0.81,
+        0.4,
+        0.14,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "offset_shelf",
+      "kind": "box",
+      "pos": [
+        3.0520500083442306,
+        0.6695370257041303,
+        0.83
+      ],
+      "size": [
+        0.3,
+        0.26,
+        0.83
+      ],
+      "rgba": [
+        0.81,
+        0.4,
+        0.14,
+        1
+      ],
+      "role": "obstacle",
+      "quat": [
+        0.9982005399352042,
+        0.0,
+        0.0,
+        0.059964006479444595
+      ]
+    },
+    {
+      "name": "projecting_chest_shelf",
+      "kind": "box",
+      "pos": [
+        0.7520500083442306,
+        0.2895370257041303,
+        0.94
+      ],
+      "size": [
+        0.14,
+        0.44,
+        0.085
+      ],
+      "rgba": [
+        0.3,
+        0.55,
+        0.62,
+        1.0
+      ],
+      "role": "obstacle",
+      "material": "padded research fixture",
+      "solref": [
+        0.04,
+        1.0
+      ],
+      "friction": [
+        0.45,
+        0.005,
+        0.0001
+      ]
+    },
+    {
+      "name": "projecting_thigh_ledge",
+      "kind": "box",
+      "pos": [
+        2.8720500083442304,
+        0.6695370257041303,
+        0.4
+      ],
+      "size": [
+        0.15,
+        0.24,
+        0.045
+      ],
+      "rgba": [
+        0.3,
+        0.55,
+        0.62,
+        1.0
+      ],
+      "role": "obstacle",
+      "material": "padded research fixture",
+      "solref": [
+        0.04,
+        1.0
+      ],
+      "friction": [
+        0.45,
+        0.005,
+        0.0001
+      ]
+    }
+  ],
+  "room_interior_bounds_xy_m": [
+    [
+      -0.6979499916557693,
+      4.10205000834423
+    ],
+    [
+      -1.6604629742958696,
+      1.6395370257041302
+    ]
+  ],
+  "varied_feature": "Mirrored clutter side=+1; cabinet x=1.20m, rotated shelf and varying post radius; upper shelf and knee/thigh-height ledge",
+  "structural_constraint": "Start and target are inside the same enclosed cluttered room. The straight start-target segment is obstructed by physical furniture.",
+  "schema": "g1_restarted_tactile_scene_v1",
+  "evaluation_only": true,
+  "actual_map_registration_xy_m": [
+    0.0020500083442306846,
+    -0.010462974295869697
+  ],
+  "public_prior_map_file": "W04-V01.prior.json",
+  "geometry_units": "meters; box size entries are half extents; cylinder size is radius,half-height",
+  "initial_pose_contract": "start_pose is nominal only; runner samples actual reset from its separately declared prior distribution. The exact reset is not given to the planner.",
+  "camera_control": "Opaque physical render cap; no RGB/depth/segmentation or global simulator position is delivered to navigation.",
+  "construction_status": "compiled_static_scene_not_executed",
+  "executed_trials": 0,
+  "collision_mode": "revision02_shells_native_sole_support_foot_shell_obstacle_contacts",
+  "physics_revision": 11,
+  "sole_contact_contract": "Upstream sole spheres contact floor/stair support; foot mesh contacts walls/furniture. Collision masks prevent duplicate support forces. Surface resolution remains a proxy.",
+  "limitations": [
+    "Static construction does not establish controller feasibility or success.",
+    "All contacts, including foot/hand/knee/forearm support, must be logged; task-specific analysis decides their role.",
+    "Vehicle, furniture and bars are parameterized rigid research fixtures, not certified physical-environment CAD."
+  ],
+  "revision_scope": "Same scene collision geometry; shared reset prior and hidden layout. W04 destination fixed across variants.",
+  "geometry_revision": "whole_body_walking_padded_projections_v02",
+  "whole_body_fixture_scope": "Rigid padded research fixtures with declared solver compliance. No extra mass, root wrench, contact quota, or concealed navigation geometry.",
+  "obstacle_geom_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "camera": {
+    "name": "head_camera",
+    "parent_body": "torso_link",
+    "width": 320,
+    "height": 240,
+    "fovy_deg": 70.0,
+    "intrinsics_pixel_center_coordinates": [
+      [
+        171.37776080905377,
+        0,
+        159.5
+      ],
+      [
+        0,
+        171.37776080905377,
+        119.5
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "world_from_mujoco_camera": {
+      "rotation": [
+        [
+          -5.551115123125783e-17,
+          0.17364817770109048,
+          -0.9848077530061847
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9848077530061847,
+          0.17364817770109048
+        ]
+      ],
+      "translation_m": [
+        0.0760365,
+        0.0,
+        1.237
+      ]
+    },
+    "world_from_optical_camera": {
+      "rotation": [
+        [
+          -5.551115123125783e-17,
+          -0.17364817770109048,
+          0.9848077530061847
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9848077530061847,
+          -0.17364817770109048
+        ]
+      ],
+      "translation_m": [
+        0.0760365,
+        0.0,
+        1.237
+      ]
+    },
+    "mujoco_camera_axes": "+X image right, +Y image up, optical viewing direction -Z",
+    "optical_camera_axes": "+X image right, +Y image down, +Z forward",
+    "near_clip_m": 0.0008957400419450696,
+    "far_clip_m": 447.87003228668345,
+    "depth_convention": "linear optical-axis depth in meters, not Euclidean ray range",
+    "time_s": 0.0,
+    "projection_calibration": "exact declared simulation camera",
+    "extrinsics_pose_source": "supplied data state; recompute after any reset or motion",
+    "physical_hardware_calibrated": false,
+    "observer_camera_input_to_planner": false
+  },
+  "cover": {
+    "name": "occlusion__camera_cover",
+    "geom_id": 53,
+    "collision_masks": [
+      0,
+      0
+    ],
+    "adds_mass": false
+  }
+}

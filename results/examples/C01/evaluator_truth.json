@@ -1,0 +1,515 @@
+{
+  "scene_id": "C01-V01",
+  "family_id": "C01",
+  "family_name": "Crawl beneath a raised rescue vehicle",
+  "action_group": "crawling_low_posture",
+  "variant": 1,
+  "required_motion": "Approach upright, lower into supported crawling, feel the underbody and sides, crawl through, then stand after clearing the rear.",
+  "tactile_decision": "Knee/forearm/hand support and head/back/shoulder clearance contacts constrain body pose under the vehicle.",
+  "controller_requirement": "Qualified stand-to-crawl, supported crawl and crawl-to-stand control; vehicle clearance is not enlarged to fit upright walking.",
+  "start_pose": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "goal": {
+    "kind": "position_region",
+    "center_xy": [
+      4.921582010682221,
+      -0.021008424016553683
+    ],
+    "radius_m": 0.25,
+    "final_posture": "upright"
+  },
+  "checkpoints": [
+    {
+      "name": "under_vehicle",
+      "kind": "low_passage",
+      "plane_x_m": 2.6465820106822213,
+      "y_interval_m": [
+        -0.32100842401655366,
+        0.6789915759834464
+      ],
+      "maximum_robot_surface_z_m": 0.47,
+      "required_posture": "supported_crawl"
+    }
+  ],
+  "motion_regions": [
+    {
+      "x_interval_m": [
+        1.0,
+        4.25
+      ],
+      "clearance_m": 0.48,
+      "posture": "crawl"
+    }
+  ],
+  "topology_hint": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.55,
+      0.0
+    ],
+    [
+      2.625,
+      0.0
+    ],
+    [
+      4.9,
+      0.0
+    ]
+  ],
+  "supports_must_be_retained": true,
+  "obstacles": [
+    {
+      "name": "corridor_side_-1",
+      "kind": "box",
+      "pos": [
+        2.321582010682221,
+        -1.0210084240165538,
+        0.975
+      ],
+      "size": [
+        2.95,
+        0.05,
+        0.975
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "corridor_side_1",
+      "kind": "box",
+      "pos": [
+        2.321582010682221,
+        0.9789915759834463,
+        0.975
+      ],
+      "size": [
+        2.95,
+        0.05,
+        0.975
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "vehicle_underbody",
+      "kind": "box",
+      "pos": [
+        2.6465820106822213,
+        0.17899157598344634,
+        0.58
+      ],
+      "size": [
+        1.625,
+        0.86,
+        0.1
+      ],
+      "rgba": [
+        0.15,
+        0.36,
+        0.52,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "vehicle_hood",
+      "kind": "box",
+      "pos": [
+        1.4915820106822213,
+        0.17899157598344634,
+        0.8999999999999999
+      ],
+      "size": [
+        0.47,
+        0.86,
+        0.22
+      ],
+      "rgba": [
+        0.15,
+        0.36,
+        0.52,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "vehicle_rear_body",
+      "kind": "box",
+      "pos": [
+        3.8515820106822214,
+        0.17899157598344634,
+        0.9099999999999999
+      ],
+      "size": [
+        0.42,
+        0.86,
+        0.23
+      ],
+      "rgba": [
+        0.15,
+        0.36,
+        0.52,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "vehicle_cabin",
+      "kind": "box",
+      "pos": [
+        2.696582010682221,
+        0.17899157598344634,
+        1.18
+      ],
+      "size": [
+        0.83,
+        0.76,
+        0.43
+      ],
+      "rgba": [
+        0.15,
+        0.36,
+        0.52,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "vehicle_windshield",
+      "kind": "box",
+      "pos": [
+        1.9565820106822214,
+        0.17899157598344634,
+        1.35
+      ],
+      "size": [
+        0.035,
+        0.74,
+        0.22
+      ],
+      "rgba": [
+        0.12,
+        0.2,
+        0.25,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "wheel_front_-1",
+      "kind": "cylinder",
+      "pos": [
+        1.5715820106822214,
+        -0.6510084240165537,
+        0.42
+      ],
+      "size": [
+        0.42,
+        0.115
+      ],
+      "rgba": [
+        0.055,
+        0.06,
+        0.065,
+        1
+      ],
+      "role": "obstacle",
+      "quat": [
+        0.7071067811865476,
+        0.7071067811865476,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "wheel_front_1",
+      "kind": "cylinder",
+      "pos": [
+        1.5715820106822214,
+        1.0089915759834462,
+        0.42
+      ],
+      "size": [
+        0.42,
+        0.115
+      ],
+      "rgba": [
+        0.055,
+        0.06,
+        0.065,
+        1
+      ],
+      "role": "obstacle",
+      "quat": [
+        0.7071067811865476,
+        0.7071067811865476,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "wheel_rear_-1",
+      "kind": "cylinder",
+      "pos": [
+        3.7215820106822215,
+        -0.6510084240165537,
+        0.42
+      ],
+      "size": [
+        0.42,
+        0.115
+      ],
+      "rgba": [
+        0.055,
+        0.06,
+        0.065,
+        1
+      ],
+      "role": "obstacle",
+      "quat": [
+        0.7071067811865476,
+        0.7071067811865476,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "wheel_rear_1",
+      "kind": "cylinder",
+      "pos": [
+        3.7215820106822215,
+        1.0089915759834462,
+        0.42
+      ],
+      "size": [
+        0.42,
+        0.115
+      ],
+      "rgba": [
+        0.055,
+        0.06,
+        0.065,
+        1
+      ],
+      "role": "obstacle",
+      "quat": [
+        0.7071067811865476,
+        0.7071067811865476,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rounded_floor_debris",
+      "kind": "capsule",
+      "role": "obstacle",
+      "pos": [
+        1.35,
+        -0.15,
+        0.06
+      ],
+      "size": [
+        0.06,
+        0.2,
+        0.0
+      ],
+      "quat": [
+        0.7071067811865476,
+        0.0,
+        0.7071067811865476,
+        0.0
+      ],
+      "rgba": [
+        0.42,
+        0.32,
+        0.22,
+        1.0
+      ],
+      "meaning": "Longitudinal rounded floor pipe; a narrower head path and a wider chest/limb path can differ"
+    },
+    {
+      "name": "partial_overhead_protrusion",
+      "kind": "capsule",
+      "role": "obstacle",
+      "pos": [
+        1.98,
+        0.1,
+        0.42
+      ],
+      "size": [
+        0.07,
+        0.1,
+        0.0
+      ],
+      "quat": [
+        0.7071067811865476,
+        0.7071067811865476,
+        0.0,
+        0.0
+      ],
+      "rgba": [
+        0.42,
+        0.49,
+        0.54,
+        1.0
+      ],
+      "meaning": "Rounded partial-width underbody rail, with an alternate lateral lane; no sharp-edged capture pocket"
+    }
+  ],
+  "vehicle": {
+    "underbody_clearance_m": 0.48,
+    "length_m": 3.25,
+    "width_m": 1.72,
+    "fixture_type": "parameterized raised rescue/off-road vehicle; not calibrated production-car CAD"
+  },
+  "varied_feature": "Underbody=0.480m, vehicle length=3.25m, wheelbase/width vary",
+  "structural_constraint": "Side boundaries leave no humanoid-width path around the vehicle; the mandatory underbody checkpoint requires low passage, then upright recovery outside.",
+  "schema": "g1_restarted_tactile_scene_v1",
+  "evaluation_only": true,
+  "actual_map_registration_xy_m": [
+    0.021582010682221292,
+    -0.021008424016553683
+  ],
+  "public_prior_map_file": "C01-V01.prior.json",
+  "geometry_units": "meters; box size entries are half extents; cylinder size is radius,half-height",
+  "initial_pose_contract": "start_pose is nominal only; runner samples actual reset from its separately declared prior distribution. The exact reset is not given to the planner.",
+  "camera_control": "Opaque physical render cap; no RGB/depth/segmentation or global simulator position is delivered to navigation.",
+  "construction_status": "scene_design_only_not_executed",
+  "executed_trials": 0,
+  "collision_mode": "revision02_shells_native_sole_support_foot_shell_obstacle_contacts",
+  "physics_revision": 4,
+  "sole_contact_contract": "Upstream sole spheres contact floor/stair support; foot mesh contacts walls/furniture. Collision masks prevent duplicate support forces. Surface resolution remains a proxy.",
+  "limitations": [
+    "Static construction does not establish controller feasibility or success.",
+    "All contacts, including foot/hand/knee/forearm support, must be logged; task-specific analysis decides their role.",
+    "Vehicle, furniture and bars are parameterized rigid research fixtures, not certified physical-environment CAD."
+  ],
+  "geometry_revision": "whole_body_longitudinal_debris_and_rounded_back_rails_v03",
+  "evaluator_only_lateral_offset_m": 0.2,
+  "public_prior_contract": "Same family-level coarse prior for every variant; no realized rib positions or passable-side hints",
+  "executed_scope": "Prone entry and exit",
+  "physical_additions": "Rounded low debris and partial overhead/body-height intrusions; exact positions and dimensions hidden",
+  "motor_feasibility_required": true,
+  "camera": {
+    "name": "head_camera",
+    "parent_body": "torso_link",
+    "width": 320,
+    "height": 240,
+    "fovy_deg": 70.0,
+    "intrinsics_pixel_center_coordinates": [
+      [
+        171.37776080905377,
+        0,
+        159.5
+      ],
+      [
+        0,
+        171.37776080905377,
+        119.5
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "world_from_mujoco_camera": {
+      "rotation": [
+        [
+          -5.551115123125783e-17,
+          0.17364817770109048,
+          -0.9848077530061847
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9848077530061847,
+          0.17364817770109048
+        ]
+      ],
+      "translation_m": [
+        0.0760365,
+        0.0,
+        1.234
+      ]
+    },
+    "world_from_optical_camera": {
+      "rotation": [
+        [
+          -5.551115123125783e-17,
+          -0.17364817770109048,
+          0.9848077530061847
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9848077530061847,
+          -0.17364817770109048
+        ]
+      ],
+      "translation_m": [
+        0.0760365,
+        0.0,
+        1.234
+      ]
+    },
+    "mujoco_camera_axes": "+X image right, +Y image up, optical viewing direction -Z",
+    "optical_camera_axes": "+X image right, +Y image down, +Z forward",
+    "near_clip_m": 0.0008214700107055936,
+    "far_clip_m": 410.73501572883606,
+    "depth_convention": "linear optical-axis depth in meters, not Euclidean ray range",
+    "time_s": 0.0,
+    "projection_calibration": "exact declared simulation camera",
+    "extrinsics_pose_source": "supplied data state; recompute after any reset or motion",
+    "physical_hardware_calibrated": false,
+    "observer_camera_input_to_planner": false
+  },
+  "cover": {
+    "geom_id": 57,
+    "name": "occlusion__camera_cover",
+    "collision_masks": [
+      0,
+      0
+    ],
+    "adds_mass": false
+  },
+  "obstacle_geom_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ]
+}

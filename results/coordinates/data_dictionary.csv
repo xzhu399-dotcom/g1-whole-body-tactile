@@ -1,0 +1,51 @@
+file,column,type,units,description
+successful_trials_first_observed.csv,study_revision,string,not applicable,Published source study revision; constant within this export.
+successful_trials_first_observed.csv,profile,string,not applicable,nominal or drift; keep profiles separate in experimental comparisons.
+successful_trials_first_observed.csv,family_id,string,not applicable,Executed scene family W01/W02/W04/C01/C02/C03.
+successful_trials_first_observed.csv,campaign,string,not applicable,Frozen source campaign directory; part of trial identity.
+successful_trials_first_observed.csv,run_id,string,not applicable,Trial identifier within a campaign; can repeat in other profiles/campaigns.
+successful_trials_first_observed.csv,variant,int64,integer index or identifier,"Scene variant number, 1 through 10."
+successful_trials_first_observed.csv,seed,int64,integer index or identifier,"Recorded random seed, 101 through 110."
+successful_trials_first_observed.csv,strategy,string,not applicable,whole_body or distal_only navigation skin; these are physical contact logs for both.
+successful_trials_first_observed.csv,success,bool,boolean,Always true in this curated coordinate subset; failed trials are excluded here but retained in complete-cohort aggregate statistics.
+successful_trials_first_observed.csv,termination_reason,string,not applicable,Recorded reason the trial ended.
+successful_trials_first_observed.csv,source_row,int64,integer index or identifier,One-based row in the original decompressed sensor_surface_contacts.jsonl.gz; preserves order.
+successful_trials_first_observed.csv,time_s,double,second,Recorded simulation time within this trial.
+successful_trials_first_observed.csv,physics_step,int64,integer index or identifier,"Recorded physics-step index, not a contiguous CSV row or 50-Hz sample index."
+successful_trials_first_observed.csv,contact_index,int64,integer index or identifier,"Native contact index within this sample; reused later, not an episode ID."
+successful_trials_first_observed.csv,geom_id,int64,integer index or identifier,Robot collision geometry ID within this trial model.
+successful_trials_first_observed.csv,body_part,string,not applicable,Original robot body-part taxonomy; elbows belong to forearms and knees to shins.
+successful_trials_first_observed.csv,anatomical_region,string,not applicable,Published anatomical classifier; torso chest/back/sides are based on local outward direction.
+successful_trials_first_observed.csv,side,string,not applicable,Original side label; left and right are kept separate.
+successful_trials_first_observed.csv,body_name,string,not applicable,Named articulated robot body/link defining the link-local coordinate frame.
+successful_trials_first_observed.csv,geom_name,string,not applicable,Named robot collision geometry defining the geometry-local coordinate frame.
+successful_trials_first_observed.csv,counterpart_geom_name,string,not applicable,Recorded environment collision geometry; evaluator metadata.
+successful_trials_first_observed.csv,counterpart_role,string,not applicable,"Recorded environment category, including flat_ground."
+successful_trials_first_observed.csv,raw_is_support,bool,boolean,Original transducer support flag; different from the published analysis role.
+successful_trials_first_observed.csv,analysis_contact_role,string,not applicable,support means ordinary upward floor stance on hand/wrist/forearm/ankle/foot; environment means remaining task/body contact.
+successful_trials_first_observed.csv,meets_1n_threshold,bool,boolean,"True when normal_force_n >= 1.0, the published analysis threshold."
+successful_trials_first_observed.csv,world_x_m,double,meter,Recorded native contact point component in this trial simulator world frame; evaluator-only.
+successful_trials_first_observed.csv,world_y_m,double,meter,Recorded native contact point component in this trial simulator world frame; evaluator-only.
+successful_trials_first_observed.csv,world_z_m,double,meter,Recorded native contact point component in this trial simulator world frame; evaluator-only.
+successful_trials_first_observed.csv,link_x_m,double,meter,"Same recorded contact point in body_name articulated-link frame, not the robot base or center-of-mass frame."
+successful_trials_first_observed.csv,link_y_m,double,meter,"Same recorded contact point in body_name articulated-link frame, not the robot base or center-of-mass frame."
+successful_trials_first_observed.csv,link_z_m,double,meter,"Same recorded contact point in body_name articulated-link frame, not the robot base or center-of-mass frame."
+successful_trials_first_observed.csv,geom_x_m,double,meter,Same recorded contact point in geom_name collision-geometry frame.
+successful_trials_first_observed.csv,geom_y_m,double,meter,Same recorded contact point in geom_name collision-geometry frame.
+successful_trials_first_observed.csv,geom_z_m,double,meter,Same recorded contact point in geom_name collision-geometry frame.
+successful_trials_first_observed.csv,normal_force_n,double,newton,"Positive scalar normal force magnitude, not full resultant force or pressure."
+successful_trials_first_observed.csv,distance_m,double,meter,Native signed contact separation; source surface rows are nonpositive.
+successful_trials_first_observed.csv,reaction_world_x,double,dimensionless,"Unit reaction direction component ON the robot, in the world frame; opposite outward robot surface normal."
+successful_trials_first_observed.csv,reaction_world_y,double,dimensionless,"Unit reaction direction component ON the robot, in the world frame; opposite outward robot surface normal."
+successful_trials_first_observed.csv,reaction_world_z,double,dimensionless,"Unit reaction direction component ON the robot, in the world frame; opposite outward robot surface normal."
+successful_trials_first_observed.csv,normal_link_x,double,dimensionless,"Unit reaction direction component ON the robot, in the articulated-link frame; opposite outward normal."
+successful_trials_first_observed.csv,normal_link_y,double,dimensionless,"Unit reaction direction component ON the robot, in the articulated-link frame; opposite outward normal."
+successful_trials_first_observed.csv,normal_link_z,double,dimensionless,"Unit reaction direction component ON the robot, in the articulated-link frame; opposite outward normal."
+successful_trials_first_observed.csv,quantized_taxel_link_x_m,double,meter,Separately retained 10-mm quantized taxel component in the link frame; NOT the unquantized contact point.
+successful_trials_first_observed.csv,quantized_taxel_link_y_m,double,meter,Separately retained 10-mm quantized taxel component in the link frame; NOT the unquantized contact point.
+successful_trials_first_observed.csv,quantized_taxel_link_z_m,double,meter,Separately retained 10-mm quantized taxel component in the link frame; NOT the unquantized contact point.
+successful_trials_first_observed.csv,matching_point_records,integer,count,Number of raw recorded points matching this compact row key across the entire trial; not episodes.
+successful_trials_first_observed.csv,matching_records_ge_1n,integer,count,"Matching raw records with force >=1 N, which may exclude the representative first row."
+successful_trials_first_observed.csv,first_recorded_time_s,double,second,Earliest recorded time for this trial/link/geometry/anatomical-region/contacted-object/analysis-role key; only successful trials are shared.
+successful_trials_first_observed.csv,last_recorded_time_s,double,second,Latest recorded time for this key; the interval may include contact-free gaps.
+successful_trials_first_observed.csv,peak_normal_force_n,double,newton,Maximum force across matching records; may occur at a different point/time than this row.

@@ -1,0 +1,53 @@
+{
+  "sensor": {
+    "taxel_pitch_m": 0.01,
+    "encoder_std_rad": 0.0002,
+    "encoder_velocity_std_rad_s": 0.002,
+    "gravity_std": 0.001,
+    "gyro_std_rad_s": 0.003,
+    "gyro_bias_rad_s": 0.002,
+    "force_threshold_n": 1.0,
+    "support_threshold_n": 8.0,
+    "odometry_scale_bias": 0.015,
+    "maximum_airborne_prediction_s": 0.12
+  },
+  "pose_filter": {
+    "particle_count": 384,
+    "contact_position_std_m": 0.02,
+    "normal_std_rad": 0.3,
+    "outlier_probability": 0.03,
+    "minimum_force_n": 1.0,
+    "odometry_translation_diffusion_m_sqrt_s": 0.006,
+    "odometry_yaw_diffusion_rad_sqrt_s": 0.008,
+    "odometry_std_per_meter": 0.08,
+    "odometry_yaw_std_per_rad": 0.04,
+    "release_gap_s": 0.15,
+    "independent_translation_m": 0.06,
+    "independent_yaw_rad": 0.12,
+    "independent_local_point_m": 0.045,
+    "fallback_patch_bin_m": 0.05,
+    "max_contacts_per_update": 8,
+    "resample_ess_fraction": 0.45,
+    "roughening_xy_m": 0.002,
+    "roughening_yaw_rad": 0.003,
+    "reported_yaw_systematic_std_rad": 0.015
+  },
+  "allowed_inputs": "public prior, uncertain initial pose distribution, body-local skin, IMU gravity/gyro, joint encoders",
+  "prohibited_inputs": "runtime root position/yaw, camera images/depth, opponent geometry identity, true root displacement",
+  "navigation_uncertainty": {
+    "profile": "nominal",
+    "scope": "navigation_increment_only",
+    "changes_low_level_imu": false,
+    "changes_physics": false,
+    "nominal_is_numeric_identity": true,
+    "parameters": {},
+    "calibration": "Prespecified synthetic sensitivity values; not measured Unitree hardware specifications",
+    "mask_pairing": "Same seed and sampled time grid give the same disturbance prefix in both tactile modes",
+    "covariance_scope": "Conservative marginal growth for correlated bias; this is not a calibrated bias-state filter"
+  },
+  "skin_strategy": "whole_body",
+  "control_scope": "Distal control keeps hand/wrist/foot/ankle environment skin; common eligible stance odometry and low-level IMU remain",
+  "contact_sampling_hz": 50.0,
+  "physics_hz": 500.0,
+  "initial_actual_pose_visible_to_navigator": false
+}

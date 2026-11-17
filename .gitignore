@@ -1,0 +1,18 @@
+# Local environments, generated experiments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.runtime/
+outputs/
+validation_outputs/
+study/tactile_navigation_whole_body/
+*.mjb
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*token*

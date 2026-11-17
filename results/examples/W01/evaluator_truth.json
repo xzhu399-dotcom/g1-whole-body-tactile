@@ -1,0 +1,286 @@
+{
+  "scene_id": "W01-V08",
+  "family_id": "W01",
+  "family_name": "Raised-hand wall following around a corner",
+  "action_group": "walking",
+  "variant": 8,
+  "required_motion": "Learned walking with compact arms, bounded shoulder-side/yaw probes, contact-normal release and route change",
+  "tactile_decision": "Use any observed body-region cue to acquire a local boundary; compare whole skin with distal skin only",
+  "controller_requirement": "Qualified walking with active arms, compliant hand contact, yaw turning and contact-based localization.",
+  "start_pose": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "goal": {
+    "kind": "pose_region",
+    "center_xy": [
+      1.315431334256833,
+      -1.0645969883411308
+    ],
+    "radius_m": 0.22,
+    "heading_rad": -1.5707963267948966,
+    "heading_tolerance_rad": 0.3
+  },
+  "checkpoints": [],
+  "motion_regions": [],
+  "topology_hint": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      1.3000000000000003,
+      0.03500000000000003
+    ],
+    [
+      1.3000000000000003,
+      -1.0749999999999997
+    ]
+  ],
+  "supports_must_be_retained": false,
+  "obstacles": [
+    {
+      "name": "wall_before_corner",
+      "kind": "box",
+      "pos": [
+        0.46043133425683275,
+        0.4854030116588689,
+        0.825
+      ],
+      "size": [
+        1.2950000000000002,
+        0.045,
+        0.825
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "wall_after_corner",
+      "kind": "box",
+      "pos": [
+        1.7554313342568328,
+        -0.33959698834113106,
+        0.825
+      ],
+      "size": [
+        0.825,
+        0.045,
+        0.825
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle",
+      "quat": [
+        0.7071067811865476,
+        0.0,
+        0.0,
+        -0.7071067811865476
+      ]
+    },
+    {
+      "name": "body_bumper_before_corner",
+      "kind": "box",
+      "pos": [
+        0.48543133425683266,
+        0.3354030116588689,
+        1.065
+      ],
+      "size": [
+        1.2000000000000002,
+        0.035,
+        0.095
+      ],
+      "rgba": [
+        0.3,
+        0.55,
+        0.62,
+        1.0
+      ],
+      "role": "obstacle",
+      "material": "padded research fixture",
+      "solref": [
+        0.04,
+        1.0
+      ],
+      "friction": [
+        0.45,
+        0.005,
+        0.0001
+      ]
+    },
+    {
+      "name": "body_bumper_after_corner",
+      "kind": "box",
+      "pos": [
+        1.605431334256833,
+        -0.32459698834113104,
+        1.065
+      ],
+      "size": [
+        0.035,
+        0.74,
+        0.095
+      ],
+      "rgba": [
+        0.3,
+        0.55,
+        0.62,
+        1.0
+      ],
+      "role": "obstacle",
+      "material": "padded research fixture",
+      "solref": [
+        0.04,
+        1.0
+      ],
+      "friction": [
+        0.45,
+        0.005,
+        0.0001
+      ]
+    }
+  ],
+  "corner": {
+    "point_xy": [
+      1.7554313342568328,
+      0.4854030116588689
+    ],
+    "bend_direction": "right",
+    "bend_angle_rad": -1.5707963267948966,
+    "wall_side_at_start": "left",
+    "segment_length_after_m": 1.65
+  },
+  "varied_feature": "Right/inside corner; x=1.74m, wall y=0.48m, second segment=1.65m; separated upper-body bumper z=1.065",
+  "structural_constraint": "Goal requires an approximately 90 degree body-heading turn after wall following; fixed-heading lateral translation is not a completed W01 action.",
+  "schema": "g1_restarted_tactile_scene_v1",
+  "evaluation_only": true,
+  "actual_map_registration_xy_m": [
+    0.015431334256832678,
+    0.010403011658868838
+  ],
+  "public_prior_map_file": "W01-V08.prior.json",
+  "geometry_units": "meters; box size entries are half extents; cylinder size is radius,half-height",
+  "initial_pose_contract": "start_pose is nominal only; runner samples actual reset from its separately declared prior distribution. The exact reset is not given to the planner.",
+  "camera_control": "Opaque physical render cap; no RGB/depth/segmentation or global simulator position is delivered to navigation.",
+  "construction_status": "compiled_static_scene_not_executed",
+  "executed_trials": 0,
+  "collision_mode": "revision02_shells_native_sole_support_foot_shell_obstacle_contacts",
+  "physics_revision": 11,
+  "sole_contact_contract": "Upstream sole spheres contact floor/stair support; foot mesh contacts walls/furniture. Collision masks prevent duplicate support forces. Surface resolution remains a proxy.",
+  "limitations": [
+    "Static construction does not establish controller feasibility or success.",
+    "All contacts, including foot/hand/knee/forearm support, must be logged; task-specific analysis decides their role.",
+    "Vehicle, furniture and bars are parameterized rigid research fixtures, not certified physical-environment CAD."
+  ],
+  "revision_scope": "Same scene collision geometry; shared reset prior and hidden layout. W04 destination fixed across variants.",
+  "geometry_revision": "whole_body_walking_padded_projections_v02",
+  "whole_body_fixture_scope": "Rigid padded research fixtures with declared solver compliance. No extra mass, root wrench, contact quota, or concealed navigation geometry.",
+  "obstacle_geom_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "camera": {
+    "name": "head_camera",
+    "parent_body": "torso_link",
+    "width": 320,
+    "height": 240,
+    "fovy_deg": 70.0,
+    "intrinsics_pixel_center_coordinates": [
+      [
+        171.37776080905377,
+        0,
+        159.5
+      ],
+      [
+        0,
+        171.37776080905377,
+        119.5
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "world_from_mujoco_camera": {
+      "rotation": [
+        [
+          -5.551115123125783e-17,
+          0.17364817770109048,
+          -0.9848077530061847
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9848077530061847,
+          0.17364817770109048
+        ]
+      ],
+      "translation_m": [
+        0.0760365,
+        0.0,
+        1.237
+      ]
+    },
+    "world_from_optical_camera": {
+      "rotation": [
+        [
+          -5.551115123125783e-17,
+          -0.17364817770109048,
+          0.9848077530061847
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9848077530061847,
+          -0.17364817770109048
+        ]
+      ],
+      "translation_m": [
+        0.0760365,
+        0.0,
+        1.237
+      ]
+    },
+    "mujoco_camera_axes": "+X image right, +Y image up, optical viewing direction -Z",
+    "optical_camera_axes": "+X image right, +Y image down, +Z forward",
+    "near_clip_m": 0.0003998716945750604,
+    "far_clip_m": 199.93585233833466,
+    "depth_convention": "linear optical-axis depth in meters, not Euclidean ray range",
+    "time_s": 0.0,
+    "projection_calibration": "exact declared simulation camera",
+    "extrinsics_pose_source": "supplied data state; recompute after any reset or motion",
+    "physical_hardware_calibrated": false,
+    "observer_camera_input_to_planner": false
+  },
+  "cover": {
+    "name": "occlusion__camera_cover",
+    "geom_id": 48,
+    "collision_masks": [
+      0,
+      0
+    ],
+    "adds_mass": false
+  }
+}

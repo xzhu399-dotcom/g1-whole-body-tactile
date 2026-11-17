@@ -1,0 +1,12 @@
+# Tested with CPython 3.11. No GPU is required for the saved policies.
+mujoco==3.3.7
+numpy==2.4.2
+scipy==1.17.0
+torch==2.6.0
+onnxruntime==1.32.0
+matplotlib==3.10.7
+opencv-python==4.13.0.92
+Pillow==12.0.0
+PyYAML==6.0.1
+imageio-ffmpeg==0.8.1
+pyarrow==19.0.1

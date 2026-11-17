@@ -1,0 +1,12 @@
+{
+  "source_revision": "20261116T053159Z_5fce68",
+  "selection": "success==true; both sensing modes; nominal and drift remain separately labeled",
+  "coordinate_rows": 8233,
+  "successful_trials": 491,
+  "nominal_successful_trials": 399,
+  "drift_successful_trials": 92,
+  "row_meaning": "First recorded point per trial/link/geometry/anatomical region/contacted object/analysis role, not every frame or independent episode.",
+  "not_for_unbiased_contact_rates": true,
+  "full_benchmark_aggregates": "../tables/ and experiment_summary.csv keep all original attempts.",
+  "source_first_coordinates_sha256": "1b6e5a71b569f5a3cc8982da54a5f0ddff0442f24ceae86ed0e7df2721038d74"
+}

@@ -1,0 +1,7 @@
+{
+  "initial_posture": "upright",
+  "final_required_posture": "upright",
+  "executed_motion": "Learned crouch with compact guard, body-contact waist fold and candidate-side steering",
+  "pose_limit": "Conservative odometry plus touch-derived local obstacle sketch; accurate global localization is not claimed",
+  "success_does_not_require_touch": true
+}

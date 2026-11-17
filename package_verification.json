@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "source_revision": "20261116T053159Z_5fce68",
+  "files": 614,
+  "bytes": 215985515,
+  "presentation_slides": 16,
+  "presentation_embedded_videos": 6,
+  "successful_coordinate_rows": 8233,
+  "successful_trials": 491,
+  "full_trial_reproductions": [
+    {
+      "family": "W01",
+      "success": true,
+      "duration_s": 26.601999999996135,
+      "audit": "passed",
+      "permitted_input_replay": "passed",
+      "matches_saved_example": true
+    },
+    {
+      "family": "C01",
+      "success": true,
+      "duration_s": 28.801999999994916,
+      "audit": "passed",
+      "permitted_input_replay": "passed",
+      "matches_saved_example": true
+    },
+    {
+      "family": "C02",
+      "success": true,
+      "duration_s": 12.962000000000998,
+      "audit": "passed",
+      "permitted_input_replay": "passed",
+      "matches_saved_example": true
+    }
+  ],
+  "focused_unit_tests": 14,
+  "note": "Packaging validation only; no published benchmark or original experiment files changed.",
+  "errors": []
+}

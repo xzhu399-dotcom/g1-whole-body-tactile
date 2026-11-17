@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "sampled_frames_including_empty": 1331,
+  "surface_rows_checked": 6150,
+  "maximum_body_to_world_reconstruction_error_m": 1.4046076445151095e-15,
+  "native_force_matches": true,
+  "sample_rate_hz": 50,
+  "continuous_500hz_contact_claim": false,
+  "limits": "Recorded force/coordinate integrity, not a hardware calibration or guarantee of sub-frame impact detection."
+}

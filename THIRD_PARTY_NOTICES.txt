@@ -1,0 +1,34 @@
+THIRD-PARTY MODEL AND POLICY NOTICES
+
+Upstream code, models and policies retain their own licenses. Copies are included at the paths below.
+The HOMIE dependency has a noncommercial license; the repository does not grant unrestricted commercial rights to it.
+
+MENAGERIE
+https://github.com/google-deepmind/mujoco_menagerie
+Pinned commit: 98a70c569c4c1b6da467a20012f766ee1f8dc521
+License: Unitree redistribution license
+License file: assets/unitree_g1/LICENSE
+Asset directory: assets/unitree_g1
+
+DUET
+https://github.com/bae-air-lab/DUET
+Pinned commit: 439c21bd2817feedd519475e8301195b95cb6fcb
+License: Apache-2.0
+License file: study/tactile_navigation_restart/controller_assets/duet/LICENCE
+Asset directory: study/tactile_navigation_restart/controller_assets/duet
+
+HOMIE
+https://github.com/InternRobotics/Homie
+Pinned commit: 03323bce3f3df269c71ce0cbddfb9abc1d4d9a48
+License: CC BY-NC 4.0 per included LICENSE (module docstring incorrectly says BY-NC-SA)
+License file: study/tactile_navigation_restart/controller_assets/homie/LICENSE
+Asset directory: study/tactile_navigation_restart/controller_assets/homie
+
+CRAWL
+https://github.com/jloganolson/g1_crawl
+Pinned commit: 935e8b9c857bd494b952603c0453800a0cf5c9d2
+License: MIT
+License file: study/tactile_navigation_restart/controller_assets/g1_crawl/LICENSE
+Asset directory: study/tactile_navigation_restart/controller_assets/g1_crawl
+
+Original project code has no new redistribution license assigned in this upload. Contact Xingyu Zhu for permission beyond applicable rights.

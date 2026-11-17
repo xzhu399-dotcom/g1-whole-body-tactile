@@ -1,0 +1,31 @@
+{
+  "allowed": "Common limb-support/Jacobian odometry, IMU, encoders, family-wide coarse prior; whole-body or distal-only environmental skin",
+  "prohibited": "Runtime scene queries, actual pose, counterpart identity, exact layout or route waypoints, cameras",
+  "strategy": "whole_body",
+  "navigation_uncertainty": {
+    "profile": "nominal",
+    "scope": "navigation_increment_only",
+    "changes_low_level_imu": false,
+    "changes_physics": false,
+    "nominal_is_numeric_identity": true,
+    "parameters": {},
+    "calibration": "Prespecified synthetic sensitivity values; not measured Unitree hardware specifications",
+    "mask_pairing": "Same seed and sampled time grid give the same disturbance prefix in both tactile modes",
+    "covariance_scope": "Conservative marginal growth for correlated bias; this is not a calibrated bias-state filter"
+  },
+  "sampling_hz": 50,
+  "sensor": {
+    "taxel_pitch_m": 0.01,
+    "encoder_std_rad": 0.0002,
+    "encoder_velocity_std_rad_s": 0.002,
+    "gravity_std": 0.001,
+    "gyro_std_rad_s": 0.003,
+    "gyro_bias_rad_s": 0.002,
+    "force_threshold_n": 1.0,
+    "support_threshold_n": 8.0,
+    "odometry_scale_bias": 0.015,
+    "maximum_airborne_prediction_s": 0.12
+  },
+  "support_classifier": "common_limb_support_only; broad-body upward contacts remain task skin",
+  "skin_off_scope": "distal_only masks head/torso/proximal limbs from all navigation/reflex/map updates; common stance-limb odometry remains"
+}

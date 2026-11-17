@@ -1,0 +1,32 @@
+{
+  "frame": "uncertain integrated-odometry frame",
+  "cell_size_m": 0.1,
+  "source": "Measured local environmental skin transformed by estimated pose only",
+  "unknown_space_is_not_free": true,
+  "updates": 1,
+  "occupied_cells": [
+    {
+      "estimated_xy_m": [
+        1.772808035880244,
+        0.11308844865252549
+      ],
+      "normal_xy": [
+        0.0011289755424949844,
+        -0.0004167496323959629
+      ],
+      "last_time_s": 8.999999999999675,
+      "body_part": "head",
+      "normal_force_n": 147.85771624197596,
+      "pose_covariance_xy": [
+        [
+          0.01425570761773532,
+          0.0
+        ],
+        [
+          0.0,
+          0.01425570761773532
+        ]
+      ]
+    }
+  ]
+}

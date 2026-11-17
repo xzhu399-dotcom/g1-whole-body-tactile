@@ -1,0 +1,7 @@
+{
+  "initial_posture": "prone",
+  "final_required_posture": "prone",
+  "executed_motion": "Learned crawl plus bounded physical torso-pitch residual, local body-clearance steering and limb tuck",
+  "pose_limit": "Conservative odometry plus touch-derived local obstacle sketch; accurate global localization is not claimed",
+  "success_does_not_require_touch": true
+}

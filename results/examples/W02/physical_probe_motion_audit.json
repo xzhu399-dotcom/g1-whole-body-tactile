@@ -1,0 +1,12 @@
+{
+  "schema": "whole_body_probe_physical_motion_audit_v1",
+  "run": "W02-V02-S102-whole_body",
+  "status": "completed",
+  "scope": "Offline measured movement, not navigation input; no requirement for contact or probe completion to establish physical task success",
+  "strategy": "whole_body",
+  "uncertainty_profile": "nominal",
+  "completed_or_contact_terminated_probes": 0,
+  "unfinished_probe_at_trial_end": false,
+  "probes": [],
+  "physical_task_success": true
+}

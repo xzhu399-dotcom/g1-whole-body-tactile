@@ -1,0 +1,107 @@
+{
+  "schema": "whole_body_confined_coarse_prior_v1",
+  "map_id": "C03-WHOLE-BODY-SHARED",
+  "family_id": "C03",
+  "prior_start_pose_xy_yaw": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "initial_pose_std": [
+    0.1,
+    0.1,
+    0.1
+  ],
+  "ground_height_m": 0.0,
+  "map_xy_resolution_m": 0.5,
+  "map_position_std_m": 0.25,
+  "surfaces": [],
+  "topology": [
+    "approach",
+    "uncertain confined passage",
+    "far side"
+  ],
+  "goal_region": {
+    "kind": "broad_far_side_region",
+    "center_xy": [
+      5.1,
+      0.0
+    ],
+    "radius_m": 0.6
+  },
+  "information_contract": {
+    "shared_across_variants": true,
+    "hidden_variant_id": true,
+    "metric_route_waypoints": false,
+    "exact_portal_position": false,
+    "exact_obstacle_dimensions": false,
+    "live_vision": false,
+    "runtime_world_pose": false,
+    "surface_semantics": "Broad anchors for conservative localization; never a complete occupancy map",
+    "goal_semantics": "Task destination region/direction, not an encoded collision-free route",
+    "coverage_study": "Same prior, motion primitives and geometry in both tactile-coverage conditions; only environmental skin availability differs"
+  },
+  "corridor": {
+    "axis_heading_rad": 0.0,
+    "half_width_range_m": [
+      0.55,
+      1.0
+    ]
+  },
+  "feature_intervals": {
+    "first_feature_x_range_m": [
+      0.7,
+      1.7
+    ],
+    "last_feature_x_range_m": [
+      1.8,
+      4.6
+    ],
+    "lateral_layout": "unknown; contact must resolve obstruction side"
+  },
+  "clearance_range_m": [
+    0.28,
+    1.1
+  ],
+  "corridor_axis_xy": [
+    1.0,
+    0.0
+  ],
+  "aperture_center_y_interval_m": [
+    -0.4,
+    0.4
+  ],
+  "local_map_contract": "Contacts create estimated local occupied patches; no simulator counterpart identity is used.",
+  "conservative_posture_allowed": true,
+  "corridor_half_width_range_m": [
+    0.55,
+    0.85
+  ],
+  "uncertain_passage_x_interval_m": [
+    0.7,
+    4.4
+  ],
+  "stage_order": [
+    "prone entry",
+    "low bars",
+    "offset obstruction with unknown free side",
+    "prone exit"
+  ],
+  "unknown_features": [
+    "post and rail side",
+    "bar positions and heights",
+    "required lateral alignment",
+    "partial body-height intrusions",
+    "which local side permits body clearance",
+    "rounded low debris",
+    "partial underslung/overhead protrusions"
+  ],
+  "local_floor_obstacle_height_range_m": [
+    0.08,
+    0.2
+  ],
+  "local_overhead_clearance_range_m": [
+    0.28,
+    0.75
+  ]
+}

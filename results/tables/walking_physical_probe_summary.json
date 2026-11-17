@@ -1,0 +1,81 @@
+{
+  "scope": "Offline verification; approximate navigation can overestimate completed sweep distance. This is not a collision requirement or a new task-success gate.",
+  "campaigns": {
+    "walking_whole_body_nominal_v01": {
+      "whole_body": {
+        "terminated_probes": 834,
+        "contact_terminated": 428,
+        "estimated_completed_no_touch_sweeps": 380,
+        "actual_lateral_m_quantiles": [
+          0.05484008542770087,
+          0.07072670970147944,
+          0.09883843181826785,
+          0.10383369866203525,
+          0.10725326428397253
+        ],
+        "estimated_complete_but_actual_lateral_below_4cm": 0,
+        "contact_termination_regions": {
+          "chest": 10,
+          "head": 4,
+          "shin": 7,
+          "shoulder": 400,
+          "upper_arm": 7
+        }
+      },
+      "distal_only": {
+        "terminated_probes": 4065,
+        "contact_terminated": 2,
+        "estimated_completed_no_touch_sweeps": 1562,
+        "actual_lateral_m_quantiles": [
+          -0.0057434721793240984,
+          0.06444748498752029,
+          0.09826523423564185,
+          0.10383098995121098,
+          0.1083411419025702
+        ],
+        "estimated_complete_but_actual_lateral_below_4cm": 24,
+        "contact_termination_regions": {
+          "foot": 2
+        }
+      }
+    },
+    "walking_whole_body_drift_v01": {
+      "whole_body": {
+        "terminated_probes": 606,
+        "contact_terminated": 294,
+        "estimated_completed_no_touch_sweeps": 283,
+        "actual_lateral_m_quantiles": [
+          0.05639029435759318,
+          0.06979103974657869,
+          0.09620187811066734,
+          0.10441184508149669,
+          0.1083939235308939
+        ],
+        "estimated_complete_but_actual_lateral_below_4cm": 0,
+        "contact_termination_regions": {
+          "chest": 4,
+          "head": 6,
+          "shin": 4,
+          "shoulder": 279,
+          "upper_arm": 1
+        }
+      },
+      "distal_only": {
+        "terminated_probes": 2960,
+        "contact_terminated": 1,
+        "estimated_completed_no_touch_sweeps": 1501,
+        "actual_lateral_m_quantiles": [
+          -0.001961288449717515,
+          0.06646233709836538,
+          0.09652866649434085,
+          0.10496579525588551,
+          0.11523039128838729
+        ],
+        "estimated_complete_but_actual_lateral_below_4cm": 13,
+        "contact_termination_regions": {
+          "foot": 1
+        }
+      }
+    }
+  }
+}

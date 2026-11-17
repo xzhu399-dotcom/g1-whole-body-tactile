@@ -1,0 +1,170 @@
+{
+  "schema": "g1_whole_body_coarse_prior_v1",
+  "map_id": "W02-WHOLE-BODY-SHARED-COARSE",
+  "family_id": "W02",
+  "prior_start_pose_xy_yaw": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "initial_pose_std": [
+    0.1,
+    0.1,
+    0.1
+  ],
+  "ground_height_m": 0.0,
+  "map_xy_resolution_m": 0.5,
+  "map_position_std_m": 0.3,
+  "surfaces": [
+    {
+      "name": "rear_wall_anchor",
+      "kind": "box",
+      "pos": [
+        -0.75,
+        0.0,
+        1.0
+      ],
+      "size": [
+        0.05,
+        1.75,
+        1.0
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_role": "uncertain_localization_anchor"
+    },
+    {
+      "name": "side_wall_anchor_-1",
+      "kind": "box",
+      "pos": [
+        1.525,
+        -1.75,
+        1.0
+      ],
+      "size": [
+        2.225,
+        0.05,
+        1.0
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_role": "uncertain_localization_anchor"
+    },
+    {
+      "name": "side_wall_anchor_1",
+      "kind": "box",
+      "pos": [
+        1.525,
+        1.75,
+        1.0
+      ],
+      "size": [
+        2.225,
+        0.05,
+        1.0
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_role": "uncertain_localization_anchor"
+    },
+    {
+      "name": "far_wall_anchor",
+      "kind": "box",
+      "pos": [
+        3.75,
+        0.0,
+        1.0
+      ],
+      "size": [
+        0.05,
+        1.75,
+        1.0
+      ],
+      "quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "map_role": "uncertain_localization_anchor"
+    }
+  ],
+  "topology": [
+    "room interior",
+    "opening somewhere in far wall",
+    "outside"
+  ],
+  "goal_region": {
+    "center_xy": [
+      4.5,
+      0.0
+    ],
+    "radius_m": 1.3,
+    "semantic": "Exit through the far-wall opening"
+  },
+  "information_contract": {
+    "shared_across_variants": true,
+    "hidden_variant_id": true,
+    "metric_route_waypoints": false,
+    "exact_portal_position": false,
+    "exact_obstacle_dimensions": false,
+    "live_vision": false,
+    "runtime_world_pose": false,
+    "surface_semantics": "Broad anchors for conservative localization; never a complete occupancy map",
+    "goal_semantics": "Task destination region/direction, not an encoded collision-free route"
+  },
+  "room_bounds_ranges_m": {
+    "rear_x": [
+      -0.85,
+      -0.55
+    ],
+    "far_x": [
+      3.45,
+      4.05
+    ],
+    "negative_y": [
+      -1.9,
+      -1.4
+    ],
+    "positive_y": [
+      1.4,
+      1.9
+    ]
+  },
+  "opening_uncertainty": {
+    "wall": "positive_x",
+    "center_y_range_m": [
+      -1.0,
+      1.0
+    ],
+    "width_range_m": [
+      0.75,
+      1.1
+    ]
+  },
+  "unknown_body_clearance_features": {
+    "possible_features": [
+      "wall bumper rail",
+      "projecting shelf",
+      "doorway shoulder panel"
+    ],
+    "height_range_m": [
+      0.32,
+      1.18
+    ],
+    "locations_dimensions_and_projection_depths": "unknown",
+    "motion_semantics": "Compact arms in confined zones; bounded body-side probes and contact-conditioned release/turn. Head contact is protective only."
+  }
+}

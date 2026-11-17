@@ -1,0 +1,872 @@
+[
+  {
+    "time_s": 2.0000000000000013,
+    "kind": "bounded_shared_torso_pitch_probe",
+    "decision_type": "bounded_shared_torso_pitch_probe",
+    "tactile_triggered": false,
+    "contact_episode_id": null,
+    "source_parts": [],
+    "source_regions": [],
+    "source_body_part": "multiple",
+    "pitch_center_rad": -0.04,
+    "amplitude_rad": 0.03,
+    "estimated_travel_m": 0.07271429796177398
+  },
+  {
+    "time_s": 4.619999999999713,
+    "kind": "body_contact_starts_limb_tuck",
+    "decision_type": "body_contact_starts_limb_tuck",
+    "tactile_triggered": true,
+    "contact_episode_id": 1,
+    "source_parts": [
+      "head"
+    ],
+    "source_regions": [
+      "head"
+    ],
+    "source_body_part": "head"
+  },
+  {
+    "time_s": 4.619999999999713,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 1,
+    "source_parts": [
+      "head"
+    ],
+    "source_regions": [
+      "head"
+    ],
+    "source_body_part": "head",
+    "previous_target_y_m": 0.1437450239181856,
+    "estimated_target_y_m": 0.42,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 4.619999999999713,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 1,
+    "source_parts": [
+      "head"
+    ],
+    "source_regions": [
+      "head"
+    ],
+    "source_body_part": "head",
+    "summed_force_n": 141.80235872133508
+  },
+  {
+    "time_s": 5.219999999999647,
+    "kind": "bounded_shared_torso_pitch_probe",
+    "decision_type": "bounded_shared_torso_pitch_probe",
+    "tactile_triggered": false,
+    "contact_episode_id": null,
+    "source_parts": [],
+    "source_regions": [],
+    "source_body_part": "multiple",
+    "pitch_center_rad": -0.04,
+    "amplitude_rad": 0.03,
+    "estimated_travel_m": 1.0485251580482502
+  },
+  {
+    "time_s": 5.5799999999996075,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 2,
+    "source_parts": [
+      "head",
+      "wrist"
+    ],
+    "source_regions": [
+      "head",
+      "wrist"
+    ],
+    "source_body_part": "multiple",
+    "summed_force_n": 389.0581303976078
+  },
+  {
+    "time_s": 6.179999999999541,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 3,
+    "source_parts": [
+      "wrist"
+    ],
+    "source_regions": [
+      "wrist"
+    ],
+    "source_body_part": "wrist",
+    "previous_target_y_m": 0.42,
+    "estimated_target_y_m": -0.3525025607059052,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 6.539999999999502,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 3,
+    "source_parts": [
+      "wrist"
+    ],
+    "source_regions": [
+      "wrist"
+    ],
+    "source_body_part": "wrist",
+    "summed_force_n": 117.17377720188854
+  },
+  {
+    "time_s": 7.499999999999396,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 6,
+    "source_parts": [
+      "hand",
+      "head",
+      "shin"
+    ],
+    "source_regions": [
+      "hand",
+      "head",
+      "shin"
+    ],
+    "source_body_part": "multiple",
+    "summed_force_n": 341.1430602821894
+  },
+  {
+    "time_s": 7.659999999999378,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 6,
+    "source_parts": [
+      "head"
+    ],
+    "source_regions": [
+      "head"
+    ],
+    "source_body_part": "head",
+    "previous_target_y_m": -0.3525025607059052,
+    "estimated_target_y_m": 0.42,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 8.479999999999501,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 7,
+    "source_parts": [
+      "hand"
+    ],
+    "source_regions": [
+      "hand"
+    ],
+    "source_body_part": "hand",
+    "summed_force_n": 74.29568403227827
+  },
+  {
+    "time_s": 8.919999999999648,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 7,
+    "source_parts": [
+      "hand"
+    ],
+    "source_regions": [
+      "hand"
+    ],
+    "source_body_part": "hand",
+    "previous_target_y_m": 0.42,
+    "estimated_target_y_m": -0.3365753195602327,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 9.499999999999842,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 7,
+    "source_parts": [
+      "hand"
+    ],
+    "source_regions": [
+      "hand"
+    ],
+    "source_body_part": "hand",
+    "summed_force_n": 79.89143265060662
+  },
+  {
+    "time_s": 10.180000000000069,
+    "kind": "bounded_shared_torso_pitch_probe",
+    "decision_type": "bounded_shared_torso_pitch_probe",
+    "tactile_triggered": false,
+    "contact_episode_id": null,
+    "source_parts": [],
+    "source_regions": [],
+    "source_body_part": "multiple",
+    "pitch_center_rad": -0.04,
+    "amplitude_rad": 0.03,
+    "estimated_travel_m": 2.0963106426006353
+  },
+  {
+    "time_s": 10.300000000000109,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 7,
+    "source_parts": [
+      "hand",
+      "head"
+    ],
+    "source_regions": [
+      "hand",
+      "head"
+    ],
+    "source_body_part": "multiple",
+    "previous_target_y_m": -0.3365753195602327,
+    "estimated_target_y_m": 0.42,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 10.580000000000203,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 7,
+    "source_parts": [
+      "hand"
+    ],
+    "source_regions": [
+      "hand"
+    ],
+    "source_body_part": "hand",
+    "summed_force_n": 85.66520525963955
+  },
+  {
+    "time_s": 11.540000000000523,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 7,
+    "source_parts": [
+      "hand"
+    ],
+    "source_regions": [
+      "hand"
+    ],
+    "source_body_part": "hand",
+    "summed_force_n": 68.88453184522066
+  },
+  {
+    "time_s": 11.56000000000053,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 7,
+    "source_parts": [
+      "hand"
+    ],
+    "source_regions": [
+      "hand"
+    ],
+    "source_body_part": "hand",
+    "previous_target_y_m": 0.42,
+    "estimated_target_y_m": -0.2794112915357109,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 12.52000000000085,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 7,
+    "source_parts": [
+      "hand"
+    ],
+    "source_regions": [
+      "hand"
+    ],
+    "source_body_part": "hand",
+    "summed_force_n": 69.89993290943809
+  },
+  {
+    "time_s": 13.040000000001024,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 7,
+    "source_parts": [
+      "foot",
+      "hand"
+    ],
+    "source_regions": [
+      "foot",
+      "hand"
+    ],
+    "source_body_part": "multiple",
+    "previous_target_y_m": -0.2794112915357109,
+    "estimated_target_y_m": 0.42,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 13.920000000001318,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 9,
+    "source_parts": [
+      "upper_arm"
+    ],
+    "source_regions": [
+      "upper_arm"
+    ],
+    "source_body_part": "upper_arm",
+    "summed_force_n": 379.73253255144607
+  },
+  {
+    "time_s": 14.500000000001512,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 10,
+    "source_parts": [
+      "foot",
+      "upper_arm"
+    ],
+    "source_regions": [
+      "foot",
+      "upper_arm"
+    ],
+    "source_body_part": "multiple",
+    "previous_target_y_m": 0.42,
+    "estimated_target_y_m": -0.2100034249059737,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 14.900000000001645,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 11,
+    "source_parts": [
+      "upper_arm"
+    ],
+    "source_regions": [
+      "upper_arm"
+    ],
+    "source_body_part": "upper_arm",
+    "summed_force_n": 174.68689737508785
+  },
+  {
+    "time_s": 16.020000000002,
+    "kind": "bounded_shared_torso_pitch_probe",
+    "decision_type": "bounded_shared_torso_pitch_probe",
+    "tactile_triggered": false,
+    "contact_episode_id": null,
+    "source_parts": [],
+    "source_regions": [],
+    "source_body_part": "multiple",
+    "pitch_center_rad": -0.04,
+    "amplitude_rad": 0.03,
+    "estimated_travel_m": 3.1453857805319925
+  },
+  {
+    "time_s": 16.060000000001978,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 13,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "summed_force_n": 88.37815368120691
+  },
+  {
+    "time_s": 17.020000000001446,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 14,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "summed_force_n": 483.1244091331796
+  },
+  {
+    "time_s": 18.000000000000902,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 15,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "summed_force_n": 115.14595695216909
+  },
+  {
+    "time_s": 19.060000000000315,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 17,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "summed_force_n": 91.83532358358805
+  },
+  {
+    "time_s": 20.23999999999966,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 19,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "summed_force_n": 66.77143916338015
+  },
+  {
+    "time_s": 20.919999999999284,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 20,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "previous_target_y_m": -0.2100034249059737,
+    "estimated_target_y_m": 0.42,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 21.219999999999118,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 20,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "summed_force_n": 363.6127908455759
+  },
+  {
+    "time_s": 22.179999999998586,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 20,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "previous_target_y_m": 0.42,
+    "estimated_target_y_m": -0.18408552947004278,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 22.179999999998586,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 20,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "summed_force_n": 69.23921556197976
+  },
+  {
+    "time_s": 23.139999999998054,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 21,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "summed_force_n": 254.44934172097396
+  },
+  {
+    "time_s": 23.699999999997743,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 22,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "previous_target_y_m": -0.18408552947004278,
+    "estimated_target_y_m": 0.42,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 24.29999999999741,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 22,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "summed_force_n": 65.34804712788738
+  },
+  {
+    "time_s": 24.51999999999729,
+    "kind": "bounded_shared_torso_pitch_probe",
+    "decision_type": "bounded_shared_torso_pitch_probe",
+    "tactile_triggered": false,
+    "contact_episode_id": null,
+    "source_parts": [],
+    "source_regions": [],
+    "source_body_part": "multiple",
+    "pitch_center_rad": -0.04,
+    "amplitude_rad": 0.03,
+    "estimated_travel_m": 4.190157052241615
+  },
+  {
+    "time_s": 24.959999999997045,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 22,
+    "source_parts": [
+      "shin",
+      "thigh"
+    ],
+    "source_regions": [
+      "shin",
+      "thigh"
+    ],
+    "source_body_part": "multiple",
+    "previous_target_y_m": 0.42,
+    "estimated_target_y_m": -0.19579713963041287,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 25.279999999996868,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 22,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "summed_force_n": 141.79294204508807
+  },
+  {
+    "time_s": 26.259999999996325,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 23,
+    "source_parts": [
+      "shin",
+      "thigh"
+    ],
+    "source_regions": [
+      "shin",
+      "thigh"
+    ],
+    "source_body_part": "multiple",
+    "summed_force_n": 236.58553319931184
+  },
+  {
+    "time_s": 26.299999999996302,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 23,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "previous_target_y_m": -0.19579713963041287,
+    "estimated_target_y_m": 0.42,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 27.219999999995792,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 23,
+    "source_parts": [
+      "shin",
+      "thigh"
+    ],
+    "source_regions": [
+      "shin",
+      "thigh"
+    ],
+    "source_body_part": "multiple",
+    "summed_force_n": 303.4908499246206
+  },
+  {
+    "time_s": 27.559999999995604,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 23,
+    "source_parts": [
+      "shin",
+      "thigh"
+    ],
+    "source_regions": [
+      "shin",
+      "thigh"
+    ],
+    "source_body_part": "multiple",
+    "previous_target_y_m": 0.42,
+    "estimated_target_y_m": -0.21299193722944165,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 28.239999999995227,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 24,
+    "source_parts": [
+      "shin"
+    ],
+    "source_regions": [
+      "shin"
+    ],
+    "source_body_part": "shin",
+    "summed_force_n": 138.96479179839787
+  },
+  {
+    "time_s": 28.859999999994884,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 25,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "previous_target_y_m": -0.21299193722944165,
+    "estimated_target_y_m": 0.42,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 29.27999999999465,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 25,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "summed_force_n": 98.17741652698868
+  },
+  {
+    "time_s": 30.339999999994063,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 25,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "summed_force_n": 120.34969675083009
+  },
+  {
+    "time_s": 30.639999999993897,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 25,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "previous_target_y_m": 0.42,
+    "estimated_target_y_m": -0.2436078447216425,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 31.379999999993487,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 26,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "summed_force_n": 77.5191454993267
+  },
+  {
+    "time_s": 32.11999999999329,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 27,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "previous_target_y_m": -0.2436078447216425,
+    "estimated_target_y_m": 0.42,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 32.65999999999395,
+    "kind": "bounded_shared_torso_pitch_probe",
+    "decision_type": "bounded_shared_torso_pitch_probe",
+    "tactile_triggered": false,
+    "contact_episode_id": null,
+    "source_parts": [],
+    "source_regions": [],
+    "source_body_part": "multiple",
+    "pitch_center_rad": -0.04,
+    "amplitude_rad": 0.03,
+    "estimated_travel_m": 5.237078152258232
+  },
+  {
+    "time_s": 34.119999999995734,
+    "kind": "contact_selects_candidate_clearance_side",
+    "decision_type": "contact_selects_candidate_clearance_side",
+    "tactile_triggered": true,
+    "contact_episode_id": 28,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "previous_target_y_m": 0.42,
+    "estimated_target_y_m": 0.2733631132397293,
+    "candidate_is_not_verified_free": true
+  },
+  {
+    "time_s": 34.119999999995734,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 28,
+    "source_parts": [
+      "thigh"
+    ],
+    "source_regions": [
+      "thigh"
+    ],
+    "source_body_part": "thigh",
+    "summed_force_n": 162.49759146828697
+  },
+  {
+    "time_s": 35.13999999999698,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 29,
+    "source_parts": [
+      "shin",
+      "thigh"
+    ],
+    "source_regions": [
+      "shin",
+      "thigh"
+    ],
+    "source_body_part": "multiple",
+    "summed_force_n": 124.89277838935355
+  },
+  {
+    "time_s": 36.1399999999982,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 30,
+    "source_parts": [
+      "shin"
+    ],
+    "source_regions": [
+      "shin"
+    ],
+    "source_body_part": "shin",
+    "summed_force_n": 164.7809270783072
+  }
+]

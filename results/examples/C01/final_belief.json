@@ -1,0 +1,27 @@
+{
+  "mean_xy_yaw": [
+    3.480156829056582,
+    -0.05073023976910066,
+    -0.347476460186388
+  ],
+  "covariance_se2": [
+    [
+      0.02565952784522146,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.02565952784522146,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.010460799999999763
+    ]
+  ],
+  "pose_source": "Common support/Jacobian odometry and IMU; no fit to unknown metric obstacle geometry",
+  "estimated_travel_m": 5.047304630106918,
+  "global_localization_calibrated": false
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "whole_body_probe_physical_motion_audit_v1",
+  "run": "W01-V08-S110-whole_body",
+  "status": "completed",
+  "scope": "Offline measured movement, not navigation input; no requirement for contact or probe completion to establish physical task success",
+  "strategy": "whole_body",
+  "uncertainty_profile": "nominal",
+  "completed_or_contact_terminated_probes": 6,
+  "unfinished_probe_at_trial_end": false,
+  "probes": [
+    {
+      "start_s": 5.519999999999614,
+      "end_s": 6.619999999999493,
+      "termination": "bounded_body_probe_contact_termination",
+      "actual_forward_m": 0.11255389352071123,
+      "actual_lateral_m": 0.0713629024244906,
+      "actual_yaw_change_rad": 0.056570037354970015,
+      "estimated_lateral_m": 0.08716993333720315,
+      "navigation_claimed_completed_sweep": null,
+      "body_part": "shoulder",
+      "anatomical_region": "shoulder"
+    },
+    {
+      "start_s": 8.539999999999521,
+      "end_s": 9.639999999999889,
+      "termination": "bounded_body_probe_contact_termination",
+      "actual_forward_m": 0.16805991790096372,
+      "actual_lateral_m": 0.08110704475801,
+      "actual_yaw_change_rad": 0.04894238382505289,
+      "estimated_lateral_m": 0.10387155637958519,
+      "navigation_claimed_completed_sweep": null,
+      "body_part": "shoulder",
+      "anatomical_region": "shoulder"
+    },
+    {
+      "start_s": 11.540000000000523,
+      "end_s": 12.620000000000884,
+      "termination": "bounded_body_probe_contact_termination",
+      "actual_forward_m": 0.16654375216670184,
+      "actual_lateral_m": 0.07868224669312916,
+      "actual_yaw_change_rad": 0.0524311210758599,
+      "estimated_lateral_m": 0.07815878503982222,
+      "navigation_claimed_completed_sweep": null,
+      "body_part": "shoulder",
+      "anatomical_region": "shoulder"
+    },
+    {
+      "start_s": 14.540000000001525,
+      "end_s": 15.720000000001919,
+      "termination": "bounded_body_probe_contact_termination",
+      "actual_forward_m": 0.18051492180248577,
+      "actual_lateral_m": 0.07491876578490557,
+      "actual_yaw_change_rad": 0.04818967816058972,
+      "estimated_lateral_m": 0.07272433986929219,
+      "navigation_claimed_completed_sweep": null,
+      "body_part": "shoulder",
+      "anatomical_region": "shoulder"
+    },
+    {
+      "start_s": 21.91999999999873,
+      "end_s": 22.779999999998253,
+      "termination": "bounded_body_probe_contact_termination",
+      "actual_forward_m": 0.12056702990176711,
+      "actual_lateral_m": 0.07596563285004099,
+      "actual_yaw_change_rad": 0.026191140706320226,
+      "estimated_lateral_m": 0.0778954880218613,
+      "navigation_claimed_completed_sweep": null,
+      "body_part": "shoulder",
+      "anatomical_region": "shoulder"
+    },
+    {
+      "start_s": 24.939999999997056,
+      "end_s": 26.31999999999629,
+      "termination": "bounded_body_probe_budget_termination",
+      "actual_forward_m": 0.20550938519014425,
+      "actual_lateral_m": 0.10422332654660088,
+      "actual_yaw_change_rad": 0.05376934906934139,
+      "estimated_lateral_m": 0.10412329840278754,
+      "navigation_claimed_completed_sweep": true,
+      "body_part": null,
+      "anatomical_region": null
+    }
+  ],
+  "physical_task_success": true
+}

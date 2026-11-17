@@ -1,0 +1,477 @@
+[
+  {
+    "time_s": 5.019999999999669,
+    "kind": "coarse_map_navigation_started",
+    "tactile_triggered": false,
+    "public_map_id": "W04-WHOLE-BODY-SHARED-COARSE"
+  },
+  {
+    "time_s": 7.639999999999381,
+    "kind": "local_boundary_acquired",
+    "tactile_triggered": false,
+    "measurement_source": "environment_skin",
+    "parts": [
+      "torso"
+    ]
+  },
+  {
+    "time_s": 7.639999999999381,
+    "kind": "touch_selects_obstacle_boundary_detour",
+    "tactile_triggered": true,
+    "tangent_xy": [
+      0.09429073601484635,
+      0.995544703718411
+    ],
+    "body_part": "torso",
+    "contributing_body_regions": [
+      "chest"
+    ],
+    "attribution_scope": "Primary measured cue plus contemporaneous contributing regions; not an isolated patch intervention",
+    "anatomical_region": "chest",
+    "side": "none",
+    "point_link_m": [
+      0.07,
+      -0.06,
+      0.22
+    ],
+    "normal_base": [
+      -0.9952118107964565,
+      0.09774047420560816,
+      0.0005013514753471029
+    ],
+    "cue_force_n": 62.31649588515403,
+    "cue_measurement_time_s": 7.639999999999381,
+    "support_classified_measurement": false
+  },
+  {
+    "time_s": 7.639999999999381,
+    "kind": "body_region_acquires_new_clearance_cell",
+    "tactile_triggered": false,
+    "measurement_source": "body_skin",
+    "new_contact_cells": 1,
+    "body_part": "torso",
+    "anatomical_region": "chest",
+    "point_link_m": [
+      0.07,
+      -0.06,
+      0.22
+    ],
+    "decision": "Retain a new local measurement; not counted as a discrete route decision"
+  },
+  {
+    "time_s": 8.719999999999581,
+    "kind": "local_boundary_acquired",
+    "tactile_triggered": false,
+    "measurement_source": "environment_skin",
+    "parts": [
+      "shoulder"
+    ]
+  },
+  {
+    "time_s": 8.719999999999581,
+    "kind": "body_region_acquires_new_clearance_cell",
+    "tactile_triggered": false,
+    "measurement_source": "body_skin",
+    "new_contact_cells": 1,
+    "body_part": "shoulder",
+    "anatomical_region": "shoulder",
+    "point_link_m": [
+      0.04,
+      -0.0,
+      0.02
+    ],
+    "decision": "Retain a new local measurement; not counted as a discrete route decision"
+  },
+  {
+    "time_s": 9.259999999999762,
+    "kind": "local_boundary_acquired",
+    "tactile_triggered": false,
+    "measurement_source": "environment_skin",
+    "parts": [
+      "shoulder"
+    ]
+  },
+  {
+    "time_s": 9.259999999999762,
+    "kind": "tactile_load_withdrawal",
+    "tactile_triggered": true,
+    "force_n": 133.8959167898312,
+    "body_part": "shoulder",
+    "contributing_body_regions": [
+      "shoulder"
+    ],
+    "attribution_scope": "Primary measured cue plus contemporaneous contributing regions; not an isolated patch intervention",
+    "anatomical_region": "shoulder",
+    "side": "right",
+    "point_link_m": [
+      0.04,
+      -0.03,
+      0.01
+    ],
+    "normal_base": [
+      -0.8402823442254287,
+      0.542148384621341,
+      0.000843229203461201
+    ],
+    "cue_force_n": 133.8959167898312,
+    "cue_measurement_time_s": 9.259999999999762,
+    "support_classified_measurement": false
+  },
+  {
+    "time_s": 10.060000000000029,
+    "kind": "local_boundary_acquired",
+    "tactile_triggered": false,
+    "measurement_source": "environment_skin",
+    "parts": [
+      "shoulder"
+    ]
+  },
+  {
+    "time_s": 10.060000000000029,
+    "kind": "body_region_acquires_new_clearance_cell",
+    "tactile_triggered": false,
+    "measurement_source": "body_skin",
+    "new_contact_cells": 1,
+    "body_part": "shoulder",
+    "anatomical_region": "shoulder",
+    "point_link_m": [
+      0.03,
+      -0.04,
+      0.0
+    ],
+    "decision": "Retain a new local measurement; not counted as a discrete route decision"
+  },
+  {
+    "time_s": 10.48000000000017,
+    "kind": "local_boundary_acquired",
+    "tactile_triggered": false,
+    "measurement_source": "environment_skin",
+    "parts": [
+      "shoulder"
+    ]
+  },
+  {
+    "time_s": 10.48000000000017,
+    "kind": "tactile_load_withdrawal",
+    "tactile_triggered": true,
+    "force_n": 172.92295416965771,
+    "body_part": "shoulder",
+    "contributing_body_regions": [
+      "shoulder"
+    ],
+    "attribution_scope": "Primary measured cue plus contemporaneous contributing regions; not an isolated patch intervention",
+    "anatomical_region": "shoulder",
+    "side": "right",
+    "point_link_m": [
+      0.03,
+      -0.03,
+      0.0
+    ],
+    "normal_base": [
+      -0.6204560798331616,
+      0.7842405753698989,
+      0.0009863779986443951
+    ],
+    "cue_force_n": 172.92295416965771,
+    "cue_measurement_time_s": 10.48000000000017,
+    "support_classified_measurement": false
+  },
+  {
+    "time_s": 11.80000000000061,
+    "kind": "local_boundary_acquired",
+    "tactile_triggered": false,
+    "measurement_source": "environment_skin",
+    "parts": [
+      "shoulder"
+    ]
+  },
+  {
+    "time_s": 11.80000000000061,
+    "kind": "body_region_acquires_new_clearance_cell",
+    "tactile_triggered": false,
+    "measurement_source": "body_skin",
+    "new_contact_cells": 1,
+    "body_part": "shoulder",
+    "anatomical_region": "shoulder",
+    "point_link_m": [
+      0.03,
+      -0.04,
+      -0.0
+    ],
+    "decision": "Retain a new local measurement; not counted as a discrete route decision"
+  },
+  {
+    "time_s": 13.040000000001024,
+    "kind": "local_boundary_acquired",
+    "tactile_triggered": false,
+    "measurement_source": "environment_skin",
+    "parts": [
+      "shoulder"
+    ]
+  },
+  {
+    "time_s": 13.040000000001024,
+    "kind": "body_region_acquires_new_clearance_cell",
+    "tactile_triggered": false,
+    "measurement_source": "body_skin",
+    "new_contact_cells": 1,
+    "body_part": "shoulder",
+    "anatomical_region": "shoulder",
+    "point_link_m": [
+      -0.01,
+      -0.04,
+      -0.03
+    ],
+    "decision": "Retain a new local measurement; not counted as a discrete route decision"
+  },
+  {
+    "time_s": 27.399999999995693,
+    "kind": "local_boundary_acquired",
+    "tactile_triggered": false,
+    "measurement_source": "environment_skin",
+    "parts": [
+      "shin"
+    ]
+  },
+  {
+    "time_s": 27.399999999995693,
+    "kind": "tactile_load_withdrawal",
+    "tactile_triggered": true,
+    "force_n": 199.1997155039849,
+    "body_part": "shin",
+    "contributing_body_regions": [
+      "shin"
+    ],
+    "attribution_scope": "Primary measured cue plus contemporaneous contributing regions; not an isolated patch intervention",
+    "anatomical_region": "shin",
+    "side": "left",
+    "point_link_m": [
+      0.06,
+      0.01,
+      0.02
+    ],
+    "normal_base": [
+      -0.9927944094905592,
+      -0.11982946275519048,
+      -0.0004004248950444969
+    ],
+    "cue_force_n": 199.1997155039849,
+    "cue_measurement_time_s": 27.399999999995693,
+    "support_classified_measurement": false
+  },
+  {
+    "time_s": 27.399999999995693,
+    "kind": "touch_selects_obstacle_boundary_detour",
+    "tactile_triggered": true,
+    "tangent_xy": [
+      -0.24188319220363164,
+      -0.9703053752965511
+    ],
+    "body_part": "shin",
+    "contributing_body_regions": [
+      "shin"
+    ],
+    "attribution_scope": "Primary measured cue plus contemporaneous contributing regions; not an isolated patch intervention",
+    "anatomical_region": "shin",
+    "side": "left",
+    "point_link_m": [
+      0.06,
+      0.01,
+      0.02
+    ],
+    "normal_base": [
+      -0.9927944094905592,
+      -0.11982946275519048,
+      -0.0004004248950444969
+    ],
+    "cue_force_n": 199.1997155039849,
+    "cue_measurement_time_s": 27.399999999995693,
+    "support_classified_measurement": false
+  },
+  {
+    "time_s": 27.399999999995693,
+    "kind": "body_region_acquires_new_clearance_cell",
+    "tactile_triggered": false,
+    "measurement_source": "body_skin",
+    "new_contact_cells": 1,
+    "body_part": "shin",
+    "anatomical_region": "shin",
+    "point_link_m": [
+      0.06,
+      0.01,
+      0.02
+    ],
+    "decision": "Retain a new local measurement; not counted as a discrete route decision"
+  },
+  {
+    "time_s": 28.01999999999535,
+    "kind": "local_boundary_acquired",
+    "tactile_triggered": false,
+    "measurement_source": "environment_skin",
+    "parts": [
+      "shin"
+    ]
+  },
+  {
+    "time_s": 28.599999999995028,
+    "kind": "local_boundary_acquired",
+    "tactile_triggered": false,
+    "measurement_source": "environment_skin",
+    "parts": [
+      "shin",
+      "thigh"
+    ]
+  },
+  {
+    "time_s": 28.599999999995028,
+    "kind": "tactile_load_withdrawal",
+    "tactile_triggered": true,
+    "force_n": 132.4491674813671,
+    "body_part": "shin",
+    "contributing_body_regions": [
+      "shin",
+      "thigh"
+    ],
+    "attribution_scope": "Primary measured cue plus contemporaneous contributing regions; not an isolated patch intervention",
+    "anatomical_region": "shin",
+    "side": "left",
+    "point_link_m": [
+      0.06,
+      0.01,
+      0.01
+    ],
+    "normal_base": [
+      -0.8041629717602813,
+      -0.5944088770130925,
+      -4.216289442348619e-05
+    ],
+    "cue_force_n": 123.894924140417,
+    "cue_measurement_time_s": 28.599999999995028,
+    "support_classified_measurement": false
+  },
+  {
+    "time_s": 28.599999999995028,
+    "kind": "body_region_acquires_new_clearance_cell",
+    "tactile_triggered": false,
+    "measurement_source": "body_skin",
+    "new_contact_cells": 1,
+    "body_part": "shin",
+    "anatomical_region": "shin",
+    "point_link_m": [
+      0.06,
+      0.01,
+      0.01
+    ],
+    "decision": "Retain a new local measurement; not counted as a discrete route decision"
+  },
+  {
+    "time_s": 29.27999999999465,
+    "kind": "local_boundary_acquired",
+    "tactile_triggered": false,
+    "measurement_source": "environment_skin",
+    "parts": [
+      "shin",
+      "thigh"
+    ]
+  },
+  {
+    "time_s": 29.83999999999434,
+    "kind": "local_boundary_acquired",
+    "tactile_triggered": false,
+    "measurement_source": "environment_skin",
+    "parts": [
+      "shin",
+      "thigh"
+    ]
+  },
+  {
+    "time_s": 29.83999999999434,
+    "kind": "tactile_load_withdrawal",
+    "tactile_triggered": true,
+    "force_n": 101.95722797471484,
+    "body_part": "shin",
+    "contributing_body_regions": [
+      "shin",
+      "thigh"
+    ],
+    "attribution_scope": "Primary measured cue plus contemporaneous contributing regions; not an isolated patch intervention",
+    "anatomical_region": "shin",
+    "side": "left",
+    "point_link_m": [
+      0.03,
+      0.03,
+      0.02
+    ],
+    "normal_base": [
+      -0.6659863872028591,
+      -0.7403413185592197,
+      -0.09141588535084272
+    ],
+    "cue_force_n": 87.52954908021869,
+    "cue_measurement_time_s": 29.83999999999434,
+    "support_classified_measurement": false
+  },
+  {
+    "time_s": 29.83999999999434,
+    "kind": "body_region_acquires_new_clearance_cell",
+    "tactile_triggered": false,
+    "measurement_source": "body_skin",
+    "new_contact_cells": 2,
+    "body_part": "shin",
+    "anatomical_region": "shin",
+    "point_link_m": [
+      0.03,
+      0.03,
+      0.02
+    ],
+    "decision": "Retain a new local measurement; not counted as a discrete route decision"
+  },
+  {
+    "time_s": 31.099999999993642,
+    "kind": "local_boundary_acquired",
+    "tactile_triggered": false,
+    "measurement_source": "environment_skin",
+    "parts": [
+      "shin"
+    ]
+  },
+  {
+    "time_s": 31.099999999993642,
+    "kind": "body_region_acquires_new_clearance_cell",
+    "tactile_triggered": false,
+    "measurement_source": "body_skin",
+    "new_contact_cells": 1,
+    "body_part": "shin",
+    "anatomical_region": "shin",
+    "point_link_m": [
+      0.03,
+      0.03,
+      0.01
+    ],
+    "decision": "Retain a new local measurement; not counted as a discrete route decision"
+  },
+  {
+    "time_s": 36.419999999998545,
+    "kind": "local_boundary_acquired",
+    "tactile_triggered": false,
+    "measurement_source": "environment_skin",
+    "parts": [
+      "shoulder"
+    ]
+  },
+  {
+    "time_s": 36.419999999998545,
+    "kind": "body_region_acquires_new_clearance_cell",
+    "tactile_triggered": false,
+    "measurement_source": "body_skin",
+    "new_contact_cells": 1,
+    "body_part": "shoulder",
+    "anatomical_region": "shoulder",
+    "point_link_m": [
+      0.0,
+      -0.04,
+      -0.04
+    ],
+    "decision": "Retain a new local measurement; not counted as a discrete route decision"
+  }
+]

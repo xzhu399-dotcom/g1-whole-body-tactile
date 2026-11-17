@@ -1,0 +1,89 @@
+{
+  "scope": "Six deliberately selected successful illustrations; not a random performance sample. Compiled models are reconstructed separately.",
+  "examples": [
+    {
+      "family_id": "W01",
+      "run_id": "W01-V08-S110-whole_body",
+      "campaign": "walking_whole_body_nominal_v01",
+      "success": true,
+      "outcome": "goal_reached",
+      "duration_s": 26.601999999996135,
+      "video_duration_s": 26.7,
+      "video_sha256": "4389021def14041c66e0db571f49b08b3a4dae34758e4bbe0aac50a7abec2a4c",
+      "model_sha256": "151a9b869ce9300628a248a28ed0e392615689eac919bae17982352ede2334b2",
+      "selection": "Behavior-selected example: prefer completed task, attributed broad-body decision, broad-body contact, then median duration. All failures and zero-touch attempts remain in rates; this clip is not a random typical trial.",
+      "raw_directory": "results/examples/W01",
+      "video": "results/videos/W01.mp4"
+    },
+    {
+      "family_id": "W02",
+      "run_id": "W02-V02-S102-whole_body",
+      "campaign": "walking_whole_body_nominal_v01",
+      "success": true,
+      "outcome": "whole_body_room_exit",
+      "duration_s": 45.42200000000955,
+      "video_duration_s": 45.5,
+      "video_sha256": "61417fa608ad2cdf4f06e43e6eabb4aab2ca03649a45fd4e1ef79b4943ad0284",
+      "model_sha256": "3253b8b45e105f64dda7d39af52112d3244d02fda58f7d6a6e35d0b07eca5263",
+      "selection": "Behavior-selected example: prefer completed task, attributed broad-body decision, broad-body contact, then median duration. All failures and zero-touch attempts remain in rates; this clip is not a random typical trial.",
+      "raw_directory": "results/examples/W02",
+      "video": "results/videos/W02.mp4"
+    },
+    {
+      "family_id": "W04",
+      "run_id": "W04-V01-S103-whole_body",
+      "campaign": "walking_whole_body_nominal_v01",
+      "success": true,
+      "outcome": "goal_reached",
+      "duration_s": 42.56200000000605,
+      "video_duration_s": 42.65,
+      "video_sha256": "1226e970f83554eef94057eba13a63bf795d44bb606cbf8b894abaf97a0bb6ed",
+      "model_sha256": "18973bebc932ebd3b2975c0b20fdaba31e9cdcb13ecde639a259efe8c876a9c6",
+      "selection": "Behavior-selected example: prefer completed task, attributed broad-body decision, broad-body contact, then median duration. All failures and zero-touch attempts remain in rates; this clip is not a random typical trial.",
+      "raw_directory": "results/examples/W04",
+      "video": "results/videos/W04.mp4"
+    },
+    {
+      "family_id": "C01",
+      "run_id": "C01-V01-S102-whole_body",
+      "campaign": "low_whole_body_nominal_v01",
+      "success": true,
+      "outcome": "prone_whole_body_passage_completed",
+      "duration_s": 28.801999999994916,
+      "video_duration_s": 28.9,
+      "video_sha256": "da62b44dfea4c971c1a3a22778bfe955df20cc7c51b63669a89004d6408d28e5",
+      "model_sha256": "74279bacb5091fecf8c91e34968fe459dc0d3d69103e9ee306fd002d17f1bb1f",
+      "selection": "Behavior-selected example: prefer completed task, attributed broad-body decision, broad-body contact, then median duration. All failures and zero-touch attempts remain in rates; this clip is not a random typical trial.",
+      "raw_directory": "results/examples/C01",
+      "video": "results/videos/C01.mp4"
+    },
+    {
+      "family_id": "C02",
+      "run_id": "C02-V03-S107-whole_body",
+      "campaign": "low_whole_body_nominal_v01",
+      "success": true,
+      "outcome": "duck_whole_body_exit_and_upright_recovery",
+      "duration_s": 12.962000000000998,
+      "video_duration_s": 13.05,
+      "video_sha256": "130a02f4d1892516ebcb309aaca4ad8e5ed29c9d6974f840518cfd8c4d5c8715",
+      "model_sha256": "284a3001c5cd926084793e1b66995ea16e7f766705b2f070c8bd58b44568ea5f",
+      "selection": "Behavior-selected example: prefer completed task, attributed broad-body decision, broad-body contact, then median duration. All failures and zero-touch attempts remain in rates; this clip is not a random typical trial.",
+      "raw_directory": "results/examples/C02",
+      "video": "results/videos/C02.mp4"
+    },
+    {
+      "family_id": "C03",
+      "run_id": "C03-V04-S109-whole_body",
+      "campaign": "low_whole_body_nominal_v01",
+      "success": true,
+      "outcome": "prone_whole_body_passage_completed",
+      "duration_s": 36.181999999998254,
+      "video_duration_s": 36.25,
+      "video_sha256": "a9442a330b07bf22b75db336df52a005ceb68bb2f94479cdc691b0af376e5ace",
+      "model_sha256": "50572887af2f7903198a96e00a7c816b64511fa151493ab6fba6a5c7368c27a3",
+      "selection": "Behavior-selected example: prefer completed task, attributed broad-body decision, broad-body contact, then median duration. All failures and zero-touch attempts remain in rates; this clip is not a random typical trial.",
+      "raw_directory": "results/examples/C03",
+      "video": "results/videos/C03.mp4"
+    }
+  ]
+}

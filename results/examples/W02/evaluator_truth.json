@@ -1,0 +1,408 @@
+{
+  "scene_id": "W02-V02",
+  "family_id": "W02",
+  "family_name": "Localize in a room and find its exit",
+  "action_group": "walking",
+  "variant": 2,
+  "required_motion": "Learned walking with compact arms, bounded shoulder-side/yaw probes, contact-normal release and route change",
+  "tactile_decision": "Use any observed body-region cue to acquire a local boundary; compare whole skin with distal skin only",
+  "controller_requirement": "Qualified walking/turning with a belief-based route to the mapped entrance; no ground-truth pose feedback.",
+  "start_pose": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "goal": {
+    "kind": "exterior_exit",
+    "center_xy": [
+      4.271308069284966,
+      -0.602419236606757
+    ],
+    "radius_m": 0.32,
+    "plane_point_xy": [
+      3.721308069284966,
+      -0.602419236606757
+    ],
+    "outward_normal_xy": [
+      1.0,
+      0.0
+    ],
+    "opening_width_m": 0.88,
+    "whole_body_clearance_m": 0.02
+  },
+  "checkpoints": [],
+  "motion_regions": [],
+  "topology_hint": [
+    [
+      0.29000000000000004,
+      -0.39
+    ],
+    [
+      3.05,
+      -0.6
+    ],
+    [
+      4.25,
+      -0.6
+    ]
+  ],
+  "supports_must_be_retained": false,
+  "obstacles": [
+    {
+      "name": "room_rear_wall",
+      "kind": "box",
+      "pos": [
+        -0.7286919307150346,
+        -0.002419236606757077,
+        1.025
+      ],
+      "size": [
+        0.05,
+        1.6500000000000001,
+        1.025
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "room_side_-1",
+      "kind": "box",
+      "pos": [
+        1.4713080692849656,
+        -1.6024192366067571,
+        1.025
+      ],
+      "size": [
+        2.25,
+        0.05,
+        1.025
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "room_side_1",
+      "kind": "box",
+      "pos": [
+        1.4713080692849656,
+        1.597580763393243,
+        1.025
+      ],
+      "size": [
+        2.25,
+        0.05,
+        1.025
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "exit_negative_jamb",
+      "kind": "box",
+      "pos": [
+        3.6713080692849656,
+        -1.3474192366067572,
+        1.025
+      ],
+      "size": [
+        0.05,
+        0.30500000000000005,
+        1.025
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "exit_positive_jamb",
+      "kind": "box",
+      "pos": [
+        3.6713080692849656,
+        0.7425807633932431,
+        1.025
+      ],
+      "size": [
+        0.05,
+        0.905,
+        1.025
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "exit_lintel",
+      "kind": "box",
+      "pos": [
+        3.6713080692849656,
+        -0.602419236606757,
+        1.9
+      ],
+      "size": [
+        0.05,
+        0.44,
+        0.15
+      ],
+      "rgba": [
+        0.69,
+        0.73,
+        0.75,
+        1
+      ],
+      "role": "obstacle"
+    },
+    {
+      "name": "side_wall_body_bumper",
+      "kind": "box",
+      "pos": [
+        1.4713080692849656,
+        1.4175807633932431,
+        1.02
+      ],
+      "size": [
+        2.09,
+        0.035,
+        0.1
+      ],
+      "rgba": [
+        0.3,
+        0.55,
+        0.62,
+        1.0
+      ],
+      "role": "obstacle",
+      "material": "padded research fixture",
+      "solref": [
+        0.04,
+        1.0
+      ],
+      "friction": [
+        0.45,
+        0.005,
+        0.0001
+      ]
+    },
+    {
+      "name": "exit_negative_jamb_shoulder_panel",
+      "kind": "box",
+      "pos": [
+        3.5213080692849656,
+        -1.3474192366067572,
+        0.89
+      ],
+      "size": [
+        0.035,
+        0.28,
+        0.075
+      ],
+      "rgba": [
+        0.3,
+        0.55,
+        0.62,
+        1.0
+      ],
+      "role": "obstacle",
+      "material": "padded research fixture",
+      "solref": [
+        0.04,
+        1.0
+      ],
+      "friction": [
+        0.45,
+        0.005,
+        0.0001
+      ]
+    },
+    {
+      "name": "exit_positive_jamb_shoulder_panel",
+      "kind": "box",
+      "pos": [
+        3.5213080692849656,
+        0.7425807633932431,
+        0.89
+      ],
+      "size": [
+        0.035,
+        0.88,
+        0.075
+      ],
+      "rgba": [
+        0.3,
+        0.55,
+        0.62,
+        1.0
+      ],
+      "role": "obstacle",
+      "material": "padded research fixture",
+      "solref": [
+        0.04,
+        1.0
+      ],
+      "friction": [
+        0.45,
+        0.005,
+        0.0001
+      ]
+    }
+  ],
+  "room_interior_bounds_xy_m": [
+    [
+      -0.6786919307150345,
+      3.6213080692849657
+    ],
+    [
+      -1.552419236606757,
+      1.547580763393243
+    ]
+  ],
+  "varied_feature": "Start(0.29,-0.39), heading0.40rad; exit y=-0.60m,width=0.88m; upper-body bumper and projecting entrance panels",
+  "structural_constraint": "Closed room boundaries have exactly one ground-level exterior opening; whole-body crossing is required.",
+  "schema": "g1_restarted_tactile_scene_v1",
+  "evaluation_only": true,
+  "actual_map_registration_xy_m": [
+    0.021308069284965432,
+    -0.002419236606757077
+  ],
+  "public_prior_map_file": "W02-V02.prior.json",
+  "geometry_units": "meters; box size entries are half extents; cylinder size is radius,half-height",
+  "initial_pose_contract": "start_pose is nominal only; runner samples actual reset from its separately declared prior distribution. The exact reset is not given to the planner.",
+  "camera_control": "Opaque physical render cap; no RGB/depth/segmentation or global simulator position is delivered to navigation.",
+  "construction_status": "compiled_static_scene_not_executed",
+  "executed_trials": 0,
+  "collision_mode": "revision02_shells_native_sole_support_foot_shell_obstacle_contacts",
+  "physics_revision": 11,
+  "sole_contact_contract": "Upstream sole spheres contact floor/stair support; foot mesh contacts walls/furniture. Collision masks prevent duplicate support forces. Surface resolution remains a proxy.",
+  "limitations": [
+    "Static construction does not establish controller feasibility or success.",
+    "All contacts, including foot/hand/knee/forearm support, must be logged; task-specific analysis decides their role.",
+    "Vehicle, furniture and bars are parameterized rigid research fixtures, not certified physical-environment CAD."
+  ],
+  "revision_scope": "Same scene collision geometry; shared reset prior and hidden layout. W04 destination fixed across variants.",
+  "geometry_revision": "whole_body_walking_padded_projections_v02",
+  "whole_body_fixture_scope": "Rigid padded research fixtures with declared solver compliance. No extra mass, root wrench, contact quota, or concealed navigation geometry.",
+  "obstacle_geom_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "camera": {
+    "name": "head_camera",
+    "parent_body": "torso_link",
+    "width": 320,
+    "height": 240,
+    "fovy_deg": 70.0,
+    "intrinsics_pixel_center_coordinates": [
+      [
+        171.37776080905377,
+        0,
+        159.5
+      ],
+      [
+        0,
+        171.37776080905377,
+        119.5
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "world_from_mujoco_camera": {
+      "rotation": [
+        [
+          -5.551115123125783e-17,
+          0.17364817770109048,
+          -0.9848077530061847
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.9848077530061847,
+          0.17364817770109048
+        ]
+      ],
+      "translation_m": [
+        0.0760365,
+        0.0,
+        1.237
+      ]
+    },
+    "world_from_optical_camera": {
+      "rotation": [
+        [
+          -5.551115123125783e-17,
+          -0.17364817770109048,
+          0.9848077530061847
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9848077530061847,
+          -0.17364817770109048
+        ]
+      ],
+      "translation_m": [
+        0.0760365,
+        0.0,
+        1.237
+      ]
+    },
+    "mujoco_camera_axes": "+X image right, +Y image up, optical viewing direction -Z",
+    "optical_camera_axes": "+X image right, +Y image down, +Z forward",
+    "near_clip_m": 0.0008145957739851806,
+    "far_clip_m": 407.29789728180066,
+    "depth_convention": "linear optical-axis depth in meters, not Euclidean ray range",
+    "time_s": 0.0,
+    "projection_calibration": "exact declared simulation camera",
+    "extrinsics_pose_source": "supplied data state; recompute after any reset or motion",
+    "physical_hardware_calibrated": false,
+    "observer_camera_input_to_planner": false
+  },
+  "cover": {
+    "name": "occlusion__camera_cover",
+    "geom_id": 53,
+    "collision_masks": [
+      0,
+      0
+    ],
+    "adds_mass": false
+  }
+}

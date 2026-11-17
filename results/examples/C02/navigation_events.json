@@ -1,0 +1,32 @@
+[
+  {
+    "time_s": 8.999999999999675,
+    "kind": "body_overhead_contact_increases_fold",
+    "decision_type": "body_overhead_contact_increases_fold",
+    "tactile_triggered": true,
+    "contact_episode_id": 1,
+    "source_parts": [
+      "head"
+    ],
+    "source_regions": [
+      "head"
+    ],
+    "source_body_part": "head",
+    "requested_waist_fold_rad": 0.35
+  },
+  {
+    "time_s": 8.999999999999675,
+    "kind": "load_limited_clearance_pause_and_steer",
+    "decision_type": "load_limited_clearance_pause_and_steer",
+    "tactile_triggered": true,
+    "contact_episode_id": 1,
+    "source_parts": [
+      "head"
+    ],
+    "source_regions": [
+      "head"
+    ],
+    "source_body_part": "head",
+    "summed_force_n": 147.85771624197596
+  }
+]

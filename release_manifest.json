@@ -1,0 +1,3629 @@
+{
+  "status": "verified_ready_for_private_upload",
+  "source_revision": "20261116T053159Z_5fce68",
+  "scope": "Current finalized code/media and aggregates, plus six explicitly selected successful examples. No prior experiments, no historical W03, no raw failed run directories. Aggregates retain all original failed/zero-contact denominators.",
+  "code_files": 95,
+  "asset_files": 173,
+  "raw_successful_examples": 6,
+  "coordinate_subset": {
+    "source_revision": "20261116T053159Z_5fce68",
+    "selection": "success==true; both sensing modes; nominal and drift remain separately labeled",
+    "coordinate_rows": 8233,
+    "successful_trials": 491,
+    "nominal_successful_trials": 399,
+    "drift_successful_trials": 92,
+    "row_meaning": "First recorded point per trial/link/geometry/anatomical region/contacted object/analysis role, not every frame or independent episode.",
+    "not_for_unbiased_contact_rates": true,
+    "full_benchmark_aggregates": "../tables/ and experiment_summary.csv keep all original attempts.",
+    "source_first_coordinates_sha256": "1b6e5a71b569f5a3cc8982da54a5f0ddff0442f24ceae86ed0e7df2721038d74"
+  },
+  "current_ppt_count": 1,
+  "source_copies": [
+    {
+      "path": "tactile_study/__init__.py",
+      "source": "tactile_study/__init__.py",
+      "sha256": "af486a467718bb1f453eb737a961c86d5d5f72f988ab5ce3be8f82c00f59e77a",
+      "bytes": 79
+    },
+    {
+      "path": "tactile_study/analyze.py",
+      "source": "tactile_study/analyze.py",
+      "sha256": "fdb8d7e2ac4f4fe869104602232bcf73d3cf3677b427b096bccc76276a549513",
+      "bytes": 20302
+    },
+    {
+      "path": "tactile_study/catalog.py",
+      "source": "tactile_study/catalog.py",
+      "sha256": "d82023c6d12b42e6b8d30c9374165249a73aea53d0be0baa3079db2afb334aa7",
+      "bytes": 43452
+    },
+    {
+      "path": "tactile_study/contact_body_media.py",
+      "source": "tactile_study/contact_body_media.py",
+      "sha256": "5809588e5ea9d692be7ab4295c22365500cfce5c9b7a527c5aec07007d4e1863",
+      "bytes": 27346
+    },
+    {
+      "path": "tactile_study/f04_video.py",
+      "source": "tactile_study/f04_video.py",
+      "sha256": "c39e054334b1b1f89f418ca7ab37616a3fb8d83db62e433378412d6173a5d0be",
+      "bytes": 28884
+    },
+    {
+      "path": "tactile_study/logger.py",
+      "source": "tactile_study/logger.py",
+      "sha256": "4cd5bcd700ae4430c1cb967ac9181ab14e10c78d2eae7a17c668dd18488a9a10",
+      "bytes": 10762
+    },
+    {
+      "path": "tactile_study/occluded_scene.py",
+      "source": "tactile_study/occluded_scene.py",
+      "sha256": "ef6600d6c812eb3d64f34163f06eb93a11c7d645e008cafc9c6a22c36c53ad64",
+      "bytes": 13599
+    },
+    {
+      "path": "tactile_study/realistic.py",
+      "source": "tactile_study/realistic.py",
+      "sha256": "26fb4ffff18566ac16ece359efaf84746e0d887b34030bf1f4cc6eb7cc0bc5b5",
+      "bytes": 22696
+    },
+    {
+      "path": "tactile_study/restart/__init__.py",
+      "source": "tactile_study/restart/__init__.py",
+      "sha256": "1e3aed5ac113c57d73c42c308c3846f862f9cb80ed9b107ca902cd1320e10cf8",
+      "bytes": 84
+    },
+    {
+      "path": "tactile_study/restart/browser_video.py",
+      "source": "tactile_study/restart/browser_video.py",
+      "sha256": "4bedd169fcf387b046f8e4cb150ee89ad55614eb4cc03bde14f0afa53f70c7ae",
+      "bytes": 4504
+    },
+    {
+      "path": "tactile_study/restart/controllers/__init__.py",
+      "source": "tactile_study/restart/controllers/__init__.py",
+      "sha256": "87a5f4dc191e5922c58bccb4f01f5e66b06dfa146e5f56c2eef9655eac94c110",
+      "bytes": 202
+    },
+    {
+      "path": "tactile_study/restart/controllers/c02_waist_tasks.py",
+      "source": "tactile_study/restart/controllers/c02_waist_tasks.py",
+      "sha256": "ba83d784a5d5581bfa8c825fb3b962ab8d7be0d50dfcbaa0c4fcfa054233de37",
+      "bytes": 16347
+    },
+    {
+      "path": "tactile_study/restart/controllers/collision_extents.py",
+      "source": "tactile_study/restart/controllers/collision_extents.py",
+      "sha256": "cbfb6caca1999bb1d3c0dfdbe458296560e9f223dea383e0b536c499ef5d6fb8",
+      "bytes": 2537
+    },
+    {
+      "path": "tactile_study/restart/controllers/crawl.py",
+      "source": "tactile_study/restart/controllers/crawl.py",
+      "sha256": "6d0127ce89c569d8e5f39d8265a55bb46a77744528910be2a68956d72fbd5f1c",
+      "bytes": 13525
+    },
+    {
+      "path": "tactile_study/restart/controllers/duet.py",
+      "source": "tactile_study/restart/controllers/duet.py",
+      "sha256": "e51e3fdc1673b9e1e4da2de9031d7515beb8ad91d3905c64ce725c9aabd37fe1",
+      "bytes": 10958
+    },
+    {
+      "path": "tactile_study/restart/controllers/homie.py",
+      "source": "tactile_study/restart/controllers/homie.py",
+      "sha256": "d5d5d533974104f5558e746f9fcca73d6d6ad77f206cf0262381deb50d7f8f91",
+      "bytes": 6011
+    },
+    {
+      "path": "tactile_study/restart/controllers/homie_waist_lean.py",
+      "source": "tactile_study/restart/controllers/homie_waist_lean.py",
+      "sha256": "26e953cf5f73ae35a9c16971b17582271243764dc3235dfda8798a394fc18d60",
+      "bytes": 7771
+    },
+    {
+      "path": "tactile_study/restart/controllers/low_tasks.py",
+      "source": "tactile_study/restart/controllers/low_tasks.py",
+      "sha256": "54bcfe71a042c7a78f3d7218b1e8e276797f74883151d91a592e926e92f28b6e",
+      "bytes": 19737
+    },
+    {
+      "path": "tactile_study/restart/controllers/qualification.py",
+      "source": "tactile_study/restart/controllers/qualification.py",
+      "sha256": "472fe42350dc272dc1e39bcedb1fdee6e01fa89bbc9ece2735b9ebc1678913e8",
+      "bytes": 8809
+    },
+    {
+      "path": "tactile_study/restart/controllers/rough_prior.py",
+      "source": "tactile_study/restart/controllers/rough_prior.py",
+      "sha256": "913c0372b6b6860c987791fbc56801057001634c139b07c141475c6f1534ca89",
+      "bytes": 19016
+    },
+    {
+      "path": "tactile_study/restart/controllers/unitree_lab.py",
+      "source": "tactile_study/restart/controllers/unitree_lab.py",
+      "sha256": "9c3092e1788d37ef6520be47b655f2c7df006a48a02298d61304ad0f9b79d998",
+      "bytes": 13408
+    },
+    {
+      "path": "tactile_study/restart/localization.py",
+      "source": "tactile_study/restart/localization.py",
+      "sha256": "ca5a1ffba88d727495ec835180b86067a3b46d2c8ab3b63584f73365f6b41ada",
+      "bytes": 23570
+    },
+    {
+      "path": "tactile_study/restart/media.py",
+      "source": "tactile_study/restart/media.py",
+      "sha256": "bebe87f4eb1edd904d5acf775fe36079411c6efceefec3baaa2f95d010d24a29",
+      "bytes": 24584
+    },
+    {
+      "path": "tactile_study/restart/navigation.py",
+      "source": "tactile_study/restart/navigation.py",
+      "sha256": "28c080982e1a9716d5784c267c877ff24c4ec54ff77752ff097e88a11b0d866b",
+      "bytes": 13313
+    },
+    {
+      "path": "tactile_study/restart/reporting.py",
+      "source": "tactile_study/restart/reporting.py",
+      "sha256": "a132403b4212a41b116a1447b40ae1df5d8256b4a5f0c7195e5934d1873a3ce7",
+      "bytes": 90501
+    },
+    {
+      "path": "tactile_study/restart/run.py",
+      "source": "tactile_study/restart/run.py",
+      "sha256": "2bb8a940efc9d9b0092ca4ba9c2bc3390ddd6043039b021e91cb03ee1289cfe7",
+      "bytes": 15790
+    },
+    {
+      "path": "tactile_study/restart/scene_overviews.py",
+      "source": "tactile_study/restart/scene_overviews.py",
+      "sha256": "aefdf2c7e4a2b94624123cc2d03e3c48b607ab125cd0fbf9a56c42a061e75799",
+      "bytes": 12818
+    },
+    {
+      "path": "tactile_study/restart/scenes.py",
+      "source": "tactile_study/restart/scenes.py",
+      "sha256": "32ef7bf937698de26f0f52d51bd84f4dc0e53fe36a67fe9bee1355ed540c743f",
+      "bytes": 29565
+    },
+    {
+      "path": "tactile_study/restart/sensors.py",
+      "source": "tactile_study/restart/sensors.py",
+      "sha256": "c980040de2372c592d521d0b495e5b807518d08ef98cbc86758476961176f40c",
+      "bytes": 14795
+    },
+    {
+      "path": "tactile_study/restart/stair_height.py",
+      "source": "tactile_study/restart/stair_height.py",
+      "sha256": "7a1b0059e1d99d7d47e9971a2d8c5ebd66f5e33df4b8e8ead454daf3c52d2fcb",
+      "bytes": 3506
+    },
+    {
+      "path": "tactile_study/restart/stair_touch_recovery.py",
+      "source": "tactile_study/restart/stair_touch_recovery.py",
+      "sha256": "7cf77b58c40f2cea90ae51c3c17d7150b2c983d8e8a3dddf88726dff25ebfc01",
+      "bytes": 5021
+    },
+    {
+      "path": "tactile_study/restart/stairs_replay.py",
+      "source": "tactile_study/restart/stairs_replay.py",
+      "sha256": "758c9bbf933ac60eff4d729dbf4767c930c5fef3ea5945dac13dc3f12d0a6092",
+      "bytes": 6922
+    },
+    {
+      "path": "tactile_study/restart/stairs_run.py",
+      "source": "tactile_study/restart/stairs_run.py",
+      "sha256": "000d9b0a7f3d3c25f534c07ff435082c28e1b17cf84479dfa228d7b01cbf5932",
+      "bytes": 26615
+    },
+    {
+      "path": "tactile_study/sim.py",
+      "source": "tactile_study/sim.py",
+      "sha256": "8f5479b2d0ef32a2d7c95753ac8b7c82378f80df09e58891ce43d79f515a4fd8",
+      "bytes": 14101
+    },
+    {
+      "path": "tactile_study/surface_plots.py",
+      "source": "tactile_study/surface_plots.py",
+      "sha256": "f112b7559a41a88d58a8df84c9dc58d52380fb7dbb08616e6fc1cb621df6b178",
+      "bytes": 14920
+    },
+    {
+      "path": "tactile_study/uncertain_map/__init__.py",
+      "source": "tactile_study/uncertain_map/__init__.py",
+      "sha256": "90ca66dd4d319bfb2c529ec43d125a79e638d14292dd2ef4ae558dd1615aa0cd",
+      "bytes": 81
+    },
+    {
+      "path": "tactile_study/uncertain_map/cache_lock.py",
+      "source": "tactile_study/uncertain_map/cache_lock.py",
+      "sha256": "5ad4c9b1c586f4f30ab774c2f2825ad5971c9f63a2574223deb8880720f3a2ef",
+      "bytes": 1348
+    },
+    {
+      "path": "tactile_study/uncertain_map/campaign_status.py",
+      "source": "tactile_study/uncertain_map/campaign_status.py",
+      "sha256": "a478122e9d464f7f77753c88ea56615688dba2582a633fbfd9ecc3ed65d3ef17",
+      "bytes": 2677
+    },
+    {
+      "path": "tactile_study/uncertain_map/coarse_prior.py",
+      "source": "tactile_study/uncertain_map/coarse_prior.py",
+      "sha256": "bee0f034478b53c407d6a7fb7a4ab5a7b9cab5c1f802bcfd99e308d08a3536a8",
+      "bytes": 5685
+    },
+    {
+      "path": "tactile_study/uncertain_map/delivery_audit.py",
+      "source": "tactile_study/uncertain_map/delivery_audit.py",
+      "sha256": "94c3c18ebd77a25159b39ae843300c50981d9c90f8bd23dae022ed0a0a14cd42",
+      "bytes": 10696
+    },
+    {
+      "path": "tactile_study/uncertain_map/example_interpretation.py",
+      "source": "tactile_study/uncertain_map/example_interpretation.py",
+      "sha256": "e049c61df2850e68e794c77aeabf2a1b9450001b55fa25431245eecdeff4dc6c",
+      "bytes": 4859
+    },
+    {
+      "path": "tactile_study/uncertain_map/information_audit.py",
+      "source": "tactile_study/uncertain_map/information_audit.py",
+      "sha256": "9fa1f2e13d86ee0b27b37bf8252e5724262633d5861e92236493a1bd1cb16b36",
+      "bytes": 7008
+    },
+    {
+      "path": "tactile_study/uncertain_map/learning_visuals.py",
+      "source": "tactile_study/uncertain_map/learning_visuals.py",
+      "sha256": "78cb9149465ea936d3f6dc7f7f464cd0e41d5488d54f8d0207a6b184f0dfc21f",
+      "bytes": 7875
+    },
+    {
+      "path": "tactile_study/uncertain_map/low_prior.py",
+      "source": "tactile_study/uncertain_map/low_prior.py",
+      "sha256": "009021e1a8e1d890b1285e9ca587102a31719bc01120a9b6dd9822d13b04917c",
+      "bytes": 2110
+    },
+    {
+      "path": "tactile_study/uncertain_map/low_scenes.py",
+      "source": "tactile_study/uncertain_map/low_scenes.py",
+      "sha256": "d210d9816625fc268a0ad00ed7842b33de3d78edcdab5d8508202556dffabe26",
+      "bytes": 2912
+    },
+    {
+      "path": "tactile_study/uncertain_map/low_tasks.py",
+      "source": "tactile_study/uncertain_map/low_tasks.py",
+      "sha256": "07e181570fd032b473301ccb7ffea5e5a83fd11162050c9a839a6f37b0ca39f1",
+      "bytes": 13635
+    },
+    {
+      "path": "tactile_study/uncertain_map/reporting.py",
+      "source": "tactile_study/uncertain_map/reporting.py",
+      "sha256": "6eb5ddbe4a72fa7df0c7f97313b47db9d82ad43cd18f6eeb8455af37f3ce3e23",
+      "bytes": 66923
+    },
+    {
+      "path": "tactile_study/uncertain_map/scene_overviews.py",
+      "source": "tactile_study/uncertain_map/scene_overviews.py",
+      "sha256": "0585dbc9055d723fecf4533128dbca6994f0a149070a695f7eef90302bdf6e17",
+      "bytes": 16259
+    },
+    {
+      "path": "tactile_study/uncertain_map/walking.py",
+      "source": "tactile_study/uncertain_map/walking.py",
+      "sha256": "71a5ada2358a5d0938eda0c94a2cf75fd3ed6cb4498b5646e8b2a399623f7789",
+      "bytes": 15400
+    },
+    {
+      "path": "tactile_study/uncertain_map/walking_belief.py",
+      "source": "tactile_study/uncertain_map/walking_belief.py",
+      "sha256": "6b38cefada0ade96c23def32225bf65ca90eb6e328e83191702445382788b2da",
+      "bytes": 2284
+    },
+    {
+      "path": "tactile_study/uncertain_map/walking_scenes.py",
+      "source": "tactile_study/uncertain_map/walking_scenes.py",
+      "sha256": "2bdd3c17d1671c99003e645a447195e0f2e4670adc0aecbf929302de546b0d3d",
+      "bytes": 1344
+    },
+    {
+      "path": "tactile_study/walking.py",
+      "source": "tactile_study/walking.py",
+      "sha256": "d7449dd881f3d0f15f522af4ff71389b6b5b5aba63ad481a00548c2de5cbff46",
+      "bytes": 26543
+    },
+    {
+      "path": "tactile_study/whole_body/analysis.py",
+      "source": "tactile_study/whole_body/analysis.py",
+      "sha256": "5a91501606fdf5c2f0a663045930478caf3c4f4a30780ad3e4446fc3ad4b47cd",
+      "bytes": 19268
+    },
+    {
+      "path": "tactile_study/whole_body/anatomy_review.py",
+      "source": "tactile_study/whole_body/anatomy_review.py",
+      "sha256": "4ab521cf08487a789e250a9a10bb670d3655e38d87fb55929bb893464ae58b9c",
+      "bytes": 2595
+    },
+    {
+      "path": "tactile_study/whole_body/catalog_bridge.py",
+      "source": "tactile_study/whole_body/catalog_bridge.py",
+      "sha256": "72d29ce521ff0ec3a9b40ff8a03af5b7a1ce91e50e43211022b751a0404c8dcc",
+      "bytes": 4316
+    },
+    {
+      "path": "tactile_study/whole_body/common.py",
+      "source": "tactile_study/whole_body/common.py",
+      "sha256": "afabee6f2b6545f178a3cb5d86741fd0d8cfc16296fed2a1008d82ea435c3b8a",
+      "bytes": 8667
+    },
+    {
+      "path": "tactile_study/whole_body/coordinate_export_fields.py",
+      "source": "tactile_study/whole_body/coordinate_export_fields.py",
+      "sha256": "121fef237b0539b643e32edd40066ba6047311053ffacff29fa66d61d7d1fdec",
+      "bytes": 9055
+    },
+    {
+      "path": "tactile_study/whole_body/delivery_audit.py",
+      "source": "tactile_study/whole_body/delivery_audit.py",
+      "sha256": "7643a06647a61353e0f4000b93718641e848b57636d2e1effe644f5652eca560",
+      "bytes": 9639
+    },
+    {
+      "path": "tactile_study/whole_body/development_gallery.py",
+      "source": "tactile_study/whole_body/development_gallery.py",
+      "sha256": "9527837716061014bb2acc78a62b09ce08fc65b6cff7f01fe9938cca6adce254",
+      "bytes": 1659
+    },
+    {
+      "path": "tactile_study/whole_body/export_coordinates.py",
+      "source": "tactile_study/whole_body/export_coordinates.py",
+      "sha256": "16c25e2cb8dc0f919133122cce7e3a7065257745f4d99b88d11502f565499991",
+      "bytes": 25784
+    },
+    {
+      "path": "tactile_study/whole_body/finalize.py",
+      "source": "tactile_study/whole_body/finalize.py",
+      "sha256": "44933d967b83dce0cb5fc210d57d2bbdb72698093f32c85253bb82ac07c84463",
+      "bytes": 3634
+    },
+    {
+      "path": "tactile_study/whole_body/information_audit.py",
+      "source": "tactile_study/whole_body/information_audit.py",
+      "sha256": "01b28bb56eb839f615e0f9b1e4f8c24e21c6bf1442601d56055ded224369cf64",
+      "bytes": 8569
+    },
+    {
+      "path": "tactile_study/whole_body/low_campaign.py",
+      "source": "tactile_study/whole_body/low_campaign.py",
+      "sha256": "205116a0b4e2e2af97bb52bd54540e667167bbe1aa9d67c4fa980306a06a4373",
+      "bytes": 11035
+    },
+    {
+      "path": "tactile_study/whole_body/low_controllers.py",
+      "source": "tactile_study/whole_body/low_controllers.py",
+      "sha256": "e2eefc05e075c0a6b0e02e0452fb112607194ef753470b4f2fadeceff6c68ecf",
+      "bytes": 3314
+    },
+    {
+      "path": "tactile_study/whole_body/low_feasibility.py",
+      "source": "tactile_study/whole_body/low_feasibility.py",
+      "sha256": "0cf1b10443b686e44ae7e413f53148485e31d5f77895208ebd4d121522b9e5cd",
+      "bytes": 4434
+    },
+    {
+      "path": "tactile_study/whole_body/low_prior.py",
+      "source": "tactile_study/whole_body/low_prior.py",
+      "sha256": "71e25c69829aade64ca4189eb5e60bf8c573761524fc011f5761ce039b8143be",
+      "bytes": 1096
+    },
+    {
+      "path": "tactile_study/whole_body/low_qualification_plot.py",
+      "source": "tactile_study/whole_body/low_qualification_plot.py",
+      "sha256": "8b82d4e99a722bd95e62044eaff09da5e26b72ef467c110fdf645aab23742059",
+      "bytes": 2614
+    },
+    {
+      "path": "tactile_study/whole_body/low_qualify.py",
+      "source": "tactile_study/whole_body/low_qualify.py",
+      "sha256": "a6b7432b39acad874346fa52eb4551ac1f6e345c452a847e290de9b4addcf22e",
+      "bytes": 5691
+    },
+    {
+      "path": "tactile_study/whole_body/low_register.py",
+      "source": "tactile_study/whole_body/low_register.py",
+      "sha256": "2da0517f95a022d30fc602ba6897fbae6e8e89c6368e4a53a9b4ac3fadb88e95",
+      "bytes": 8337
+    },
+    {
+      "path": "tactile_study/whole_body/low_replay.py",
+      "source": "tactile_study/whole_body/low_replay.py",
+      "sha256": "f4ddd2ec020b7d1d66a5103ab9ef70dc69d5f1c34fe57237fa110481f2d425f0",
+      "bytes": 7227
+    },
+    {
+      "path": "tactile_study/whole_body/low_run.py",
+      "source": "tactile_study/whole_body/low_run.py",
+      "sha256": "c226f841e01dcbbdacfa3a741069151bcacbae29533f9dd0aa04b22e5bdaade6",
+      "bytes": 24260
+    },
+    {
+      "path": "tactile_study/whole_body/low_scenes.py",
+      "source": "tactile_study/whole_body/low_scenes.py",
+      "sha256": "7902902ebe1b65ad01c9b4258904ad53b1e9f4d92dfd42e2bc1dd2e7498d5bc8",
+      "bytes": 5873
+    },
+    {
+      "path": "tactile_study/whole_body/low_tasks.py",
+      "source": "tactile_study/whole_body/low_tasks.py",
+      "sha256": "b517fd1cf93df3434aba069f3c3146b8daf79cf666ded3e1feaeb9fd8bffaf0b",
+      "bytes": 14212
+    },
+    {
+      "path": "tactile_study/whole_body/low_validate_campaign.py",
+      "source": "tactile_study/whole_body/low_validate_campaign.py",
+      "sha256": "78381f5ed44bd2bcaadaa9a78cb85ac47b667faa09310ba26cfb407183b66aaf",
+      "bytes": 2249
+    },
+    {
+      "path": "tactile_study/whole_body/media.py",
+      "source": "tactile_study/whole_body/media.py",
+      "sha256": "4382e9a9ec6dcf1c8ef7b3bcc64823c35aece376cbca80ac357da88323ee6302",
+      "bytes": 27028
+    },
+    {
+      "path": "tactile_study/whole_body/prepare_example.py",
+      "source": "tactile_study/whole_body/prepare_example.py",
+      "sha256": "124041bdc3cc1e1b26d59c559628fe1686b42672122610960b6c7394143c697b",
+      "bytes": 2143
+    },
+    {
+      "path": "tactile_study/whole_body/release_check.py",
+      "source": "tactile_study/whole_body/release_check.py",
+      "sha256": "9b581d392e4bd1464867e721de835d852533f7d469d56d1d77534aee8ebb16f8",
+      "bytes": 12343
+    },
+    {
+      "path": "tactile_study/whole_body/reporting.py",
+      "source": "tactile_study/whole_body/reporting.py",
+      "sha256": "42c2378f3a6b969d8b48cce79a6ad90753dea71916e42b28dd6614d650090045",
+      "bytes": 45582
+    },
+    {
+      "path": "tactile_study/whole_body/scene_overviews.py",
+      "source": "tactile_study/whole_body/scene_overviews.py",
+      "sha256": "ee1bb5563074c79207f3e48d572d0ef16f9f7c89df5f8df14e57a66c4836f5d2",
+      "bytes": 17893
+    },
+    {
+      "path": "tactile_study/whole_body/supplemental_examples.py",
+      "source": "tactile_study/whole_body/supplemental_examples.py",
+      "sha256": "e02f930bb916bdbc10e77e0f7c9cf47b35fec4d17b2fa8d180517f98eca5cede",
+      "bytes": 16415
+    },
+    {
+      "path": "tactile_study/whole_body/visuals.py",
+      "source": "tactile_study/whole_body/visuals.py",
+      "sha256": "4261dde8cf71a4b63bde5ac0b6a4121b03f519a7897a54cb676e6c30e6993be5",
+      "bytes": 14490
+    },
+    {
+      "path": "tactile_study/whole_body/walking.py",
+      "source": "tactile_study/whole_body/walking.py",
+      "sha256": "6d3ccf1884d533e1e1d9a595cd8970664c759e681c2ecd296f6e13e328dc5ec1",
+      "bytes": 21778
+    },
+    {
+      "path": "tactile_study/whole_body/walking_audit.py",
+      "source": "tactile_study/whole_body/walking_audit.py",
+      "sha256": "c35f7c0f8e733a427ebbf0557a3e3fbf363911f14a1e6776fb3910f29f033f81",
+      "bytes": 9683
+    },
+    {
+      "path": "tactile_study/whole_body/walking_campaign.py",
+      "source": "tactile_study/whole_body/walking_campaign.py",
+      "sha256": "ee18c15d7a8e7c6137f6f00b2498209a7fe060fb5ff0d97031526a692c273398",
+      "bytes": 8738
+    },
+    {
+      "path": "tactile_study/whole_body/walking_gate.py",
+      "source": "tactile_study/whole_body/walking_gate.py",
+      "sha256": "364b54bf5e15abf104083d55684be4c7bee4c147624b751ebc943a4da334d083",
+      "bytes": 5018
+    },
+    {
+      "path": "tactile_study/whole_body/walking_motion_audit.py",
+      "source": "tactile_study/whole_body/walking_motion_audit.py",
+      "sha256": "990e815a4b249ec51aed221e812b48101fac4e960e43ac2e16accb15da6dd435",
+      "bytes": 2787
+    },
+    {
+      "path": "tactile_study/whole_body/walking_postrun.py",
+      "source": "tactile_study/whole_body/walking_postrun.py",
+      "sha256": "42b17f47fef5dddc02c72f01cebf0353f26ae4189e1e9b3d22deb8241265a75d",
+      "bytes": 1777
+    },
+    {
+      "path": "tactile_study/whole_body/walking_prior.py",
+      "source": "tactile_study/whole_body/walking_prior.py",
+      "sha256": "413a58371c5ab36b4d3790e76f13b4c3448c2cba0eee366c0ef6cfe8ec06bef0",
+      "bytes": 903
+    },
+    {
+      "path": "tactile_study/whole_body/walking_profile_audit.py",
+      "source": "tactile_study/whole_body/walking_profile_audit.py",
+      "sha256": "3d691b458c5ed66aea7fd5eb70f057da994babc455e00ee832a7c54a166e18c8",
+      "bytes": 3473
+    },
+    {
+      "path": "tactile_study/whole_body/walking_qualification.py",
+      "source": "tactile_study/whole_body/walking_qualification.py",
+      "sha256": "08f720bb898654c3dd9e8cc9b46e830c6703ad1a34806047022612e794df9ba2",
+      "bytes": 3497
+    },
+    {
+      "path": "tactile_study/whole_body/walking_register.py",
+      "source": "tactile_study/whole_body/walking_register.py",
+      "sha256": "1ac889c2bb92ad15d094a0831c835474592608a00f2492fb9378e645b7c3a2cf",
+      "bytes": 6768
+    },
+    {
+      "path": "tactile_study/whole_body/walking_replay.py",
+      "source": "tactile_study/whole_body/walking_replay.py",
+      "sha256": "6b8393cd203975ddbaa63836b83aa685156f5a8ce70738ef94d87ec0e3a785c4",
+      "bytes": 10543
+    },
+    {
+      "path": "tactile_study/whole_body/walking_replay_campaign.py",
+      "source": "tactile_study/whole_body/walking_replay_campaign.py",
+      "sha256": "22f13a03c533c477fcab9b17248c38ca1fc1c60c2a7dbd941f693c0be00586b0",
+      "bytes": 3229
+    },
+    {
+      "path": "tactile_study/whole_body/walking_run.py",
+      "source": "tactile_study/whole_body/walking_run.py",
+      "sha256": "c3f801e3f8ec6049d48360769ac469386b7a0c4738059e2c0ecb442fccca8e47",
+      "bytes": 13617
+    },
+    {
+      "path": "tactile_study/whole_body/walking_scenes.py",
+      "source": "tactile_study/whole_body/walking_scenes.py",
+      "sha256": "748eff481c7c31861f9b3acd226ce564e15a68e63a3d1bad7b1bd732a311a532",
+      "bytes": 5040
+    },
+    {
+      "path": "tests/test_whole_body_common.py",
+      "source": "tests/test_whole_body_common.py",
+      "sha256": "d534def3b62bb57028928b352673686a539b90650afce946408101218094fcfc",
+      "bytes": 5004
+    },
+    {
+      "path": "tests/test_whole_body_walking.py",
+      "source": "tests/test_whole_body_walking.py",
+      "sha256": "e80ffa2a3c029558486ed954e7ecde30b2c849c88ac6065fa0b9e5d7a6db7db5",
+      "bytes": 3930
+    },
+    {
+      "path": "assets/unitree_g1/assets/head_link.STL",
+      "source": "assets/unitree_g1/assets/head_link.STL",
+      "sha256": "005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411",
+      "bytes": 932784
+    },
+    {
+      "path": "assets/unitree_g1/assets/left_ankle_pitch_link.STL",
+      "source": "assets/unitree_g1/assets/left_ankle_pitch_link.STL",
+      "sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d",
+      "bytes": 71184
+    },
+    {
+      "path": "assets/unitree_g1/assets/left_ankle_roll_link.STL",
+      "source": "assets/unitree_g1/assets/left_ankle_roll_link.STL",
+      "sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f",
+      "bytes": 653384
+    },
+    {
+      "path": "assets/unitree_g1/assets/left_elbow_link.STL",
+      "source": "assets/unitree_g1/assets/left_elbow_link.STL",
+      "sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3",
+      "bytes": 88784
+    },
+    {
+      "path": "assets/unitree_g1/assets/left_hip_pitch_link.STL",
+      "source": "assets/unitree_g1/assets/left_hip_pitch_link.STL",
+      "sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4",
+      "bytes": 181684
+    },
+    {
+      "path": "assets/unitree_g1/assets/left_hip_roll_link.STL",
+      "source": "assets/unitree_g1/assets/left_hip_roll_link.STL",
+      "sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf",
+      "bytes": 192184
+    },
+    {
+      "path": "assets/unitree_g1/assets/left_hip_yaw_link.STL",
+      "source": "assets/unitree_g1/assets/left_hip_yaw_link.STL",
+      "sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b",
+      "bytes": 296284
+    },
+    {
+      "path": "assets/unitree_g1/assets/left_knee_link.STL",
+      "source": "assets/unitree_g1/assets/left_knee_link.STL",
+      "sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477",
+      "bytes": 854884
+    },
+    {
+      "path": "assets/unitree_g1/assets/left_rubber_hand.STL",
+      "source": "assets/unitree_g1/assets/left_rubber_hand.STL",
+      "sha256": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe",
+      "bytes": 2287484
+    },
+    {
+      "path": "assets/unitree_g1/assets/left_shoulder_pitch_link.STL",
+      "source": "assets/unitree_g1/assets/left_shoulder_pitch_link.STL",
+      "sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52",
+      "bytes": 176784
+    },
+    {
+      "path": "assets/unitree_g1/assets/left_shoulder_roll_link.STL",
+      "source": "assets/unitree_g1/assets/left_shoulder_roll_link.STL",
+      "sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88",
+      "bytes": 400284
+    },
+    {
+      "path": "assets/unitree_g1/assets/left_shoulder_yaw_link.STL",
+      "source": "assets/unitree_g1/assets/left_shoulder_yaw_link.STL",
+      "sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e",
+      "bytes": 249184
+    },
+    {
+      "path": "assets/unitree_g1/assets/left_wrist_pitch_link.STL",
+      "source": "assets/unitree_g1/assets/left_wrist_pitch_link.STL",
+      "sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9",
+      "bytes": 85984
+    },
+    {
+      "path": "assets/unitree_g1/assets/left_wrist_roll_link.STL",
+      "source": "assets/unitree_g1/assets/left_wrist_roll_link.STL",
+      "sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c",
+      "bytes": 356184
+    },
+    {
+      "path": "assets/unitree_g1/assets/left_wrist_yaw_link.STL",
+      "source": "assets/unitree_g1/assets/left_wrist_yaw_link.STL",
+      "sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b",
+      "bytes": 318684
+    },
+    {
+      "path": "assets/unitree_g1/assets/logo_link.STL",
+      "source": "assets/unitree_g1/assets/logo_link.STL",
+      "sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b",
+      "bytes": 243384
+    },
+    {
+      "path": "assets/unitree_g1/assets/pelvis.STL",
+      "source": "assets/unitree_g1/assets/pelvis.STL",
+      "sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31",
+      "bytes": 1060884
+    },
+    {
+      "path": "assets/unitree_g1/assets/pelvis_contour_link.STL",
+      "source": "assets/unitree_g1/assets/pelvis_contour_link.STL",
+      "sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420",
+      "bytes": 1805184
+    },
+    {
+      "path": "assets/unitree_g1/assets/right_ankle_pitch_link.STL",
+      "source": "assets/unitree_g1/assets/right_ankle_pitch_link.STL",
+      "sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9",
+      "bytes": 71184
+    },
+    {
+      "path": "assets/unitree_g1/assets/right_ankle_roll_link.STL",
+      "source": "assets/unitree_g1/assets/right_ankle_roll_link.STL",
+      "sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5",
+      "bytes": 653784
+    },
+    {
+      "path": "assets/unitree_g1/assets/right_elbow_link.STL",
+      "source": "assets/unitree_g1/assets/right_elbow_link.STL",
+      "sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab",
+      "bytes": 88784
+    },
+    {
+      "path": "assets/unitree_g1/assets/right_hip_pitch_link.STL",
+      "source": "assets/unitree_g1/assets/right_hip_pitch_link.STL",
+      "sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6",
+      "bytes": 181284
+    },
+    {
+      "path": "assets/unitree_g1/assets/right_hip_roll_link.STL",
+      "source": "assets/unitree_g1/assets/right_hip_roll_link.STL",
+      "sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6",
+      "bytes": 192684
+    },
+    {
+      "path": "assets/unitree_g1/assets/right_hip_yaw_link.STL",
+      "source": "assets/unitree_g1/assets/right_hip_yaw_link.STL",
+      "sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668",
+      "bytes": 296284
+    },
+    {
+      "path": "assets/unitree_g1/assets/right_knee_link.STL",
+      "source": "assets/unitree_g1/assets/right_knee_link.STL",
+      "sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8",
+      "bytes": 852284
+    },
+    {
+      "path": "assets/unitree_g1/assets/right_rubber_hand.STL",
+      "source": "assets/unitree_g1/assets/right_rubber_hand.STL",
+      "sha256": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67",
+      "bytes": 2192684
+    },
+    {
+      "path": "assets/unitree_g1/assets/right_shoulder_pitch_link.STL",
+      "source": "assets/unitree_g1/assets/right_shoulder_pitch_link.STL",
+      "sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02",
+      "bytes": 176784
+    },
+    {
+      "path": "assets/unitree_g1/assets/right_shoulder_roll_link.STL",
+      "source": "assets/unitree_g1/assets/right_shoulder_roll_link.STL",
+      "sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81",
+      "bytes": 401884
+    },
+    {
+      "path": "assets/unitree_g1/assets/right_shoulder_yaw_link.STL",
+      "source": "assets/unitree_g1/assets/right_shoulder_yaw_link.STL",
+      "sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5",
+      "bytes": 249984
+    },
+    {
+      "path": "assets/unitree_g1/assets/right_wrist_pitch_link.STL",
+      "source": "assets/unitree_g1/assets/right_wrist_pitch_link.STL",
+      "sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477",
+      "bytes": 79584
+    },
+    {
+      "path": "assets/unitree_g1/assets/right_wrist_roll_link.STL",
+      "source": "assets/unitree_g1/assets/right_wrist_roll_link.STL",
+      "sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f",
+      "bytes": 356084
+    },
+    {
+      "path": "assets/unitree_g1/assets/right_wrist_yaw_link.STL",
+      "source": "assets/unitree_g1/assets/right_wrist_yaw_link.STL",
+      "sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6",
+      "bytes": 341484
+    },
+    {
+      "path": "assets/unitree_g1/assets/torso_link_rev_1_0.STL",
+      "source": "assets/unitree_g1/assets/torso_link_rev_1_0.STL",
+      "sha256": "11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723",
+      "bytes": 2570584
+    },
+    {
+      "path": "assets/unitree_g1/assets/waist_roll_link_rev_1_0.STL",
+      "source": "assets/unitree_g1/assets/waist_roll_link_rev_1_0.STL",
+      "sha256": "b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97",
+      "bytes": 85884
+    },
+    {
+      "path": "assets/unitree_g1/assets/waist_yaw_link_rev_1_0.STL",
+      "source": "assets/unitree_g1/assets/waist_yaw_link_rev_1_0.STL",
+      "sha256": "ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c",
+      "bytes": 619984
+    },
+    {
+      "path": "assets/unitree_g1/g1.xml",
+      "source": "assets/unitree_g1/g1.xml",
+      "sha256": "106adfe8ad759da081d4eaef3a34fc28d6c4c99f3c7f4a385decbac402a51489",
+      "bytes": 23057
+    },
+    {
+      "path": "assets/unitree_g1/LICENSE",
+      "source": "assets/unitree_g1/LICENSE",
+      "sha256": "98335465f43a20b5850e4651db6e74c4aa1e9fc8e8813d38f345178045c0da50",
+      "bytes": 1537
+    },
+    {
+      "path": "assets/unitree_g1/MODEL_SOURCE.json",
+      "source": "assets/unitree_g1/MODEL_SOURCE.json",
+      "sha256": "4a66eb9cca41f373cf55b66cfd8b44fbcf0d15345116b30508e2a628d4a885ea",
+      "bytes": 4291
+    },
+    {
+      "path": "assets/unitree_g1/README.md",
+      "source": "assets/unitree_g1/README.md",
+      "sha256": "e0ca5e85f68ff9554631c3ea6ac624b469d6018a37e273daa1234e43e3ad4395",
+      "bytes": 2202
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/deploy/include/isaaclab/envs/mdp/observations/observations.h",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/deploy/include/isaaclab/envs/mdp/observations/observations.h",
+      "sha256": "8dfa92a96b34ee10d72863192c3d965ac58036a0222693ed81b560b95680c032",
+      "bytes": 10829
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/deploy/robots/g1_23dof/config/policy/velocity/v0/params/deploy.yaml",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/deploy/robots/g1_23dof/config/policy/velocity/v0/params/deploy.yaml",
+      "sha256": "8fdb87baab2d34e791ddabf425a992de869db9d3bb9839af0465c1e3a253e45a",
+      "bytes": 5179
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/exported/agent.yaml",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/exported/agent.yaml",
+      "sha256": "4125e941f440a11db949f40f5c6310f2f01f78ce5e22a9d8467fed6748ad2564",
+      "bytes": 1350
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/exported/arm_robust_v8_21000/deploy_contract.json",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/exported/arm_robust_v8_21000/deploy_contract.json",
+      "sha256": "feb652c9a2b32e57a4f78491bc4a5dcfbac55505e8f361636f65821153467ebd",
+      "bytes": 3043
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/exported/arm_robust_v8_21000/policy.onnx",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/exported/arm_robust_v8_21000/policy.onnx",
+      "sha256": "092bac2a2485595b6736e17ec1f18c7c68c275ece81f6c884672239df086c2a6",
+      "bytes": 815154
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/exported/deploy_contract.json",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/exported/deploy_contract.json",
+      "sha256": "28ee0bdf6810785bfaa77ba4af59645026479d9d1f401db3707895bc12b34cac",
+      "bytes": 3040
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/exported/env.yaml",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/exported/env.yaml",
+      "sha256": "4bc90f05c33a6f563f4da4f7c0fbf41cf132ba60afd403ac449852d1e99f787f",
+      "bytes": 52413
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/LICENCE",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/LICENCE",
+      "sha256": "ff28cacaef7b9919a0fb905136cf4ccffba5191522bf5d024c4339932c0edc28",
+      "bytes": 11362
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/README.md",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/README.md",
+      "sha256": "126ece3b9fdaf8a33e91f02615e554a0267e991ed57177352267a895821e68b6",
+      "bytes": 7646
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/g1_23dof_constants.py",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/g1_23dof_constants.py",
+      "sha256": "962ef56e1d8897d88b46c288cd71308dff986fc576ade51d26ec6471ae0efb94",
+      "bytes": 7194
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/g1_23dof_deploy_constants.py",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/g1_23dof_deploy_constants.py",
+      "sha256": "2c34fc3dd6b729eb892a79da20374cb460bf07d8addfa5f9df1d124ec1729623",
+      "bytes": 4070
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/head_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/head_link.STL",
+      "sha256": "005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411",
+      "bytes": 932784
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_ankle_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_ankle_pitch_link.STL",
+      "sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d",
+      "bytes": 71184
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_ankle_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_ankle_roll_link.STL",
+      "sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f",
+      "bytes": 653384
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_elbow_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_elbow_link.STL",
+      "sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3",
+      "bytes": 88784
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_hip_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_hip_pitch_link.STL",
+      "sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4",
+      "bytes": 181684
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_hip_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_hip_roll_link.STL",
+      "sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf",
+      "bytes": 192184
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_hip_yaw_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_hip_yaw_link.STL",
+      "sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b",
+      "bytes": 296284
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_knee_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_knee_link.STL",
+      "sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477",
+      "bytes": 854884
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_rubber_hand.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_rubber_hand.STL",
+      "sha256": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe",
+      "bytes": 2287484
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_shoulder_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_shoulder_pitch_link.STL",
+      "sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52",
+      "bytes": 176784
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_shoulder_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_shoulder_roll_link.STL",
+      "sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88",
+      "bytes": 400284
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_shoulder_yaw_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_shoulder_yaw_link.STL",
+      "sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e",
+      "bytes": 249184
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_wrist_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_wrist_pitch_link.STL",
+      "sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9",
+      "bytes": 85984
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_wrist_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_wrist_roll_link.STL",
+      "sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c",
+      "bytes": 356184
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_wrist_roll_rubber_hand.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_wrist_roll_rubber_hand.STL",
+      "sha256": "e81030abd023bd9e4a308ef376d814a2c12d684d8a7670c335bbd5cd7809c909",
+      "bytes": 3484884
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_wrist_yaw_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/left_wrist_yaw_link.STL",
+      "sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b",
+      "bytes": 318684
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/logo_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/logo_link.STL",
+      "sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b",
+      "bytes": 243384
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/pelvis.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/pelvis.STL",
+      "sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31",
+      "bytes": 1060884
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/pelvis_contour_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/pelvis_contour_link.STL",
+      "sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420",
+      "bytes": 1805184
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_ankle_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_ankle_pitch_link.STL",
+      "sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9",
+      "bytes": 71184
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_ankle_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_ankle_roll_link.STL",
+      "sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5",
+      "bytes": 653784
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_elbow_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_elbow_link.STL",
+      "sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab",
+      "bytes": 88784
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_hip_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_hip_pitch_link.STL",
+      "sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6",
+      "bytes": 181284
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_hip_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_hip_roll_link.STL",
+      "sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6",
+      "bytes": 192684
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_hip_yaw_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_hip_yaw_link.STL",
+      "sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668",
+      "bytes": 296284
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_knee_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_knee_link.STL",
+      "sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8",
+      "bytes": 852284
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_rubber_hand.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_rubber_hand.STL",
+      "sha256": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67",
+      "bytes": 2192684
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_shoulder_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_shoulder_pitch_link.STL",
+      "sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02",
+      "bytes": 176784
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_shoulder_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_shoulder_roll_link.STL",
+      "sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81",
+      "bytes": 401884
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_shoulder_yaw_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_shoulder_yaw_link.STL",
+      "sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5",
+      "bytes": 249984
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_wrist_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_wrist_pitch_link.STL",
+      "sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477",
+      "bytes": 79584
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_wrist_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_wrist_roll_link.STL",
+      "sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f",
+      "bytes": 356084
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_wrist_roll_rubber_hand.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_wrist_roll_rubber_hand.STL",
+      "sha256": "0729aff1ac4356f9314de13a46906267642e58bc47f0d8a7f17f6590a6242ccf",
+      "bytes": 3481584
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_wrist_yaw_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/right_wrist_yaw_link.STL",
+      "sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6",
+      "bytes": 341484
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/torso_link_23dof_rev_1_0.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/torso_link_23dof_rev_1_0.STL",
+      "sha256": "3cd0d56fde14b73c1623304684805029971c4f84b596f9914e823ca70a107fd2",
+      "bytes": 7825434
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/torso_link_rev_1_0.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/torso_link_rev_1_0.STL",
+      "sha256": "11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723",
+      "bytes": 2570584
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/waist_roll_link_rev_1_0.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/waist_roll_link_rev_1_0.STL",
+      "sha256": "b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97",
+      "bytes": 85884
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/waist_yaw_link_rev_1_0.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/assets/waist_yaw_link_rev_1_0.STL",
+      "sha256": "ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c",
+      "bytes": 619984
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/g1.xml",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/g1.xml",
+      "sha256": "56539bc76eadb05dd439c47de94df52130ea8fa243d08bdddd9cbc32dd4c78a0",
+      "bytes": 21462
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/g1_23dof.xml",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/g1_23dof.xml",
+      "sha256": "21880ce95250d5f41b16c7b11b264b3de935b1fa2a5ca6201828ccfb85159180",
+      "bytes": 17780
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/scene_g1.xml",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/scene_g1.xml",
+      "sha256": "f96a137240a2ed248e115fb6e5253959a54cc23216188ac538456d2ac179b6fd",
+      "bytes": 32907
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/scene_g1_23dof.xml",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/assets/robots/unitree_g1/xmls/scene_g1_23dof.xml",
+      "sha256": "260db1c63edfa4aabc319b3a1d9dd8b03bdad634e63b38b8e182e90c5ff31731",
+      "bytes": 29496
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/tasks/common/mdp/commands.py",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/tasks/common/mdp/commands.py",
+      "sha256": "84c7a7afc42617f0c67c05df8fa08e0faedf181999681fdb40978115d802e686",
+      "bytes": 7693
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/tasks/common/mdp/observations.py",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/tasks/common/mdp/observations.py",
+      "sha256": "8b312bdad3bf3384360a53ddbc28ae68b3dabf6ec692a9ac10dbaa8c7835b350",
+      "bytes": 2742
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/duet/src/tasks/velocity/mdp/observations.py",
+      "source": "study/tactile_navigation_restart/controller_assets/duet/src/tasks/velocity/mdp/observations.py",
+      "sha256": "1207e5bdd8b780fcfdf140ee4dc1d0aa787d4df40e0038ccb6f049748e7355df",
+      "bytes": 1941
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/deploy.onnx",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/deploy.onnx",
+      "sha256": "afe6363c83c8b9ab8b1a2fed598fce7de35ff045eee1a95b336fd6720e3d3d49",
+      "bytes": 1801678
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/__init__.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/envs/__init__.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/envs/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/envs/history_wrapper.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/envs/history_wrapper.py",
+      "sha256": "7c735fa3613c7b05da1a126f7f472c50b60a8da6edc749401683925b50e19b67",
+      "bytes": 1358
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/envs/lcm_agent.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/envs/lcm_agent.py",
+      "sha256": "fca5518741d9da460f7a7b6c13408ec0905f5e1043589f7df9281b758d33f342",
+      "bytes": 5908
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/arm_action_lcmt.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/arm_action_lcmt.py",
+      "sha256": "61b6327f12fda4f109fbd3c5091ed74bb90919666e0153411e27cdc4309b49e9",
+      "bytes": 1812
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/body_control_data_lcmt.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/body_control_data_lcmt.py",
+      "sha256": "0214fd4c42bf0d10b9630947cce98c0c3f2b091116cb49fd99d2ec7f009cc035",
+      "bytes": 2310
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/body_record_lcmt.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/body_record_lcmt.py",
+      "sha256": "1b12975b62763b2be86f7c0223c2a0aeeb43fe147dc91e3b74a3ca43446080f4",
+      "bytes": 1813
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/command_lcmt.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/command_lcmt.py",
+      "sha256": "ab6d4e29e056f438158ca61c230ac6c873ff2727ddf410c8e8231de4d05b26ce",
+      "bytes": 1788
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/hand_action_lcmt.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/hand_action_lcmt.py",
+      "sha256": "5f4d5a7a5afc7604d73556edf7cb0cdca3a1f7ca7a9b7e18c5ee54ccac29f4b2",
+      "bytes": 1823
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/pd_tau_targets_lcmt.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/pd_tau_targets_lcmt.py",
+      "sha256": "1869cc0f28221cb496373461d3ff02f0399ff49b97e64fc4e232ec28d1c632f8",
+      "bytes": 2313
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/rc_command_lcmt.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/rc_command_lcmt.py",
+      "sha256": "18aa78e4fa55c3b396d09ccefde975ad7f4ae8bef0488daa7b2b5c2f94caec4b",
+      "bytes": 3595
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/state_estimator_lcmt.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/lcm_types/state_estimator_lcmt.py",
+      "sha256": "f9b2656c88d82963dcfca937db18e9a91c9bbcef3b1808f3f6fa8b934f6ee0fe",
+      "bytes": 4113
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/scripts/__init__.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/scripts/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/scripts/deploy_policy.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/scripts/deploy_policy.py",
+      "sha256": "8761abfdd4547ce1d201240a858f965a523b3a02ab2404f16127b326df092bac",
+      "bytes": 1540
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/scripts/transfer_upper.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/scripts/transfer_upper.py",
+      "sha256": "a87a15d3ba8c8e6244769ec1ca2dc5254ce4dc632fa17d84cb5bf88ebc061626",
+      "bytes": 2845
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/setup.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/setup.py",
+      "sha256": "0793947e79a5d8972a3253b4e5d8c04f1dcb5b3bf1c29e13ad8ce974fb9928a6",
+      "bytes": 326
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/utils/__init__.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/utils/cheetah_state_estimator.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/utils/cheetah_state_estimator.py",
+      "sha256": "9d2ee9fcedf6ba6b7c0fba9c8cfb59deb6e12567ec1f9d5bc62c1511dac8e8be",
+      "bytes": 7050
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/utils/command_profile.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/utils/command_profile.py",
+      "sha256": "dda66dca3975d6b87d997a3742a8b830714bb9702969236b52cec49355a317e9",
+      "bytes": 1492
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/utils/deployment_runner.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/utils/deployment_runner.py",
+      "sha256": "5fcf4fca4f865660663e2cb1ff7813ffbfeb0cdd121e5f5b18f8762f5337eb22",
+      "bytes": 4976
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/utils/logger.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/utils/logger.py",
+      "sha256": "12caaa45ac4b135567179521797660ea256571560ff1dcc675e5c3724c08fb2d",
+      "bytes": 2144
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/utils/network_config_unitree.py",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/g1_gym_deploy/utils/network_config_unitree.py",
+      "sha256": "92bcd6c2ba74e0a12923d3bca4a211ca1dab352306a123e769b47c51211688e7",
+      "bytes": 1986
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/README.md",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/HomieDeploy/README.md",
+      "sha256": "9d86125337d5ad21c8ab0d23256418baac9d74eb3924e8ea737ea877a17704ec",
+      "bytes": 5977
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/LICENSE",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/LICENSE",
+      "sha256": "4032b2a880711bbffc57d6fc859c51c88841d13281300a5b676c51955bad27fc",
+      "bytes": 13455
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/homie/README.md",
+      "source": "study/tactile_navigation_restart/controller_assets/homie/README.md",
+      "sha256": "b93b510f0bfa3b3d381038860116eabf30c03c55cabee55e9f499349db85224f",
+      "bytes": 7839
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/asset_integrity_audit.json",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/asset_integrity_audit.json",
+      "sha256": "475e0e165a2758a8b79c7db7fdc3c8bde98a2f3c34869de0024948ec32e289a3",
+      "bytes": 13346
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/download_manifest.json",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/download_manifest.json",
+      "sha256": "74f54c3c28c220f2847198dc96bbf96eaf5027cf4255351d1ad8ab8c0d03ed71",
+      "bytes": 22962
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/LICENSE",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/LICENSE",
+      "sha256": "ef61c1b4da85a12292f08814768e7c4ca7aa39cd1ef963fc1b6c129377f930cf",
+      "bytes": 1075
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/README.md",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/README.md",
+      "sha256": "ab24f5b19ec1c9cc2ad5476ed004115905e6a83ab58bd349d106209f68ce916f",
+      "bytes": 4759
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/gamepad_test.py",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/gamepad_test.py",
+      "sha256": "3770fc9c0c833bd9bd6c47c5acd92aee3a91df7ceb2a9bfe93a474f416c28a41",
+      "bytes": 6498
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/forearm.stl",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/forearm.stl",
+      "sha256": "4d060191dc6b704d79446e611be76fbeaa6631785e453f99362ce3465e259d7e",
+      "bytes": 175784
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/head_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/head_link.STL",
+      "sha256": "005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411",
+      "bytes": 932784
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_ankle_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_ankle_pitch_link.STL",
+      "sha256": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d",
+      "bytes": 71184
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_ankle_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_ankle_roll_link.STL",
+      "sha256": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f",
+      "bytes": 653384
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_elbow_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_elbow_link.STL",
+      "sha256": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3",
+      "bytes": 88784
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_hip_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_hip_pitch_link.STL",
+      "sha256": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4",
+      "bytes": 181684
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_hip_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_hip_roll_link.STL",
+      "sha256": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf",
+      "bytes": 192184
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_hip_yaw_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_hip_yaw_link.STL",
+      "sha256": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b",
+      "bytes": 296284
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_knee_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_knee_link.STL",
+      "sha256": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477",
+      "bytes": 854884
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_rubber_hand.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_rubber_hand.STL",
+      "sha256": "cff2221a690fa69303f61fce68f2d155c1517b52efb6ca9262dd56e0bc6e70fe",
+      "bytes": 2287484
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_shoulder_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_shoulder_pitch_link.STL",
+      "sha256": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52",
+      "bytes": 176784
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_shoulder_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_shoulder_roll_link.STL",
+      "sha256": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88",
+      "bytes": 400284
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_shoulder_yaw_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_shoulder_yaw_link.STL",
+      "sha256": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e",
+      "bytes": 249184
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_wrist_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_wrist_pitch_link.STL",
+      "sha256": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9",
+      "bytes": 85984
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_wrist_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_wrist_roll_link.STL",
+      "sha256": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c",
+      "bytes": 356184
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_wrist_yaw_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/left_wrist_yaw_link.STL",
+      "sha256": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b",
+      "bytes": 318684
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/logo_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/logo_link.STL",
+      "sha256": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b",
+      "bytes": 243384
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/pelvis.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/pelvis.STL",
+      "sha256": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31",
+      "bytes": 1060884
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/pelvis_contour_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/pelvis_contour_link.STL",
+      "sha256": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420",
+      "bytes": 1805184
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_ankle_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_ankle_pitch_link.STL",
+      "sha256": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9",
+      "bytes": 71184
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_ankle_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_ankle_roll_link.STL",
+      "sha256": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5",
+      "bytes": 653784
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_elbow_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_elbow_link.STL",
+      "sha256": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab",
+      "bytes": 88784
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_hip_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_hip_pitch_link.STL",
+      "sha256": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6",
+      "bytes": 181284
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_hip_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_hip_roll_link.STL",
+      "sha256": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6",
+      "bytes": 192684
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_hip_yaw_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_hip_yaw_link.STL",
+      "sha256": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668",
+      "bytes": 296284
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_knee_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_knee_link.STL",
+      "sha256": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8",
+      "bytes": 852284
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_rubber_hand.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_rubber_hand.STL",
+      "sha256": "99533b778bca6246144fa511bb9d4e555e075c641f2a0251e04372869cd99d67",
+      "bytes": 2192684
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_shoulder_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_shoulder_pitch_link.STL",
+      "sha256": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02",
+      "bytes": 176784
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_shoulder_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_shoulder_roll_link.STL",
+      "sha256": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81",
+      "bytes": 401884
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_shoulder_yaw_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_shoulder_yaw_link.STL",
+      "sha256": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5",
+      "bytes": 249984
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_wrist_pitch_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_wrist_pitch_link.STL",
+      "sha256": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477",
+      "bytes": 79584
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_wrist_roll_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_wrist_roll_link.STL",
+      "sha256": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f",
+      "bytes": 356084
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_wrist_yaw_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/right_wrist_yaw_link.STL",
+      "sha256": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6",
+      "bytes": 341484
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/torso_link_23dof_rev_1_0.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/torso_link_23dof_rev_1_0.STL",
+      "sha256": "3cd0d56fde14b73c1623304684805029971c4f84b596f9914e823ca70a107fd2",
+      "bytes": 7825434
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/torso_link_rev_1_0.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/torso_link_rev_1_0.STL",
+      "sha256": "11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723",
+      "bytes": 2570584
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/waist_roll_link_rev_1_0.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/waist_roll_link_rev_1_0.STL",
+      "sha256": "b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97",
+      "bytes": 85884
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/waist_support_link.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/waist_support_link.STL",
+      "sha256": "1fae9e1bb609848a1667d32eed8d6083ae443538a306843056a2a660f1b2926a",
+      "bytes": 150484
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/waist_yaw_link_rev_1_0.STL",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/meshes/waist_yaw_link_rev_1_0.STL",
+      "sha256": "ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c",
+      "bytes": 619984
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/policies/policy_crawl.pt",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/policies/policy_crawl.pt",
+      "sha256": "1616790c7a1f56146d8a7ed07c32e414e76a5599a0d420f3811200fd36d9b1c8",
+      "bytes": 299360
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/policies/policy_crawl_start.pt",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/policies/policy_crawl_start.pt",
+      "sha256": "1d13fd62ee71a5bca415984a80547f7ea83c1a20915bc9dd0988c8b4061e20f4",
+      "bytes": 299360
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/policies/policy_shamble.pt",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/policies/policy_shamble.pt",
+      "sha256": "8510150dfa856e4b01ecb50e153cdd769aa5e42ded51873f043d1702001811e1",
+      "bytes": 299360
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/poses/crawl-pose.json",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/poses/crawl-pose.json",
+      "sha256": "b48cad0da4120eb666e4c992573c10a01eb328fff400f146f45b6e4d206a4fcd",
+      "bytes": 1349
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/poses/default-pose.json",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/poses/default-pose.json",
+      "sha256": "3e53ae27a5865cd1d51d9b87d5946666c016ee6ff27b0f2fe724969c566e826e",
+      "bytes": 1076
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/README.md",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/README.md",
+      "sha256": "ab2e517ca897adfae32853b53cc2e0ff8af4d78e1166ae84aa58e71dfe7373ba",
+      "bytes": 2262
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/requirements.txt",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/requirements.txt",
+      "sha256": "18b4fef42f957749eb930e954426256e556328ccfb0a12f65f867a821262c2b4",
+      "bytes": 111
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/run_sim2sim.py",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/run_sim2sim.py",
+      "sha256": "b926dbc23405cbfaf1e450030fb5907feccd535bdda4268164bdfc4c2e5e6e47",
+      "bytes": 57502
+    },
+    {
+      "path": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/scene.xml",
+      "source": "study/tactile_navigation_restart/controller_assets/g1_crawl/sim2sim_mj/scene.xml",
+      "sha256": "5c0de06ada3c912c338105c1d37b132fe7b1dc0f7e68ff99d66627157d0575bc",
+      "bytes": 23053
+    },
+    {
+      "path": "results/videos/W01.mp4",
+      "source": "study/tactile_navigation_whole_body/example_videos/W01/latest_trial.mp4",
+      "sha256": "4389021def14041c66e0db571f49b08b3a4dae34758e4bbe0aac50a7abec2a4c",
+      "bytes": 3542586
+    },
+    {
+      "path": "results/examples/W01/audit.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/audit.json",
+      "sha256": "3f1a58aa4923330c670bd0b0d5244c30ad5215e907fbdecb3ce2eaf071e87aa2",
+      "bytes": 405
+    },
+    {
+      "path": "results/examples/W01/controller.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/controller.json",
+      "sha256": "5c4462319e4aeed047a299aa1492ceeecff7732aeb3158f273f5481ac9d6f359",
+      "bytes": 4391
+    },
+    {
+      "path": "results/examples/W01/evaluator.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/evaluator.jsonl.gz",
+      "sha256": "c8ead7409b111aab05c58552776b428094a78411f8f6a2df906547081e5c0b02",
+      "bytes": 51114
+    },
+    {
+      "path": "results/examples/W01/evaluator_truth.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/evaluator_truth.json",
+      "sha256": "53ca4f01e27d6781c5127e9cfd0609598fe6bc795095f47ac177ecd770899163",
+      "bytes": 7551
+    },
+    {
+      "path": "results/examples/W01/final_belief.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/final_belief.json",
+      "sha256": "4da68afdd0a1c201d7ea14597f77cc7982bf2cec6d3a29c641926a478594b8ae",
+      "bytes": 61303
+    },
+    {
+      "path": "results/examples/W01/learned_local_geometry.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/learned_local_geometry.json",
+      "sha256": "6229d8d6d4dccfaa741019a163a2c1073ac7de0963ddbb0c36038ea7ace374d7",
+      "bytes": 9959
+    },
+    {
+      "path": "results/examples/W01/metrics.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/metrics.json",
+      "sha256": "74a31ae4976478aaaa273643ee46c361ec7de05d5c7b237d49f476fff33818a4",
+      "bytes": 5199
+    },
+    {
+      "path": "results/examples/W01/native_contacts.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/native_contacts.jsonl.gz",
+      "sha256": "a814cb35b1b619be79c641865c24731cbff975b6026f94229bbeaa7baba596b3",
+      "bytes": 505070
+    },
+    {
+      "path": "results/examples/W01/navigation.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/navigation.jsonl.gz",
+      "sha256": "b5281afe64c4cf31409ddfb1564c9eb2f62d4273411084dbef5dd942f330865e",
+      "bytes": 268861
+    },
+    {
+      "path": "results/examples/W01/navigation_events.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/navigation_events.json",
+      "sha256": "cefb5ded215b43aa93c3520b31b89dfdadbb6f96a74e591f8a373c04c203c633",
+      "bytes": 25375
+    },
+    {
+      "path": "results/examples/W01/permitted_inputs.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/permitted_inputs.jsonl.gz",
+      "sha256": "d8d00eb54963cc4a1f87d14c868d269ba277c6c534247278d5c9280ddde23543",
+      "bytes": 1518097
+    },
+    {
+      "path": "results/examples/W01/physical_probe_motion_audit.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/physical_probe_motion_audit.json",
+      "sha256": "cdc1cab404cf0d71075ea8624524094bfb71a7b6c983f16071560b1c7fa7a7b8",
+      "bytes": 3310
+    },
+    {
+      "path": "results/examples/W01/prior_map.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/prior_map.json",
+      "sha256": "8755fbde0459dc851e194b23c65485529fbeac54c5700a921e71dbbe978600b4",
+      "bytes": 2190
+    },
+    {
+      "path": "results/examples/W01/protocol_source_hashes.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/protocol_source_hashes.json",
+      "sha256": "67dfef75b3cf2579dd02b4f0b5c0355afaf9a36892c29035bf75b37950a039fc",
+      "bytes": 1860
+    },
+    {
+      "path": "results/examples/W01/sensor_contract.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/sensor_contract.json",
+      "sha256": "b0ddcb15ac877bc23e4fbdf63871dc55eb86f566ce031201bedca73bc21fc1e2",
+      "bytes": 2198
+    },
+    {
+      "path": "results/examples/W01/sensor_surface_contacts.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/sensor_surface_contacts.jsonl.gz",
+      "sha256": "0306e8c7581dc4126e90bbe840e376ba03c9450b727d0cee7b7ac9b7f1cf5617",
+      "bytes": 775449
+    },
+    {
+      "path": "results/examples/W01/trajectory.npz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W01-V08-S110-whole_body/trajectory.npz",
+      "sha256": "24714f83b9b5c28fb4c6adee2825f2ce0e23e85da7bfe6d9b72fe7c988142ac2",
+      "bytes": 1408479
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_body_surface_heatmap.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_body_surface_heatmap.png",
+      "sha256": "de62be4121227c35353fbacea1c80467f7cf27e67dfaef1a18bfec2b91be23b5",
+      "bytes": 178935
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_ankle.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_ankle.png",
+      "sha256": "0b482a991bd530f21a36e52236681822dd8647eeeb3ce30c10963ada682fa482",
+      "bytes": 129463
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_ankle_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_ankle_floor_stance.png",
+      "sha256": "989467d8a5bd43d3cc92310bfec82d41c767cbb25cac3b0fff67727fb002cd57",
+      "bytes": 131440
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_back.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_back.png",
+      "sha256": "27178fb555726419cb7ad7ce51af293607d23402b4a80ed555aed3f22ad6130f",
+      "bytes": 95227
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_chest.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_chest.png",
+      "sha256": "d838cdb38e9f88f510187efaeba02175bdbfe1f07b79b69a394defb40601c5ff",
+      "bytes": 103532
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_foot.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_foot.png",
+      "sha256": "e70bbe77bf0242d9d3e10f6c9eac021c3c1a23f099b2169d8429693449c70ffa",
+      "bytes": 157024
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_foot_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_foot_floor_stance.png",
+      "sha256": "ebd76faf0b20dc2867dd11c16a8681bac21f5981e0aef8237ee549dea050e14c",
+      "bytes": 159174
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_forearm.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_forearm.png",
+      "sha256": "445d27703464b58bc642a3449bb85d287f22c4244cf90a6968fe2cb02b92b6d4",
+      "bytes": 179186
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_forearm_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_forearm_floor_stance.png",
+      "sha256": "a96951a7cdaa399f01d90481f352d255826543203888ab89f8d6bd527d7019ee",
+      "bytes": 154109
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_hand.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_hand.png",
+      "sha256": "c6135795ceb3a655c19d9c8041abb463e8e68b0efa5e0ec9230be616ed3dcf47",
+      "bytes": 202959
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_hand_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_hand_floor_stance.png",
+      "sha256": "4a88f4235f6c71837d921759d002d11d6e813e98ae6d89ff63d20b9b706e3e92",
+      "bytes": 193488
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_head.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_head.png",
+      "sha256": "7e918c88676d39906cd603fc5be977285e0dd43c41bf742fbbf4ccacd28ece84",
+      "bytes": 127785
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_hip.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_hip.png",
+      "sha256": "f9abdddd4f187e6fe3962077113e5abba1245f08250b92bf272a326e72901440",
+      "bytes": 166160
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_pelvis.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_pelvis.png",
+      "sha256": "009b0910c364275184332f9b376a25ef333b49b48199ee3a6f7be9f6484a6314",
+      "bytes": 105578
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_shin.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_shin.png",
+      "sha256": "f29c8628fa4f8cd9250c1a91f31064c69fe776ef828c346724ca542984e8c2da",
+      "bytes": 137094
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_shoulder.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_shoulder.png",
+      "sha256": "ba6ba40c69b3423223cba28edf1e5219c4030f43936f9b8cba628aac76bb0892",
+      "bytes": 211650
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_thigh.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_thigh.png",
+      "sha256": "a936bf5554ae80e199a8bd2be40bf4148fde2298bf681a887088379032dc30ee",
+      "bytes": 143499
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_torso.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_torso.png",
+      "sha256": "41ea6d8d6172a11bcdcb52cd042237b16ac7c67b71f5df3b9f38b5bfeddc6a79",
+      "bytes": 107065
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_torso_sides.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_torso_sides.png",
+      "sha256": "02fbc6406a2cb0c4f95b701f93dfba3c5557b18fbdeadf99dd26ef63276d7da8",
+      "bytes": 104023
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_upper_arm.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_upper_arm.png",
+      "sha256": "55ec73ff70b5a97c97f6d0ef1ceca76b136aa84afcac88ef05346639b9456ac0",
+      "bytes": 203257
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_wrist.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_wrist.png",
+      "sha256": "0ea16e0cdaf2979cf9137b55ffc8ffa8f640ce2e2d76d0c3f45f1064cdb5de2b",
+      "bytes": 197369
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_part_wrist_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_part_wrist_floor_stance.png",
+      "sha256": "4f4e3e06896e7c21b24e9a39a0b5f69be2b5ffd2e0d03ab6d5aa7223c1d42167",
+      "bytes": 185766
+    },
+    {
+      "path": "results/body_surface_heatmaps/W01/latest_specific_body_parts.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W01/latest_specific_body_parts.png",
+      "sha256": "1fe38b0bc9e561114469a2c1bdbd6f85ae4c200166fd9924ed5a7c19d74bd49b",
+      "bytes": 1005006
+    },
+    {
+      "path": "results/scene_overviews/W01_ten_variants.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W01_ten_variants.png",
+      "sha256": "28e8d9966806110aea8387718d1658ab75a50176395fbabee7c4e7c56bd06d75",
+      "bytes": 510538
+    },
+    {
+      "path": "results/scene_overviews/W01-V01.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W01-V01.png",
+      "sha256": "c78606fae9ebb494d3032f4f851cc1c1e2dcd7f88ec77d261a4b653fa8470472",
+      "bytes": 74023
+    },
+    {
+      "path": "results/scene_overviews/W01-V02.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W01-V02.png",
+      "sha256": "2bcdaf924bfe87aceba6effaca5732dce4bca924c5f954ffdcf5410cabc884b3",
+      "bytes": 82508
+    },
+    {
+      "path": "results/scene_overviews/W01-V03.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W01-V03.png",
+      "sha256": "3b7bf1d582176681b6dc130c2bfb15cf9d7d3f3d46dd32b4c3a6dbcd0016ece7",
+      "bytes": 74011
+    },
+    {
+      "path": "results/scene_overviews/W01-V04.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W01-V04.png",
+      "sha256": "72adcb447e1e0402e140eadb09095b6f81fdc1ed91ca85fa7d955fb67162a11e",
+      "bytes": 81932
+    },
+    {
+      "path": "results/scene_overviews/W01-V05.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W01-V05.png",
+      "sha256": "082c74c4dd294fbb8869b46f34e6416bd8babaaa249a6950be2cd62655d8d995",
+      "bytes": 74387
+    },
+    {
+      "path": "results/scene_overviews/W01-V06.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W01-V06.png",
+      "sha256": "08cafbc6996e7ffb4ee3ff56dae2b8470e7ac4941447c6f170b47fbe89d532f2",
+      "bytes": 81616
+    },
+    {
+      "path": "results/scene_overviews/W01-V07.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W01-V07.png",
+      "sha256": "ef11243a913b2aeb60f7d8aaa136658a7476d2385e016ea582ff32aea90a40ed",
+      "bytes": 73548
+    },
+    {
+      "path": "results/scene_overviews/W01-V08.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W01-V08.png",
+      "sha256": "11893fc05be9bc31c58318185eea235159c6f02bc2c0d63c05a0c0a54ceb5865",
+      "bytes": 80744
+    },
+    {
+      "path": "results/scene_overviews/W01-V09.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W01-V09.png",
+      "sha256": "5da6038b482c14a79300e86713fc25799b7f1014e709e50ada8a44a391b4e110",
+      "bytes": 73647
+    },
+    {
+      "path": "results/scene_overviews/W01-V10.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W01-V10.png",
+      "sha256": "9560f71133403614cd27b464925273dc4c0dcbf227d75a4238ce77debe00b747",
+      "bytes": 80114
+    },
+    {
+      "path": "results/videos/W02.mp4",
+      "source": "study/tactile_navigation_whole_body/example_videos/W02/latest_trial.mp4",
+      "sha256": "61417fa608ad2cdf4f06e43e6eabb4aab2ca03649a45fd4e1ef79b4943ad0284",
+      "bytes": 5566257
+    },
+    {
+      "path": "results/examples/W02/audit.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/audit.json",
+      "sha256": "f239ea1fd07529c30f048efbb3b051d3cc259a4490ee76217e25f1008815a2a3",
+      "bytes": 404
+    },
+    {
+      "path": "results/examples/W02/controller.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/controller.json",
+      "sha256": "5c4462319e4aeed047a299aa1492ceeecff7732aeb3158f273f5481ac9d6f359",
+      "bytes": 4391
+    },
+    {
+      "path": "results/examples/W02/evaluator.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/evaluator.jsonl.gz",
+      "sha256": "3adec4c0a498c8cc7aacc2c15618917c1a6f6a403a689aaae222d771f38c2bf2",
+      "bytes": 85407
+    },
+    {
+      "path": "results/examples/W02/evaluator_truth.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/evaluator_truth.json",
+      "sha256": "d540d238a51bae91488b4220b84507f29a299e2e3695d16a196b65e2959130a1",
+      "bytes": 9408
+    },
+    {
+      "path": "results/examples/W02/final_belief.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/final_belief.json",
+      "sha256": "a72ca2e1550233465ba4b759c04e90dc172a8ae2914e5408b9f138e772aa375b",
+      "bytes": 124887
+    },
+    {
+      "path": "results/examples/W02/learned_local_geometry.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/learned_local_geometry.json",
+      "sha256": "e66f8d8d6250ecb72f87adb0fb9e8f3cfe92363a3aeb54766dae70c071930878",
+      "bytes": 16733
+    },
+    {
+      "path": "results/examples/W02/metrics.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/metrics.json",
+      "sha256": "09e4e7171314b3f06f8a5be1613c3aa66ef0f5e945ffbc98f41d757314f703b0",
+      "bytes": 5218
+    },
+    {
+      "path": "results/examples/W02/native_contacts.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/native_contacts.jsonl.gz",
+      "sha256": "b8aa003f783b1e6d1d9b7356cfa46ecd07166eb4f01942c9a1a3b48106d914ac",
+      "bytes": 806562
+    },
+    {
+      "path": "results/examples/W02/navigation.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/navigation.jsonl.gz",
+      "sha256": "d12a0a735203318242d72ef41f4ee98f8ba6f71336cfe3dafa0193d6ead61cca",
+      "bytes": 457779
+    },
+    {
+      "path": "results/examples/W02/navigation_events.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/navigation_events.json",
+      "sha256": "eefe8b923ea6da40599e2994c3259324633a7962405abe3f2c7754b7f6431293",
+      "bytes": 22351
+    },
+    {
+      "path": "results/examples/W02/permitted_inputs.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/permitted_inputs.jsonl.gz",
+      "sha256": "33aace3b0bff935abf6877b50bcc9a2a189253ce4d89dc62709d0128aa7a3904",
+      "bytes": 2550505
+    },
+    {
+      "path": "results/examples/W02/physical_probe_motion_audit.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/physical_probe_motion_audit.json",
+      "sha256": "aa078c804d7ff1c3f651456c7ec5683e3f36c2ed6a01c2d2c037f23620e06c78",
+      "bytes": 480
+    },
+    {
+      "path": "results/examples/W02/prior_map.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/prior_map.json",
+      "sha256": "1140768cbc7998593cff0175d83a231675a4f0f11e13e3e094f59918a1f54eb6",
+      "bytes": 3331
+    },
+    {
+      "path": "results/examples/W02/protocol_source_hashes.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/protocol_source_hashes.json",
+      "sha256": "67dfef75b3cf2579dd02b4f0b5c0355afaf9a36892c29035bf75b37950a039fc",
+      "bytes": 1860
+    },
+    {
+      "path": "results/examples/W02/sensor_contract.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/sensor_contract.json",
+      "sha256": "b0ddcb15ac877bc23e4fbdf63871dc55eb86f566ce031201bedca73bc21fc1e2",
+      "bytes": 2198
+    },
+    {
+      "path": "results/examples/W02/sensor_surface_contacts.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/sensor_surface_contacts.jsonl.gz",
+      "sha256": "ca26d195c62be69f89bb75ec14d9d21e5329b3f88e55aeb2abe8102545793ea0",
+      "bytes": 1248836
+    },
+    {
+      "path": "results/examples/W02/trajectory.npz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W02-V02-S102-whole_body/trajectory.npz",
+      "sha256": "6bef720d176fdd2ad09a9df64507fffffed0fa76cee68639b9c9aa0fbbc15113",
+      "bytes": 2418638
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_body_surface_heatmap.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_body_surface_heatmap.png",
+      "sha256": "b13d3618279c9c554d817c3bb0c7c870d117c49d67323729bfaf110b17d5004d",
+      "bytes": 178345
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_ankle.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_ankle.png",
+      "sha256": "ac1daee0e0a1e30d9585650fae5d24076dfb20af8a1852695d3377667a2d6676",
+      "bytes": 129843
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_ankle_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_ankle_floor_stance.png",
+      "sha256": "eeb1b2193fb403d1131e88600a1f4ea1e8b9fe4878817a7e2fae60921b8b7dbd",
+      "bytes": 131828
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_back.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_back.png",
+      "sha256": "e6837dae720fbd9506a20c431ca4505edd738e86bd27977364fdbfd19b3e6731",
+      "bytes": 95598
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_chest.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_chest.png",
+      "sha256": "c8908c1bfd9ac09879da771bbfe09290385a8e9a0d6f846129836659e7fd8ff5",
+      "bytes": 102555
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_foot.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_foot.png",
+      "sha256": "12cc486c15784278a2443553f9e332373827ec5c3dd808b157184803be5bea91",
+      "bytes": 150496
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_foot_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_foot_floor_stance.png",
+      "sha256": "3ffcaa81f3d96ae4ce7cea1912e3f300caa70b97f51ffb0a123ef329882b68a3",
+      "bytes": 160272
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_forearm.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_forearm.png",
+      "sha256": "695620a267e7d893253953d23029f5c2567fd9308688e7638ff8de2acb226bf0",
+      "bytes": 169832
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_forearm_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_forearm_floor_stance.png",
+      "sha256": "d19f1a3e93329f4cde949d3156c524aeedc9e943d5be8f8f2befd2f8e903070e",
+      "bytes": 154458
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_hand.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_hand.png",
+      "sha256": "3cc9c13d2f5c5bf0bff62bf5b581d730f3879d6affb091f14e8e6b2564784caa",
+      "bytes": 192156
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_hand_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_hand_floor_stance.png",
+      "sha256": "665b478c5a02c7bb0d3ed8cf5927dcf2195383d61be174c6f8929a1e438eb8a3",
+      "bytes": 193841
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_head.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_head.png",
+      "sha256": "eea1a6f2382f7d1864951cecebcb03e647b2915e875cdee5cbfbd88f3d16483d",
+      "bytes": 116405
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_hip.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_hip.png",
+      "sha256": "8f365280064e1e465552f662cb06114edb5abf4b4449a6ccd4d5ab96da9993fb",
+      "bytes": 166488
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_pelvis.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_pelvis.png",
+      "sha256": "c5012c0c00b44e0d502dd5b6b0eef2d6a393c5fa8775f67e9664937e132d9e46",
+      "bytes": 105001
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_shin.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_shin.png",
+      "sha256": "90d6cb03cd91fdebe49b32744835be628e330395f588597780d53b9bf159953e",
+      "bytes": 146238
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_shoulder.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_shoulder.png",
+      "sha256": "5d35a29cc0cb8f7aeebc164c4723b10f52e1f9ccd45a774ad4f15fb4ce4b93f8",
+      "bytes": 218715
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_thigh.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_thigh.png",
+      "sha256": "94057c8ab148917ebdc87b17b5af25071c471f1bd5c146d22b62c39f61a252c1",
+      "bytes": 157759
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_torso.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_torso.png",
+      "sha256": "578c534e9f987d4aec4e01af61b63330f6161828019a8cc3962a5dd317b4bda1",
+      "bytes": 103410
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_torso_sides.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_torso_sides.png",
+      "sha256": "4f13394d1a80565df4229c12d55ce1e55db801d4b1874e433853b6bda8a1183b",
+      "bytes": 101866
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_upper_arm.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_upper_arm.png",
+      "sha256": "b32b7c157da4b596c7b9fc3ec7460e8c9008c1a32129a9bea1112ad31c6ad2cc",
+      "bytes": 181356
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_wrist.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_wrist.png",
+      "sha256": "b0acb45d3a08db24531834b90d580e9198d1e70744711567906755b7adab08bd",
+      "bytes": 188892
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_part_wrist_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_part_wrist_floor_stance.png",
+      "sha256": "94042d5501e3ad7367ab6a6d41b1c4a2373a3d285fda8b55b0ca8a5d1fa3d075",
+      "bytes": 186154
+    },
+    {
+      "path": "results/body_surface_heatmaps/W02/latest_specific_body_parts.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W02/latest_specific_body_parts.png",
+      "sha256": "cf173f04ed05fe0ba5bf3e8426fa63b6924c74d4a59537e54c36474184fb750a",
+      "bytes": 988662
+    },
+    {
+      "path": "results/scene_overviews/W02_ten_variants.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W02_ten_variants.png",
+      "sha256": "25edd627cda66b42cdea1c9285e545b40adce9670ef83b8930b2e0df10a705f2",
+      "bytes": 528221
+    },
+    {
+      "path": "results/scene_overviews/W02-V01.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W02-V01.png",
+      "sha256": "8e7816e40d3c756e0ba51bfc3b8a153dddd97d9499aec6648e80c2e3ba09a5f4",
+      "bytes": 78552
+    },
+    {
+      "path": "results/scene_overviews/W02-V02.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W02-V02.png",
+      "sha256": "b8d6fd7d2ce2521befde890086990c4afa96745133da2009568562be81608e6e",
+      "bytes": 78332
+    },
+    {
+      "path": "results/scene_overviews/W02-V03.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W02-V03.png",
+      "sha256": "a708c187bf2cb41992c93862b5a32912812ccacd6efc206937716477e8bb4d5a",
+      "bytes": 78767
+    },
+    {
+      "path": "results/scene_overviews/W02-V04.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W02-V04.png",
+      "sha256": "9e9c717aa13d21e90086717ab9847e8e73e672d0400af6657703d363c084f10a",
+      "bytes": 78795
+    },
+    {
+      "path": "results/scene_overviews/W02-V05.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W02-V05.png",
+      "sha256": "4bdcd2bcf034a1587c78c6d09bfe62d14d67088191e1a11ce0e21746a241134c",
+      "bytes": 78680
+    },
+    {
+      "path": "results/scene_overviews/W02-V06.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W02-V06.png",
+      "sha256": "33dd1ae4c91af6865b69d3cb47a9b5c0b8095f15dcdde62adecc59f96987a558",
+      "bytes": 78666
+    },
+    {
+      "path": "results/scene_overviews/W02-V07.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W02-V07.png",
+      "sha256": "48c8f53d3f5bf9becd89940776e2ac2d4396f32407fd55187a265ef92321228d",
+      "bytes": 78396
+    },
+    {
+      "path": "results/scene_overviews/W02-V08.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W02-V08.png",
+      "sha256": "1f4ff2730819729796f69d859168d7ad8030d30eac2624df2e232bca4cf267c9",
+      "bytes": 78862
+    },
+    {
+      "path": "results/scene_overviews/W02-V09.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W02-V09.png",
+      "sha256": "b46295e5af508eee274f82d094eac3428aff051579e55a9e15fdb9de7e67bf3e",
+      "bytes": 78787
+    },
+    {
+      "path": "results/scene_overviews/W02-V10.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W02-V10.png",
+      "sha256": "9efc54c575f26e1fd8be9d78d37c39036a5b0c3ebbc45fb0ec4e91377798c1ef",
+      "bytes": 78380
+    },
+    {
+      "path": "results/videos/W04.mp4",
+      "source": "study/tactile_navigation_whole_body/example_videos/W04/latest_trial.mp4",
+      "sha256": "1226e970f83554eef94057eba13a63bf795d44bb606cbf8b894abaf97a0bb6ed",
+      "bytes": 5469865
+    },
+    {
+      "path": "results/examples/W04/audit.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/audit.json",
+      "sha256": "54d6d0290810678202290bee7e4a69395974aaa338ca28a9480491488316f0f7",
+      "bytes": 404
+    },
+    {
+      "path": "results/examples/W04/controller.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/controller.json",
+      "sha256": "5c4462319e4aeed047a299aa1492ceeecff7732aeb3158f273f5481ac9d6f359",
+      "bytes": 4391
+    },
+    {
+      "path": "results/examples/W04/evaluator.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/evaluator.jsonl.gz",
+      "sha256": "2685ab0f7529859762b2bf98e8e5a945cbdcfe6c9a3d77079e98df3f235751c9",
+      "bytes": 80948
+    },
+    {
+      "path": "results/examples/W04/evaluator_truth.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/evaluator_truth.json",
+      "sha256": "c0efbd8b21dd332c1d95286d11b23452dd6195678ff051e4fdb900b35070be39",
+      "bytes": 9111
+    },
+    {
+      "path": "results/examples/W04/final_belief.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/final_belief.json",
+      "sha256": "a0565c43f739dfbc061e8ba89d38be0c94cea34247d565dff0099c2080b664ef",
+      "bytes": 51042
+    },
+    {
+      "path": "results/examples/W04/learned_local_geometry.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/learned_local_geometry.json",
+      "sha256": "ec12a459d720a37601eb7531fc8a64ce2850be1d3015d8e0a80d583b4a7fd21d",
+      "bytes": 10485
+    },
+    {
+      "path": "results/examples/W04/metrics.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/metrics.json",
+      "sha256": "6d9ee9ea1d95ae4963155cdd4ed8459c9e17d64601dfe0bc1f4a4cde94da19fa",
+      "bytes": 5228
+    },
+    {
+      "path": "results/examples/W04/native_contacts.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/native_contacts.jsonl.gz",
+      "sha256": "edabe7ff6345f10403deb3368fefbcea408881fae8b8d7e208ea2090d00e75d3",
+      "bytes": 762991
+    },
+    {
+      "path": "results/examples/W04/navigation.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/navigation.jsonl.gz",
+      "sha256": "4213f6c839b4c47397a889ca2d1dff84edc65855016f4f192422fb6e49dfd887",
+      "bytes": 421294
+    },
+    {
+      "path": "results/examples/W04/navigation_events.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/navigation_events.json",
+      "sha256": "2b0edbecec9eaedcad14e4b41147529fd4a9676df58a6fbe9418edf350f9776a",
+      "bytes": 12744
+    },
+    {
+      "path": "results/examples/W04/permitted_inputs.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/permitted_inputs.jsonl.gz",
+      "sha256": "325fd3ef585d255011e4b941235c388a8faa8c41cc144d1516c92898baa63567",
+      "bytes": 2394345
+    },
+    {
+      "path": "results/examples/W04/physical_probe_motion_audit.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/physical_probe_motion_audit.json",
+      "sha256": "7282d17a09ca8144edd7c6bad963a828ba507d0db94495621dd475397bf38749",
+      "bytes": 480
+    },
+    {
+      "path": "results/examples/W04/prior_map.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/prior_map.json",
+      "sha256": "b660a2091c80daf207aac5e3f004c0d6c540cd0d568ac8b5ef31b49c48aed6a7",
+      "bytes": 3471
+    },
+    {
+      "path": "results/examples/W04/protocol_source_hashes.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/protocol_source_hashes.json",
+      "sha256": "67dfef75b3cf2579dd02b4f0b5c0355afaf9a36892c29035bf75b37950a039fc",
+      "bytes": 1860
+    },
+    {
+      "path": "results/examples/W04/sensor_contract.json",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/sensor_contract.json",
+      "sha256": "b0ddcb15ac877bc23e4fbdf63871dc55eb86f566ce031201bedca73bc21fc1e2",
+      "bytes": 2198
+    },
+    {
+      "path": "results/examples/W04/sensor_surface_contacts.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/sensor_surface_contacts.jsonl.gz",
+      "sha256": "83b73b3060c9f47ead5a070646a63875f41b8f6455e23e2dd3be55ef9b975d78",
+      "bytes": 1181764
+    },
+    {
+      "path": "results/examples/W04/trajectory.npz",
+      "source": "study/tactile_navigation_whole_body/runs/walking_whole_body_nominal_v01/W04-V01-S103-whole_body/trajectory.npz",
+      "sha256": "0a7b0b06df114079a189557f7fbe6b10700a34d515c1084f6966d1436d816fa2",
+      "bytes": 2257305
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_body_surface_heatmap.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_body_surface_heatmap.png",
+      "sha256": "7fc4db9460d31e05aa9f9ca05da7774c6b3620b2d37d6655021035049508bebb",
+      "bytes": 177379
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_ankle.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_ankle.png",
+      "sha256": "231b29422370e4278d636d497c3c85b26d9fa0f061f78124e3e242ce3e8c042f",
+      "bytes": 129200
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_ankle_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_ankle_floor_stance.png",
+      "sha256": "33e97f4a6d5b2b0b395fd035022bbae3b010ac316e8d8bc2ec08ae172064406a",
+      "bytes": 131168
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_back.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_back.png",
+      "sha256": "b60c1fd25e074542ed48d6b110b1b5ad8457ed275798631b250a76cf8864362a",
+      "bytes": 94985
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_chest.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_chest.png",
+      "sha256": "3904c2dc5ba1acb961a54fe9d5e549620e12ac80d63fac1290de0de62df66da9",
+      "bytes": 104035
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_foot.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_foot.png",
+      "sha256": "95f150331dc7edb10b03fbc45592f0b010e5b29e8c0a379a1669dc163bf15748",
+      "bytes": 152830
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_foot_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_foot_floor_stance.png",
+      "sha256": "23bae1930d186235e497974722b9314098d545b902ead30251dccd09f84638e9",
+      "bytes": 158723
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_forearm.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_forearm.png",
+      "sha256": "ff3426dde24314e6e4443c95291ccf3e9c8e4594dd7357974e66463badc5a86a",
+      "bytes": 162783
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_forearm_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_forearm_floor_stance.png",
+      "sha256": "a30490b8fda227f14ca6859a73bb083a9242a77c56eaca516dbba8ce0fe5e1e8",
+      "bytes": 153843
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_hand.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_hand.png",
+      "sha256": "dc7b38bc8011c3971be8e294aa4b6071b0559d096957c618875971537174c8ec",
+      "bytes": 195022
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_hand_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_hand_floor_stance.png",
+      "sha256": "663409036191a480c43d463f0a8113a2194ec662a22ce5db4712c876d0952467",
+      "bytes": 193223
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_head.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_head.png",
+      "sha256": "2d53d0535bfe60a073431907eaef9636872400be8828a0641e0d730bbea64432",
+      "bytes": 115527
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_hip.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_hip.png",
+      "sha256": "1bd3e9696a6f5ef3b77102eaa684a253325764123bd732e7dc8520b7ace89f25",
+      "bytes": 167351
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_pelvis.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_pelvis.png",
+      "sha256": "89a7e728b73c94c661e631fca4fc5871c12aeed0d0681da45194d74b7a476e95",
+      "bytes": 104426
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_shin.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_shin.png",
+      "sha256": "d396e1b36a8c1dd2825c2869e31e8fe02a3d2a90db60e3f0ba534f1d5ada2507",
+      "bytes": 143435
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_shoulder.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_shoulder.png",
+      "sha256": "193ec8ba51ab6de3e90590233cad9f13e43abf5b89d8647072c3d1527b6492bb",
+      "bytes": 208365
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_thigh.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_thigh.png",
+      "sha256": "2eaa46bb096b85099ebd03f1400db16a82d52232de09b030f5f5ae5ca8e19ae8",
+      "bytes": 166229
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_torso.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_torso.png",
+      "sha256": "87af90446d6f21b4c02922f9cdd1b5de99eb631e9c477f63ca5c839972d745fb",
+      "bytes": 103082
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_torso_sides.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_torso_sides.png",
+      "sha256": "87617aeb86aed31499bd95dc1ed3eb06dc1b719f620ba842294547596c94a9fa",
+      "bytes": 96334
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_upper_arm.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_upper_arm.png",
+      "sha256": "22b5025fca47fe3fea7eb83690edee39b327d52f13193fd404f6c8111e7cea8a",
+      "bytes": 175515
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_wrist.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_wrist.png",
+      "sha256": "048ba4abe2eda5ef3eaf42c1b7fd9ad87b54841238bbc8e72df5a27e856f6ed1",
+      "bytes": 192043
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_part_wrist_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_part_wrist_floor_stance.png",
+      "sha256": "614b373f434d76ddaf02e5fb9dbad7e541829253d2200e158905d3058ddc4bda",
+      "bytes": 185532
+    },
+    {
+      "path": "results/body_surface_heatmaps/W04/latest_specific_body_parts.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/W04/latest_specific_body_parts.png",
+      "sha256": "011493a24699db1c7f73678de66c1ea73d049b2254efec4ad229efc9b1bc3200",
+      "bytes": 969120
+    },
+    {
+      "path": "results/scene_overviews/W04_ten_variants.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W04_ten_variants.png",
+      "sha256": "37d9473de8dd1730d4b95e870ba1aba464a33dc6d0e889c636dbabb62dde5b96",
+      "bytes": 493518
+    },
+    {
+      "path": "results/scene_overviews/W04-V01.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W04-V01.png",
+      "sha256": "c7e9d505c9c56cd92b461a2392139c58ff5c29fc10c93b2c37928012ed38a65e",
+      "bytes": 75363
+    },
+    {
+      "path": "results/scene_overviews/W04-V02.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W04-V02.png",
+      "sha256": "1efe4a96090a06685ed849717a9046676b3027c6ece34be9cd676a448bd6d46d",
+      "bytes": 78947
+    },
+    {
+      "path": "results/scene_overviews/W04-V03.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W04-V03.png",
+      "sha256": "cc2452636da84bfe0e9aefa198ac8485a9006478ca3bb309fa1ac9c8f457d0f1",
+      "bytes": 75525
+    },
+    {
+      "path": "results/scene_overviews/W04-V04.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W04-V04.png",
+      "sha256": "1b7eddacd41bdfa62af2e068cf357be1ae8653d6f5ebb81858b921a6b6378ebb",
+      "bytes": 78083
+    },
+    {
+      "path": "results/scene_overviews/W04-V05.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W04-V05.png",
+      "sha256": "5b55f4d9e76dc6108610875c500853b1a288cd8cc1613d9c81f7dd84d1f6c0a2",
+      "bytes": 75481
+    },
+    {
+      "path": "results/scene_overviews/W04-V06.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W04-V06.png",
+      "sha256": "f7d59e8bca6a6e200a4fec74971eff99120d9ff687426b0d8d963dec661ad405",
+      "bytes": 79725
+    },
+    {
+      "path": "results/scene_overviews/W04-V07.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W04-V07.png",
+      "sha256": "e9d94de19a075ebced747559d4938ca8d56acfb3c6ddf89f197b623388a1766f",
+      "bytes": 76087
+    },
+    {
+      "path": "results/scene_overviews/W04-V08.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W04-V08.png",
+      "sha256": "d86b20dc33395231deae505b0d174efb67b3d53eac6a57cf2df94cc147a30120",
+      "bytes": 79137
+    },
+    {
+      "path": "results/scene_overviews/W04-V09.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W04-V09.png",
+      "sha256": "12957eb5f03abb94d5f6a52908080145bc5b8860ccefb4b1ed4f36c746c4b4c2",
+      "bytes": 76491
+    },
+    {
+      "path": "results/scene_overviews/W04-V10.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/W04-V10.png",
+      "sha256": "93f721e921a5afe7a8d36106de33d476d1252d936296c372a9d676eeb503aa63",
+      "bytes": 78394
+    },
+    {
+      "path": "results/videos/C01.mp4",
+      "source": "study/tactile_navigation_whole_body/example_videos/C01/latest_trial.mp4",
+      "sha256": "da62b44dfea4c971c1a3a22778bfe955df20cc7c51b63669a89004d6408d28e5",
+      "bytes": 2897594
+    },
+    {
+      "path": "results/examples/C01/audit.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/audit.json",
+      "sha256": "d77dffac63d0fdba0251f524a30352712e687f972c17a4ed486e24b4def33b12",
+      "bytes": 404
+    },
+    {
+      "path": "results/examples/C01/controller.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/controller.json",
+      "sha256": "847eaefb496beb5fd1370c023ecb24fe28c2a8e904305ceab5b4642732edccad",
+      "bytes": 3174
+    },
+    {
+      "path": "results/examples/C01/evaluator.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/evaluator.jsonl.gz",
+      "sha256": "fd2ff1f2541dfb9250414857ff47ce21057f20506ffa8ad74c10e266495da5eb",
+      "bytes": 54923
+    },
+    {
+      "path": "results/examples/C01/evaluator_truth.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/evaluator_truth.json",
+      "sha256": "0dd6e1eedb341db99adb57279c2c5601db82922ba1b7d1cbe843907749d94a41",
+      "bytes": 11551
+    },
+    {
+      "path": "results/examples/C01/executed_scope.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/executed_scope.json",
+      "sha256": "9ed27dc94b0182081b032096b1f4bb4394f0783ad94669f6d3afb6e7422429c5",
+      "bytes": 372
+    },
+    {
+      "path": "results/examples/C01/final_belief.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/final_belief.json",
+      "sha256": "dc19e0cf140745a5ded54a9bbdd0e462727dafee8ae9bf0df9da5aa5e260178f",
+      "bytes": 527
+    },
+    {
+      "path": "results/examples/C01/metrics.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/metrics.json",
+      "sha256": "543090ee577763c65c4d3cb714d5e6aa24a5ab8d4e0825e483de9202c4ee5071",
+      "bytes": 5779
+    },
+    {
+      "path": "results/examples/C01/native_contacts.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/native_contacts.jsonl.gz",
+      "sha256": "752a6a0878146f13e0f80ef78ecf6cda8f8725a702250a28a3fc8a66dcdb560f",
+      "bytes": 648833
+    },
+    {
+      "path": "results/examples/C01/navigation.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/navigation.jsonl.gz",
+      "sha256": "01787cd78479c23511fd7c36de0081cfa35812ba26329efe69d6e43ba3acaa1f",
+      "bytes": 136813
+    },
+    {
+      "path": "results/examples/C01/navigation_events.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/navigation_events.json",
+      "sha256": "e961e97eb9b00572909dceea8fe9ae79df3620f920db14e1db9302eee940b6af",
+      "bytes": 12415
+    },
+    {
+      "path": "results/examples/C01/observed_local_map.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/observed_local_map.json",
+      "sha256": "f8eeaa57c85b2df8e7ce3c42ed282a897a8ad8a2961c38631540ab723571328f",
+      "bytes": 12639
+    },
+    {
+      "path": "results/examples/C01/permitted_inputs.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/permitted_inputs.jsonl.gz",
+      "sha256": "51304d8ebf2dba2f9ddd8b4527b1411ec5ec91ce455142608aa2d1373f1de62d",
+      "bytes": 1996935
+    },
+    {
+      "path": "results/examples/C01/prior_map.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/prior_map.json",
+      "sha256": "d9062f0684f2c9ace55984ad289fd95343e8de4ce5f3d79d1f3638e0f08e8bc7",
+      "bytes": 2572
+    },
+    {
+      "path": "results/examples/C01/sensor_contract.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/sensor_contract.json",
+      "sha256": "ebbcd119fab5447f031915db40efe71f891c35a143e0d8c9a8b6b99718928deb",
+      "bytes": 1494
+    },
+    {
+      "path": "results/examples/C01/sensor_surface_contacts.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/sensor_surface_contacts.jsonl.gz",
+      "sha256": "4ee93170ce1f7f982aae9e2d6acf7c761aa068177e83a90a643f7d81513aac0e",
+      "bytes": 1184403
+    },
+    {
+      "path": "results/examples/C01/trajectory.npz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C01-V01-S102-whole_body/trajectory.npz",
+      "sha256": "8db6a41d29ee22cb6ae5f13757bee536add7993205da2d27a10bd36727905c97",
+      "bytes": 1673863
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_body_surface_heatmap.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_body_surface_heatmap.png",
+      "sha256": "63f9d6fcb0169d68bda70b38e22b3ccecb707ef2802e483336f298f09d641673",
+      "bytes": 204534
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_ankle.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_ankle.png",
+      "sha256": "e7cc798ee246805621bea2756f25ea1df42668c30284cb6c7aac6101d79684ba",
+      "bytes": 128942
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_ankle_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_ankle_floor_stance.png",
+      "sha256": "1b0e623662a3d4f67723c5ba6687d9ac5ab2d60acfca71b0dcb9adc9399c93d3",
+      "bytes": 130924
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_back.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_back.png",
+      "sha256": "29e78e57353c12d3234f8b161689a35d371f3ec79258cc040cf10fdb8b09aeb9",
+      "bytes": 97553
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_chest.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_chest.png",
+      "sha256": "436cd19fe1a3fe26e8650f39cdb63f889a0abed8e1f5c04a9a4f4b58448fd76e",
+      "bytes": 107617
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_foot.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_foot.png",
+      "sha256": "5b197b49836be4db52b9718dc9451add8c13172e75dfe443f3971fa66a14676b",
+      "bytes": 182475
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_foot_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_foot_floor_stance.png",
+      "sha256": "b866760e1ff4b50960e939acc6263197e9175983788ca5e158e3bc30c1b09f06",
+      "bytes": 159163
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_forearm.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_forearm.png",
+      "sha256": "185bdf0b9d3b375a58de1282c48f59f71be0834d0aa3a295ef77084602f340a5",
+      "bytes": 190945
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_forearm_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_forearm_floor_stance.png",
+      "sha256": "98f186793cd6821f028acb547eaab0c41ee358ebe5bbb90d284ecd757442e0de",
+      "bytes": 153619
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_hand.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_hand.png",
+      "sha256": "a3463f95e4ba7d81a253e2e82ed6c3c833e7c100a870a2e9386d3f49d3e011d8",
+      "bytes": 233483
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_hand_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_hand_floor_stance.png",
+      "sha256": "1c210ea8a29ec4ade2a2aab25a038b328e56284b95c8021ebde882cf452e59b7",
+      "bytes": 220704
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_head.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_head.png",
+      "sha256": "53afddbce85d6ca2df6a6dde4c355624b0f23d827de4f5c9d2670a5b6e7f3eec",
+      "bytes": 150648
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_hip.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_hip.png",
+      "sha256": "6383b3ea1dd1eebf5c1a61f960cce8c3e9c2b102e5e7d4158f22eaec84ef9256",
+      "bytes": 190207
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_pelvis.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_pelvis.png",
+      "sha256": "3d615ea112f0a8b89feec55add3941a27592963fdd741da3761425aa2a80a798",
+      "bytes": 117954
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_shin.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_shin.png",
+      "sha256": "3d3bf6b635f88e02eec1d6e2f72ad850984f35d020cef6e168d1e6c9bd9a67fa",
+      "bytes": 148745
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_shoulder.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_shoulder.png",
+      "sha256": "7acdbf9cca9278cd57458b7536caea69e21c4ec2ee8f76b0197345193ddd5053",
+      "bytes": 210598
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_thigh.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_thigh.png",
+      "sha256": "c5b10469282cab9c21d34cba7bc8e85ce58043772bae8f936dacb475169cbb13",
+      "bytes": 186075
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_torso.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_torso.png",
+      "sha256": "28970382d5f3b566381b7315eec21a5286107b21d3c0b302509f8de53dbdbf20",
+      "bytes": 109285
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_torso_sides.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_torso_sides.png",
+      "sha256": "7403ea051b1575009826abe25b7d47a675b25672923e2eb9a9cd8afd2a9b999e",
+      "bytes": 96070
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_upper_arm.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_upper_arm.png",
+      "sha256": "146f8603f5a7f2dcceaeabb991d58e9e4a33d2f5a703343cd6ed29a816726369",
+      "bytes": 207016
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_wrist.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_wrist.png",
+      "sha256": "ac6492c876db7988973a8d52e237d67fbf1e1a94880feb2c45bf4f82c7828e00",
+      "bytes": 222419
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_part_wrist_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_part_wrist_floor_stance.png",
+      "sha256": "58e635035a95d92859025baa0590d3e85c11080ed036956f38a4f2380f707aab",
+      "bytes": 210767
+    },
+    {
+      "path": "results/body_surface_heatmaps/C01/latest_specific_body_parts.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C01/latest_specific_body_parts.png",
+      "sha256": "478172819ca077071bd00ea1acf7a651d63aeea1896ef19eaeb8412913596d87",
+      "bytes": 1028503
+    },
+    {
+      "path": "results/scene_overviews/C01_ten_variants.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C01_ten_variants.png",
+      "sha256": "4e2232eaa34536124449ae7cd3d59865d7e6cb6b91b450c104e36b20020801ad",
+      "bytes": 554939
+    },
+    {
+      "path": "results/scene_overviews/C01-V01.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C01-V01.png",
+      "sha256": "0ffda3959c224e104a2cf92cd86f0ce9e0e17429aba434d0bfb506ec69c61a6d",
+      "bytes": 86389
+    },
+    {
+      "path": "results/scene_overviews/C01-V02.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C01-V02.png",
+      "sha256": "eeca0c59558430767aa10099553c6e43cda77a68c3337d2e832587c755954cd1",
+      "bytes": 86544
+    },
+    {
+      "path": "results/scene_overviews/C01-V03.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C01-V03.png",
+      "sha256": "4abb24d9e515392908e613294e11c20ddf0b12202e2aa4bd0a6faaf8c758769a",
+      "bytes": 86896
+    },
+    {
+      "path": "results/scene_overviews/C01-V04.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C01-V04.png",
+      "sha256": "b0d97152da0b82051f33fc978103ed5824cf5b65f7b13992d4b6b0a0206b7895",
+      "bytes": 86187
+    },
+    {
+      "path": "results/scene_overviews/C01-V05.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C01-V05.png",
+      "sha256": "f2554971e030e64056201acfe20ae7fbe8bdc5cb4e10332e3adf39988f4aa31b",
+      "bytes": 87063
+    },
+    {
+      "path": "results/scene_overviews/C01-V06.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C01-V06.png",
+      "sha256": "c660a8bc7269ef21bbbfdd752c76462306353697d49a777d1cebaa036add063f",
+      "bytes": 86138
+    },
+    {
+      "path": "results/scene_overviews/C01-V07.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C01-V07.png",
+      "sha256": "22120fa627adc2ff3eb88ffdac54a769593fe867d321a7a87ea33d1b33b70dd6",
+      "bytes": 86353
+    },
+    {
+      "path": "results/scene_overviews/C01-V08.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C01-V08.png",
+      "sha256": "4df60875b4e4b57334ed61596385a7f1bbf8ad75e5b2fd42a3b0d9335fd364aa",
+      "bytes": 86022
+    },
+    {
+      "path": "results/scene_overviews/C01-V09.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C01-V09.png",
+      "sha256": "7270d59aff2196a43c6e425e788db970fc277406ac5213ddf96903317b3a95bf",
+      "bytes": 87019
+    },
+    {
+      "path": "results/scene_overviews/C01-V10.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C01-V10.png",
+      "sha256": "5b2e66db628fdd10d59a515dafeb3fd443526ff314620d98c68f7da0be3a6ccb",
+      "bytes": 85519
+    },
+    {
+      "path": "results/videos/C02.mp4",
+      "source": "study/tactile_navigation_whole_body/example_videos/C02/latest_trial.mp4",
+      "sha256": "130a02f4d1892516ebcb309aaca4ad8e5ed29c9d6974f840518cfd8c4d5c8715",
+      "bytes": 1670999
+    },
+    {
+      "path": "results/examples/C02/audit.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/audit.json",
+      "sha256": "97805b43157cf05dcbb965e7d53ee9ce8b69973e4e70fb78b20415dc75bbc4fe",
+      "bytes": 403
+    },
+    {
+      "path": "results/examples/C02/controller.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/controller.json",
+      "sha256": "85ba61284cf8cf1d2720fd53da9138560d2adae3ba0638a2bf213a8b14e9a33e",
+      "bytes": 2727
+    },
+    {
+      "path": "results/examples/C02/evaluator.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/evaluator.jsonl.gz",
+      "sha256": "7e063eb784f4569983f2605eeea699584633a44115278e4a3d1271b1ac1fdd82",
+      "bytes": 25447
+    },
+    {
+      "path": "results/examples/C02/evaluator_truth.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/evaluator_truth.json",
+      "sha256": "808849230cc676ec44e893e6e146e485f7ac85887908fe84e784672cebdcc263",
+      "bytes": 8235
+    },
+    {
+      "path": "results/examples/C02/executed_scope.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/executed_scope.json",
+      "sha256": "04dbb10a692fa3e1b259c75edfcf0de705106664c5dffc15b38c2ccd79bbd3e7",
+      "bytes": 361
+    },
+    {
+      "path": "results/examples/C02/final_belief.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/final_belief.json",
+      "sha256": "e9ee4660362c9918b31481959ccc46d5f7a086b74bb7b9e0a882d1b8315ee9f1",
+      "bytes": 529
+    },
+    {
+      "path": "results/examples/C02/metrics.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/metrics.json",
+      "sha256": "ab7d554b67cfff8ab1c0b0366472f4f7491e873c5bb8ac99ce2710f276970841",
+      "bytes": 6107
+    },
+    {
+      "path": "results/examples/C02/native_contacts.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/native_contacts.jsonl.gz",
+      "sha256": "ed99bb61ce8b35e9cbfd5c14e183fc8ca5e675fa96f24d7eb9727ccbd0936348",
+      "bytes": 232639
+    },
+    {
+      "path": "results/examples/C02/navigation.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/navigation.jsonl.gz",
+      "sha256": "8057194d560d222c2fec335e83850799334b1266b94cbf09930807580aa07111",
+      "bytes": 69669
+    },
+    {
+      "path": "results/examples/C02/navigation_events.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/navigation_events.json",
+      "sha256": "a2bfaf27f067bcd96752b73655da83f020cd2fcb931ac07e0527ea91bb28518d",
+      "bytes": 783
+    },
+    {
+      "path": "results/examples/C02/observed_local_map.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/observed_local_map.json",
+      "sha256": "7ec4c3002723f687f3e6d3617356c44bd5d1b1910664c4095fd68b19ef3fd97a",
+      "bytes": 745
+    },
+    {
+      "path": "results/examples/C02/permitted_inputs.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/permitted_inputs.jsonl.gz",
+      "sha256": "ef686cf8de333820ce0784ac76b6629925da763aadb53d8cc3d2bd609e24b061",
+      "bytes": 779186
+    },
+    {
+      "path": "results/examples/C02/prior_map.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/prior_map.json",
+      "sha256": "f89032370b1ee861a4676ccfa1344f5201541fd266b3682c8db31be2fb601c30",
+      "bytes": 2350
+    },
+    {
+      "path": "results/examples/C02/sensor_contract.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/sensor_contract.json",
+      "sha256": "ebbcd119fab5447f031915db40efe71f891c35a143e0d8c9a8b6b99718928deb",
+      "bytes": 1494
+    },
+    {
+      "path": "results/examples/C02/sensor_surface_contacts.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/sensor_surface_contacts.jsonl.gz",
+      "sha256": "80d5a5e84959b1cf53c9cf656dbf799d08bcf0fc117a5ef9e959765b824dc3e4",
+      "bytes": 395643
+    },
+    {
+      "path": "results/examples/C02/trajectory.npz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C02-V03-S107-whole_body/trajectory.npz",
+      "sha256": "1faa1b5bbcabc2ddcca6aa4c151079258a705bf8a8eaf1a5738562f4e1862e49",
+      "bytes": 860335
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_body_surface_heatmap.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_body_surface_heatmap.png",
+      "sha256": "67d5d8d2edf1fb043e7586f70b75749d80bfd6c66c28b252e7c9bac2737bf015",
+      "bytes": 192252
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_ankle.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_ankle.png",
+      "sha256": "17be8ff98c254147d6977a8548c1e08f25e9400737e219c45813181b44f8b927",
+      "bytes": 129160
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_ankle_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_ankle_floor_stance.png",
+      "sha256": "429badde0f244793409f179061be7d2cf5b1adb7cf228bd9bb301cd3edb9d76f",
+      "bytes": 131155
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_back.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_back.png",
+      "sha256": "d41721593312098e94deb498ebd844e438fe3e0a3f4057e93c376c04e085431e",
+      "bytes": 94943
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_chest.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_chest.png",
+      "sha256": "7beaee17e06b33dc75e19913dd98edfc165f969af6b171d46ff5f39a07fdfe93",
+      "bytes": 96102
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_foot.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_foot.png",
+      "sha256": "74b12dc6f5c1a9e865786731007e1fbf67ff104b7704e3b0b6912739fd8abc44",
+      "bytes": 153364
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_foot_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_foot_floor_stance.png",
+      "sha256": "ed4d5057f1a0f6ecfeaa8758907d9d11bc78f2b5c2aa316a0d762555d02d0a84",
+      "bytes": 159971
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_forearm.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_forearm.png",
+      "sha256": "ecda3a83ad89e49ba8391bc4cbed949c382ad7555b5fbf515ba4c5cf0750aade",
+      "bytes": 156925
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_forearm_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_forearm_floor_stance.png",
+      "sha256": "11e6ddae480145521d09570f87a352b03efb248cf9e55f813f1196263f5b049b",
+      "bytes": 153826
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_hand.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_hand.png",
+      "sha256": "04b919fb5c5fc47e7b3fbccb53b21582d3540c1f720b41936b760a1d568c3f1f",
+      "bytes": 208503
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_hand_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_hand_floor_stance.png",
+      "sha256": "6b0025ee41e5a2ebcc42d60ee275448d687e6d3d45cde051a03e875c7443b875",
+      "bytes": 193175
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_head.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_head.png",
+      "sha256": "188fc744cc3fe3c5023827e9c9107d364714e0a541b40272a3d4215934ade178",
+      "bytes": 121446
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_hip.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_hip.png",
+      "sha256": "1cb4646d462da13260bca82c5c2b5d73fb7baacaddf3cde85233bd3378a05854",
+      "bytes": 162660
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_pelvis.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_pelvis.png",
+      "sha256": "dae1a8afa149d99392b822d48e4c2ea653b6128dd40c25fc98eff9a0d05cd369",
+      "bytes": 104375
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_shin.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_shin.png",
+      "sha256": "d3fc7f919bebd3890f1a16ca9f4d3ede02578bf19e2d7d0bece4910b83798bde",
+      "bytes": 137440
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_shoulder.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_shoulder.png",
+      "sha256": "8051ec0ab8c937e550e40d18b95ba7e937e0ebd58f4358fdc08d5e35484767f3",
+      "bytes": 198953
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_thigh.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_thigh.png",
+      "sha256": "f7e8c08e81b81ad71be351ec0518e22fc718dd032ac262a6fffe4383760305b2",
+      "bytes": 145070
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_torso.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_torso.png",
+      "sha256": "e01fa9be5388447c9697286012c49318b056cea63543415e7864280b2b026bc2",
+      "bytes": 96242
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_torso_sides.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_torso_sides.png",
+      "sha256": "4c62519e715819d275849c475ab1d4e5a5ee0ef981b0843ec486fc4bb8f3d400",
+      "bytes": 98704
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_upper_arm.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_upper_arm.png",
+      "sha256": "0828a121e1f01923b25c5acc2685d59be166eb46644502332aa28610ea9649e0",
+      "bytes": 178280
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_wrist.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_wrist.png",
+      "sha256": "672db92d296d73512e16450dc275a8327d7ac12e543933e34d79375358e5904d",
+      "bytes": 197278
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_part_wrist_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_part_wrist_floor_stance.png",
+      "sha256": "9b3777a89f2c9dda1cff9330a22e6079823649955da220e3738a85ef04f0107d",
+      "bytes": 186090
+    },
+    {
+      "path": "results/body_surface_heatmaps/C02/latest_specific_body_parts.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C02/latest_specific_body_parts.png",
+      "sha256": "6036fed84d4a80a86a0fc8f2b1e700832956013c5209dff81c77f6b2c901c723",
+      "bytes": 946575
+    },
+    {
+      "path": "results/scene_overviews/C02_ten_variants.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C02_ten_variants.png",
+      "sha256": "b5729a1c8d175e361b7516f4c989c2a705b590812918f4f64ae7f9e31f6102fa",
+      "bytes": 516505
+    },
+    {
+      "path": "results/scene_overviews/C02-V01.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C02-V01.png",
+      "sha256": "512e2cbdae3d2b8829a9dbd4767775a02ed1d4d9bc80070452ee0433ef133aa7",
+      "bytes": 79874
+    },
+    {
+      "path": "results/scene_overviews/C02-V02.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C02-V02.png",
+      "sha256": "3c93004f776a2d837c194aaf3316be7b5b4d7a097e315092a95561692b70443a",
+      "bytes": 79903
+    },
+    {
+      "path": "results/scene_overviews/C02-V03.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C02-V03.png",
+      "sha256": "5bb2aac66b652a2bd8af3ff083ee3e0e8ce736bab895267ba839e54587b60e29",
+      "bytes": 79400
+    },
+    {
+      "path": "results/scene_overviews/C02-V04.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C02-V04.png",
+      "sha256": "b225daa114655513c8b7a77e09d873490d9dceef213773bba1501f1305d35724",
+      "bytes": 80257
+    },
+    {
+      "path": "results/scene_overviews/C02-V05.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C02-V05.png",
+      "sha256": "a4068eb4d138261f06025b43b97f6ad5fcd21de1ea9c92576b7f45a02dcfef5c",
+      "bytes": 79649
+    },
+    {
+      "path": "results/scene_overviews/C02-V06.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C02-V06.png",
+      "sha256": "4ed68fc3492025f51dd6cc9c6ca89593058bab6d1bd096e91371a846703732af",
+      "bytes": 80074
+    },
+    {
+      "path": "results/scene_overviews/C02-V07.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C02-V07.png",
+      "sha256": "63458cc2057fffb20bd34a7b9c10b4f9f018b2c2672716511ea6523261fd60f9",
+      "bytes": 79769
+    },
+    {
+      "path": "results/scene_overviews/C02-V08.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C02-V08.png",
+      "sha256": "b4608f2f3c4f6eaafde4724fbe5cb5b4f4440b4509857cef47ebb4b3b6386c62",
+      "bytes": 80138
+    },
+    {
+      "path": "results/scene_overviews/C02-V09.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C02-V09.png",
+      "sha256": "2d33106dd87de062df95fc86058b50e4c99b3bb5dd980b1d91b15dd157030f25",
+      "bytes": 78924
+    },
+    {
+      "path": "results/scene_overviews/C02-V10.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C02-V10.png",
+      "sha256": "4c322d650a543d9f744e7a2ebcc642ef9da4253cb7317938557e6716d07ea056",
+      "bytes": 80099
+    },
+    {
+      "path": "results/videos/C03.mp4",
+      "source": "study/tactile_navigation_whole_body/example_videos/C03/latest_trial.mp4",
+      "sha256": "a9442a330b07bf22b75db336df52a005ceb68bb2f94479cdc691b0af376e5ace",
+      "bytes": 3810238
+    },
+    {
+      "path": "results/examples/C03/audit.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/audit.json",
+      "sha256": "60aa5d1bb08313730d917da02bc9d00b02efac433fe8bef776f055f34450b486",
+      "bytes": 406
+    },
+    {
+      "path": "results/examples/C03/controller.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/controller.json",
+      "sha256": "847eaefb496beb5fd1370c023ecb24fe28c2a8e904305ceab5b4642732edccad",
+      "bytes": 3174
+    },
+    {
+      "path": "results/examples/C03/evaluator.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/evaluator.jsonl.gz",
+      "sha256": "48071e77ba79dd5bdd43bbb6ea65a6d2bc1c8ae83265147dec888722bf3c3329",
+      "bytes": 69289
+    },
+    {
+      "path": "results/examples/C03/evaluator_truth.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/evaluator_truth.json",
+      "sha256": "54c2822bd3f0905be3327795ac4486f256f6920b3de73b6615501560bd7441fb",
+      "bytes": 10128
+    },
+    {
+      "path": "results/examples/C03/executed_scope.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/executed_scope.json",
+      "sha256": "9ed27dc94b0182081b032096b1f4bb4394f0783ad94669f6d3afb6e7422429c5",
+      "bytes": 372
+    },
+    {
+      "path": "results/examples/C03/final_belief.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/final_belief.json",
+      "sha256": "2575c8af341b5793fad20b83a623ab92e99d17a5246e9ba2098d8967646e007d",
+      "bytes": 531
+    },
+    {
+      "path": "results/examples/C03/metrics.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/metrics.json",
+      "sha256": "849d1483c9a7a50f60318584e56a6a7668e7e299337a35fa464663f43b24022a",
+      "bytes": 5844
+    },
+    {
+      "path": "results/examples/C03/native_contacts.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/native_contacts.jsonl.gz",
+      "sha256": "94673809ccb5d9e3ee941254ea24147245cbd1fa912c26c5c48ec9f3d207be06",
+      "bytes": 912292
+    },
+    {
+      "path": "results/examples/C03/navigation.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/navigation.jsonl.gz",
+      "sha256": "2b32f3b83ed7e99727a58b42ad78f37dc2119ea2e60cf55cf14e6e3dab90e526",
+      "bytes": 171065
+    },
+    {
+      "path": "results/examples/C03/navigation_events.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/navigation_events.json",
+      "sha256": "305ace8cff14431a0bc5072fb40a3776a159307dc3b798d233ec9b4fd0e42f8a",
+      "bytes": 23838
+    },
+    {
+      "path": "results/examples/C03/observed_local_map.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/observed_local_map.json",
+      "sha256": "8f00f37c25e5c97101a7f79ccb720d9715f43464a2c97eafec2950fb49a1af89",
+      "bytes": 18099
+    },
+    {
+      "path": "results/examples/C03/permitted_inputs.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/permitted_inputs.jsonl.gz",
+      "sha256": "9fe3d9fa07b50be21d74eb67dddd17097a47dacaabbc5ae4acbf3f58ea66ea62",
+      "bytes": 2622097
+    },
+    {
+      "path": "results/examples/C03/prior_map.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/prior_map.json",
+      "sha256": "2f495dd2336135ff3a5dd1a786a5c3a772b5eb8eda71bb84c87923cdd88cb6d8",
+      "bytes": 2570
+    },
+    {
+      "path": "results/examples/C03/sensor_contract.json",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/sensor_contract.json",
+      "sha256": "ebbcd119fab5447f031915db40efe71f891c35a143e0d8c9a8b6b99718928deb",
+      "bytes": 1494
+    },
+    {
+      "path": "results/examples/C03/sensor_surface_contacts.jsonl.gz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/sensor_surface_contacts.jsonl.gz",
+      "sha256": "84963a98a9631fdf5cb57253da9c4c63157171ea46c7204657ffc63b4640d7c1",
+      "bytes": 1690090
+    },
+    {
+      "path": "results/examples/C03/trajectory.npz",
+      "source": "study/tactile_navigation_whole_body/runs/low_whole_body_nominal_v01/C03-V04-S109-whole_body/trajectory.npz",
+      "sha256": "ca1950b634685a866634730cecef80109011da11cab0c0a6a1e934d9008ec34e",
+      "bytes": 2101430
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_body_surface_heatmap.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_body_surface_heatmap.png",
+      "sha256": "9ca9b9494b1b2160ade3c73b335a272c41b5193e1ec87303254fb6f1be28bd9e",
+      "bytes": 202547
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_ankle.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_ankle.png",
+      "sha256": "86a2a01e91ca4083efb9637e7c30918a5c9106c661c2c49b0c82027cb113a6b2",
+      "bytes": 129504
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_ankle_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_ankle_floor_stance.png",
+      "sha256": "68774acf0f28b815e0b21c4bc20aa21d72aeff8d362aec283a6e39cdbbb45e62",
+      "bytes": 131459
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_back.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_back.png",
+      "sha256": "6d71f2b086ab5e6579b401d5209af1d08e8016502593254ca0b58a65131ef1c6",
+      "bytes": 99261
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_chest.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_chest.png",
+      "sha256": "3e1a23417caa8237232ec557acd640b93a5d34dd76e208e18b65944f5b214b35",
+      "bytes": 101141
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_foot.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_foot.png",
+      "sha256": "2fe491cfc3ab3256c78c837d7c15542d3b87cc9e151004c2522ccdf75932d99c",
+      "bytes": 179515
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_foot_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_foot_floor_stance.png",
+      "sha256": "8d124602a411a5274d376ee1f199bd0c9925dd7ee766bc76a4dd230247e68877",
+      "bytes": 160693
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_forearm.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_forearm.png",
+      "sha256": "ad55a6e808bd5d5b3995b3dbc1a5b782c373ea674018e783b8e7d01c5601cb4f",
+      "bytes": 181521
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_forearm_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_forearm_floor_stance.png",
+      "sha256": "059a342d4eea637864ad0d93893ee3ce0e196e7bdf2b525338046536b4771e1d",
+      "bytes": 154137
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_hand.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_hand.png",
+      "sha256": "0a41ff16a590952fe2e0432f0f95586c6b708405c431bf04469c8cfddf6e41fa",
+      "bytes": 226664
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_hand_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_hand_floor_stance.png",
+      "sha256": "a3c06e2a68a2496c07a3fd1bfcc05c1baf886b8bc2ccb060a569f9951e7b27c4",
+      "bytes": 214744
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_head.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_head.png",
+      "sha256": "fd5ef629a39334b745b80e13c755ba40f88cebfdca686fc49ed9f03d965d8bc8",
+      "bytes": 152433
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_hip.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_hip.png",
+      "sha256": "1b52de05af9906317777c48f1b71a21e4cdd78fa11520be9477d75e7848f0778",
+      "bytes": 194995
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_pelvis.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_pelvis.png",
+      "sha256": "0a0dfe03ac41f7bad4b86e59783b8ccd9f48493125c87cf59add9f318eb08669",
+      "bytes": 125190
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_shin.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_shin.png",
+      "sha256": "b7bcd490012d1de1554487153ba013517764b1c35bd27b3f3774560cfec102e8",
+      "bytes": 143036
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_shoulder.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_shoulder.png",
+      "sha256": "cf07d54ef2cdcf64cda02fa6569453683fe1a07b40a9064f16676d8414de0afd",
+      "bytes": 208253
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_thigh.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_thigh.png",
+      "sha256": "412a828496e3902dd241d6536858fe1b266adc1d4eee29a418d937d8acd205b8",
+      "bytes": 170119
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_torso.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_torso.png",
+      "sha256": "8d6ddaa028452625333bc6da22b158a19a2ba0058b0be5abdd2133b123b2bd89",
+      "bytes": 103886
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_torso_sides.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_torso_sides.png",
+      "sha256": "563cfaf2ca42e70304fcca4c428ae05d776d2191fdc33153b3d634a6ce292e85",
+      "bytes": 96569
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_upper_arm.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_upper_arm.png",
+      "sha256": "4ec6a2591d9c82da9601cfb3f3dfe34251efd8f43122cbceb7205b990ae7271b",
+      "bytes": 201281
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_wrist.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_wrist.png",
+      "sha256": "70047d447fcc10eefce2d7812091c0325caac49c4877d5181b974d5b3d1adbc8",
+      "bytes": 215227
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_part_wrist_floor_stance.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_part_wrist_floor_stance.png",
+      "sha256": "fb70cb2d9b05901c23117bb58d4efc0c14cfd70f8724c7b80985c0db3c64618b",
+      "bytes": 208889
+    },
+    {
+      "path": "results/body_surface_heatmaps/C03/latest_specific_body_parts.png",
+      "source": "study/tactile_navigation_whole_body/body_surface_heatmaps/C03/latest_specific_body_parts.png",
+      "sha256": "b8d9c2bce0c163c1cb1b0662c7a79f5cec3ecbd9edd345aa24057684f11d9479",
+      "bytes": 1002922
+    },
+    {
+      "path": "results/scene_overviews/C03_ten_variants.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C03_ten_variants.png",
+      "sha256": "a437766360df40edb5f77b28ae23718d27ca8c4765488c7dce7937c895ddb80b",
+      "bytes": 499539
+    },
+    {
+      "path": "results/scene_overviews/C03-V01.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C03-V01.png",
+      "sha256": "bc00f831d783d1177e31ef74901f61ff099de61a0f12657100838964a72cf5e0",
+      "bytes": 80935
+    },
+    {
+      "path": "results/scene_overviews/C03-V02.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C03-V02.png",
+      "sha256": "416d13824f26537981a26828659164078515414b8aca3b2cf2dea53650d6eabb",
+      "bytes": 81657
+    },
+    {
+      "path": "results/scene_overviews/C03-V03.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C03-V03.png",
+      "sha256": "a1bdd04bd4bba2812ef64b7f6cfdde92ad6379001d100123f494326f1aada9f7",
+      "bytes": 81118
+    },
+    {
+      "path": "results/scene_overviews/C03-V04.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C03-V04.png",
+      "sha256": "0b9e9141761a17a01038d7b277e17158c9ca89cdd7275329b6ce3b73101a6778",
+      "bytes": 81712
+    },
+    {
+      "path": "results/scene_overviews/C03-V05.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C03-V05.png",
+      "sha256": "7ed007982b18528ea9e42cbacbe56e33b0d240bffb8f11b5e5ae19a5730888ce",
+      "bytes": 82086
+    },
+    {
+      "path": "results/scene_overviews/C03-V06.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C03-V06.png",
+      "sha256": "2e6424a0e37a55c7fcb0647dac8fb132f821b9a449af45371acc1b1e9b16ea65",
+      "bytes": 81259
+    },
+    {
+      "path": "results/scene_overviews/C03-V07.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C03-V07.png",
+      "sha256": "f81a9850459416104ac2e7b767746e6c60f9b162d5fee2170ed5278d1267a96f",
+      "bytes": 80650
+    },
+    {
+      "path": "results/scene_overviews/C03-V08.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C03-V08.png",
+      "sha256": "ffe3aede1df5b18400389fa35763c053481865446bf2805887bf4965374faf9c",
+      "bytes": 81458
+    },
+    {
+      "path": "results/scene_overviews/C03-V09.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C03-V09.png",
+      "sha256": "04e90019ce00b486f836575b3013f7be4a55e09974877860753e6d46e387c5e0",
+      "bytes": 81557
+    },
+    {
+      "path": "results/scene_overviews/C03-V10.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/C03-V10.png",
+      "sha256": "e228c082d62b92b3c1f6869ff23e0121dbc8b7cea4edcf2fe37c953567d24798",
+      "bytes": 81599
+    },
+    {
+      "path": "results/scene_overviews/scene_families_overview.png",
+      "source": "study/tactile_navigation_whole_body/scene_overviews/scene_families_overview.png",
+      "sha256": "dae651e6a42e5c59d29d0495b802ef308b899ed06fbd429a705e71ad2e678cc9",
+      "bytes": 348719
+    },
+    {
+      "path": "results/contact_rates/latest_contact_rates.png",
+      "source": "study/tactile_navigation_whole_body/contact_rate_images/latest_contact_rates.png",
+      "sha256": "d44e1600033aab22120cca16b43060ec4bf6d86595a353606528e8722c3d984a",
+      "bytes": 223658
+    },
+    {
+      "path": "results/contact_rates/latest_distal_contact_rates.png",
+      "source": "study/tactile_navigation_whole_body/contact_rate_images/latest_distal_contact_rates.png",
+      "sha256": "0c302eff134027455f9f63df926b62a2bb1dff182e0e3e15cb0606b4288d07fe",
+      "bytes": 219944
+    },
+    {
+      "path": "results/contact_rates/latest_tactile_comparison.png",
+      "source": "study/tactile_navigation_whole_body/contact_rate_images/latest_tactile_comparison.png",
+      "sha256": "2c09b22a0c080bec4a28392ef17f34cd146123fae3f4bb365e3dba17a5a6d7ff",
+      "bytes": 171018
+    },
+    {
+      "path": "results/tables/candidate_surface_cells.csv",
+      "source": "study/tactile_navigation_whole_body/reports/20261116T053159Z_5fce68/candidate_surface_cells.csv",
+      "sha256": "6bbdc79f74e4e0f3fb0335c05cdf919064c988221f9d02f22a8f60c7df5742f8",
+      "bytes": 2857919
+    },
+    {
+      "path": "results/tables/counterpart_exposure_rates.csv",
+      "source": "study/tactile_navigation_whole_body/reports/20261116T053159Z_5fce68/counterpart_exposure_rates.csv",
+      "sha256": "7b16576a0073885c2c1cef09189e06f8fe7dd9c8f0aab12a88dd33117aa13a5c",
+      "bytes": 45977
+    },
+    {
+      "path": "results/tables/outcome_strata.csv",
+      "source": "study/tactile_navigation_whole_body/reports/20261116T053159Z_5fce68/outcome_strata.csv",
+      "sha256": "a060936f69352795b5e7f23d051e54d4963b0d5b55a9a9f21ec72fa686447b1a",
+      "bytes": 2778
+    },
+    {
+      "path": "results/tables/part_contact_rates.csv",
+      "source": "study/tactile_navigation_whole_body/reports/20261116T053159Z_5fce68/part_contact_rates.csv",
+      "sha256": "ebdf78787350e0fe22e37d130833783c3762119c49259e1b19a0a8bba36b0588",
+      "bytes": 102102
+    },
+    {
+      "path": "results/tables/part_contact_trial_incidence.csv",
+      "source": "study/tactile_navigation_whole_body/reports/20261116T053159Z_5fce68/part_contact_trial_incidence.csv",
+      "sha256": "713b87632f0277188ba1b56375aa3c9f443ea5e45ee95b47d0b540f9fc21610a",
+      "bytes": 12318
+    },
+    {
+      "path": "results/tables/raw_support_rates.csv",
+      "source": "study/tactile_navigation_whole_body/reports/20261116T053159Z_5fce68/raw_support_rates.csv",
+      "sha256": "ce2d11f95000a82f3d6c827162039b401325140ca527761c0c808ce7eea2709d",
+      "bytes": 4883
+    },
+    {
+      "path": "results/tables/region_contact_rates.csv",
+      "source": "study/tactile_navigation_whole_body/reports/20261116T053159Z_5fce68/region_contact_rates.csv",
+      "sha256": "3a4654343dfd9fced335e7a6f7233950e4d4a00551e9620ff81edaa0bfd041c3",
+      "bytes": 14988
+    },
+    {
+      "path": "results/tables/walking_physical_probe_summary.json",
+      "source": "study/tactile_navigation_whole_body/reports/20261116T053159Z_5fce68/walking_physical_probe_summary.json",
+      "sha256": "936d8e865ddcbf7cb4da95133cf697acdd9d95ec5e180f7ab62c512e6bf42f60",
+      "bytes": 2519
+    },
+    {
+      "path": "results/coordinates/experiment_summary.csv",
+      "source": "study/tactile_navigation_whole_body/contact_coordinate_exports/20261116T053159Z_5fce68/experiment_summary.csv",
+      "sha256": "e249ef8848e483d032b28db3881702feba67344d3bf20d6008e32603e85d0da4",
+      "bytes": 2539
+    },
+    {
+      "path": "results/coordinates/body_contact_summary.csv",
+      "source": "study/tactile_navigation_whole_body/contact_coordinate_exports/20261116T053159Z_5fce68/body_contact_summary.csv",
+      "sha256": "e2e5a9434a90ebbe86e864847a027e0bc242e0c5c0f8fa138b20ced808036a5e",
+      "bytes": 21304
+    },
+    {
+      "path": "results/coordinates/data_dictionary.csv",
+      "source": "study/tactile_navigation_whole_body/contact_coordinate_exports/20261116T053159Z_5fce68/data_dictionary.csv",
+      "sha256": "a67d41b76060419f86d68b701d402f0f25b2e192c4d1f5a17bacdbff75e5fd74",
+      "bytes": 7773,
+      "original_source_sha256": "21d861ece0bcbaac8c23a6b133fa0cdc78a2cbc6a16cf5ac35d46c0693ca92c1",
+      "derivation": "Updated copied dictionary filenames and scope for success-only coordinate subset; source remains unchanged."
+    },
+    {
+      "path": "results/placement/pooled_contact_exposure.png",
+      "source": "study/tactile_navigation_whole_body/presentation/revised/additions/assets/exposure/pooled_contact_exposure_sqrt.png",
+      "sha256": "c290c579ef0ad2847ff31581570962e6869c31724a94f700fa21ed9317c6555c",
+      "bytes": 369353
+    },
+    {
+      "path": "results/placement/recommended_sensor_regions.png",
+      "source": "study/tactile_navigation_whole_body/presentation/revised/additions/assets/recommendations/recommendation_map.png",
+      "sha256": "6b97b198c8135d61105d298ddb83f4c6061b200e7d973e395bad1c1f37bd00de",
+      "bytes": 242613
+    },
+    {
+      "path": "presentation/Whole_Body_Tactile_Navigation_Xingyu_Zhu_Methods_Explained.pptx",
+      "source": "study/tactile_navigation_whole_body/presentation/revised/Whole_Body_Tactile_Navigation_Xingyu_Zhu_Methods_Explained.pptx",
+      "sha256": "fd2f1d3964570fbab73ae972ed78b30cd2ccde6bce48aaa51fd280250de530dd",
+      "bytes": 25208578
+    }
+  ],
+  "omissions": [
+    "historical experiment datasets",
+    "raw failed attempts",
+    "old presentations",
+    "environment and authentication files",
+    "large full-matrix coordinate archives",
+    "compiled duplicate models"
+  ],
+  "benchmark_denominators_preserved_in_aggregate_tables": true,
+  "additional_omissions": [
+    "presentation/Whole_Body_Tactile_Navigation_Xingyu_Zhu_Methods_Explained.pdf",
+    "presentation/presenter/Presenter_Script.html",
+    "presentation/presenter/Speaking_Script.txt",
+    "presentation/presenter/Zoom_Recording_Guide.txt",
+    "presentation/presenter/Before_Recording.txt"
+  ],
+  "presentation": {
+    "slides": 16,
+    "embedded_videos": 6,
+    "note": "Latest source PPT only; older PDF and presenter scripts do not match this deck and are omitted."
+  },
+  "verification_file": "package_verification.json"
+}
